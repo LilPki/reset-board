@@ -1,16 +1,16 @@
 {
-  "checked_at": "2026-12-27T15:23:42.862569+00:00",
+  "checked_at": "2026-12-27T22:20:56.967276+00:00",
   "new_alerts": [],
   "new_watches": [],
   "new_info": [],
   "errors": [
     {
       "username": "_mohansolo",
-      "error": "FxTwitter HTTP 404 for @_mohansolo; HTML fallback failed: profile HTML had no timeline (title=X)"
+      "error": "FxTwitter HTTP 500 for @_mohansolo; HTML fallback failed: profile HTML had no timeline (title=X)"
     },
     {
       "username": "antigravity",
-      "error": "FxTwitter HTTP 404 for @antigravity; HTML fallback failed: profile HTML had no timeline (title=X)"
+      "error": "FxTwitter HTTP 500 for @antigravity; HTML fallback failed: profile HTML had no timeline (title=X)"
     },
     {
       "username": "GoogleDeepMind",
@@ -18,15 +18,15 @@
     },
     {
       "username": "ClaudeDevs",
-      "error": "FxTwitter HTTP 404 for @ClaudeDevs; HTML fallback failed: profile HTML had no timeline (title=X)"
+      "error": "FxTwitter HTTP 500 for @ClaudeDevs; HTML fallback failed: profile HTML had no timeline (title=X)"
     },
     {
-      "username": "claudeai",
-      "error": "FxTwitter HTTP 500 for @claudeai; HTML fallback failed: profile HTML had no timeline (title=X)"
+      "username": "AnthropicAI",
+      "error": "FxTwitter HTTP 500 for @AnthropicAI; HTML fallback failed: profile HTML had no timeline (title=X)"
     },
     {
       "username": "lydiahallie",
-      "error": "FxTwitter HTTP 404 for @lydiahallie; HTML fallback failed: profile HTML had no timeline (title=X)"
+      "error": "FxTwitter HTTP 500 for @lydiahallie; HTML fallback failed: profile HTML had no timeline (title=X)"
     },
     {
       "username": "alexalbert__",
@@ -41,6 +41,10 @@
       "error": "FxTwitter HTTP 500 for @OpenAI; HTML fallback failed: profile HTML had no timeline (title=X)"
     },
     {
+      "username": "sama",
+      "error": "FxTwitter HTTP 500 for @sama; HTML fallback failed: profile HTML had no timeline (title=X)"
+    },
+    {
       "username": "gdb",
       "error": "FxTwitter HTTP 404 for @gdb; HTML fallback failed: profile HTML had no timeline (title=X)"
     },
@@ -53,17 +57,19 @@
       "error": "FxTwitter HTTP 500 for @grok; HTML fallback failed: profile HTML had no timeline (title=X)"
     },
     {
+      "username": "elonmusk",
+      "error": "FxTwitter HTTP 404 for @elonmusk; HTML fallback failed: profile HTML had no timeline (title=X)"
+    },
+    {
       "username": "bot",
       "error": "FxTwitter HTTP 404 for @bot; HTML fallback failed: profile HTML had no timeline (title=X)"
     }
   ],
   "counts": {
-    "thsottiaux": 3,
-    "AnthropicAI": 13,
-    "sama": 10,
-    "elonmusk": 5
+    "thsottiaux": 2,
+    "claudeai": 9
   },
-  "attempted_at": "2026-12-27T15:23:42.862569+00:00",
+  "attempted_at": "2026-12-27T22:20:56.967276+00:00",
   "all_failed": false,
-  "last_success_at": "2026-12-27T15:23:42.862569+00:00"
+  "last_success_at": "2026-12-27T22:20:56.967276+00:00"
 }
