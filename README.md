@@ -11,6 +11,7 @@ Live monochrome dashboard tracking:
 - Dashboard: <https://lilpki.github.io/reset-board/>
 - Reset Radar JSON: <https://lilpki.github.io/reset-board/status.json>
 - Model Arena JSON: <https://lilpki.github.io/reset-board/arena.json>
+- Combined Mini-Program Feed JSON: <https://lilpki.github.io/reset-board/feed.json>
 
 ## Automated Refresh
 

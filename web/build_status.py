@@ -18,7 +18,21 @@ from zoneinfo import ZoneInfo
 ROOT = Path(__file__).resolve().parents[1]
 WEB = Path(__file__).resolve().parent
 OUT = WEB / "status.json"
+FEED_OUT = WEB / "feed.json"
 AVATAR_DIR = WEB / "avatars"
+CN_TZ = ZoneInfo("Asia/Shanghai")
+URL_STRIP_RE = re.compile(r"https?://\S+", re.IGNORECASE)
+BANKED_RESET_RE = re.compile(r"\bbanked\s+reset\b", re.IGNORECASE)
+FORBIDDEN_MP_RE = re.compile(r"(?:资讯|白嫖|羊毛|薅|翻墙|VPN|梯子|科学上网|推特|Twitter|代充|拼车)", re.IGNORECASE)
+VALUE_MODEL_RE = re.compile(r"\b(?:flash|mini|haiku|turbo|nano|lite|helium|small|instant)\b", re.IGNORECASE)
+MP_CATEGORY_META = {
+    "overall": ("综合总榜", "全能日常主力"),
+    "coding": ("编程 Coding", "写代码 / 重构 / 修 Bug"),
+    "webdev": ("Web 开发", "前端页面 / 全栈原型"),
+    "hard_prompts": ("高难推理", "复杂架构 / 数学与硬核推理"),
+    "vision": ("视觉 Vision", "多模态看图 / UI 还原"),
+}
+MP_MODEL_ORDER = {"codex": 0, "claude": 1, "antigravity": 2, "grok": 3}
 USER_AGENT = (
     "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
     "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
@@ -615,6 +629,216 @@ def load_arena_summary() -> dict | None:
     }
 
 
+def _sanitize_mp_text(raw: str | None, *, max_len: int = 0) -> str:
+    text = (raw or "").strip()
+    if not text:
+        return ""
+    text = URL_STRIP_RE.sub("", text)
+    text = BANKED_RESET_RE.sub("预存额度重置", text)
+    text = FORBIDDEN_MP_RE.sub("动态", text)
+    text = re.sub(r"[ \t]{2,}", " ", text)
+    text = re.sub(r"\n{3,}", "\n\n", text).strip()
+    if max_len and len(text) > max_len:
+        text = text[: max_len - 1].rstrip() + "…"
+    return text
+
+
+def build_miniprogram_feed(payload: dict, now: datetime) -> dict:
+    """Build WeChat Mini-Program sanitized combined feed.json matching utils/feed.js."""
+    arena_path = WEB / "arena.json"
+    arena_raw = load_json(arena_path) if arena_path.exists() else {}
+    if not isinstance(arena_raw, dict):
+        arena_raw = {}
+    history_path = ROOT / "data" / "arena-history.json"
+    arena_hist = {}
+    if history_path.exists():
+        try:
+            loaded_hist = load_json(history_path)
+            if isinstance(loaded_hist, dict):
+                arena_hist = loaded_hist.get("categories") or {}
+        except (OSError, json.JSONDecodeError):
+            arena_hist = {}
+
+    updated_iso = payload.get("checked_at") or now.isoformat()
+    updated_dt = _parse_iso(updated_iso) or now
+    updated_label = updated_dt.astimezone(CN_TZ).strftime("%Y-%m-%d %H:%M")
+
+    mp_models = []
+    for row in sorted(payload.get("models") or [], key=lambda m: MP_MODEL_ORDER.get(m.get("id", ""), 99)):
+        fc = row.get("forecast") or {}
+        mp_models.append(
+            {
+                "id": row.get("id") or "",
+                "name": row.get("name") or "",
+                "summary": _sanitize_mp_text(row.get("summary")),
+                "activePerk": bool(row.get("active_perk")),
+                "resets": int(row.get("resets") or 0),
+                "gap": row.get("gap") or "—",
+                "probability": int(row.get("probability") or 0),
+                "window": row.get("window") or "—",
+                "lastReset": fc.get("last") or "",
+                "nextHint": fc.get("mark_on") or fc.get("next_on") or "",
+                "overdue": bool(fc.get("overdue")),
+            }
+        )
+
+    mp_offers = []
+    for offer in payload.get("offers") or []:
+        detail = _sanitize_mp_text(offer.get("detail") or offer.get("title") or offer.get("text"))
+        title = _sanitize_mp_text(offer.get("title") or offer.get("product"))
+        due_closed = _offer_due_closed(offer, now)
+        action = "已开通生效中" if (due_closed or "申请已截止" in detail) else _sanitize_mp_text(offer.get("action") or "生效中")
+        expires_label = _sanitize_mp_text(offer.get("expires_label") or offer.get("due") or "")
+        product = _sanitize_mp_text(offer.get("product") or offer.get("org") or "")
+        copy_text = (
+            f"【{product} · {title}】\n"
+            f"状态：{action}\n"
+            f"截止：{expires_label}\n"
+            f"要点：{detail}\n"
+            f"（来自 Reset-Board 重置雷达）"
+        )
+        mp_offers.append(
+            {
+                "id": str(offer.get("id") or ""),
+                "org": _sanitize_mp_text(offer.get("org")),
+                "product": product,
+                "model": offer.get("model") or "",
+                "title": title,
+                "detail": detail,
+                "action": action,
+                "due": _sanitize_mp_text(offer.get("due")),
+                "expiresAt": offer.get("expires_at") or "",
+                "expiresLabel": expires_label,
+                "copyText": copy_text,
+            }
+        )
+
+    mp_signals = []
+    for sig in (payload.get("signals") or [])[:18]:
+        summary = _sanitize_mp_text(sig.get("text"), max_len=180)
+        if not summary:
+            continue
+        org = _sanitize_mp_text(sig.get("org") or sig.get("name") or sig.get("username"))
+        level = sig.get("level") or "alert"
+        level_label = "预告关注" if level == "watch" else "额度动态"
+        time_label = sig.get("created_at_cn") or ""
+        if not time_label and sig.get("created_at"):
+            dt = _parse_iso(sig.get("created_at"))
+            if dt:
+                time_label = dt.astimezone(CN_TZ).strftime("%Y-%m-%d %H:%M CST")
+        mp_signals.append(
+            {
+                "id": str(sig.get("id") or ""),
+                "org": org,
+                "model": sig.get("model") or "",
+                "level": level,
+                "levelLabel": level_label,
+                "reason": _sanitize_mp_text(sig.get("reason")),
+                "summary": summary,
+                "timeLabel": time_label,
+                "copyText": f"【{org} · {level_label}】({time_label})\n{summary}\n（来自 Reset-Board 重置雷达）",
+            }
+        )
+
+    mp_categories = []
+    for cat in arena_raw.get("categories") or []:
+        cid = cat.get("id") or ""
+        short_label, scene_hint = MP_CATEGORY_META.get(cid, (cat.get("label") or cid, ""))
+        seen_names: set[str] = set()
+        mp_entries = []
+        movers = []
+        for entry in cat.get("entries") or []:
+            mname = _sanitize_mp_text(entry.get("model_name"))
+            if not mname:
+                continue
+            key = mname.lower()
+            if key in seen_names:
+                continue
+            seen_names.add(key)
+            open_w = bool(entry.get("open_weight"))
+            is_carbon = "carbon" in key
+            is_value = open_w or (not is_carbon and bool(VALUE_MODEL_RE.search(mname)))
+            value_tag = "开源可自部署" if open_w else ("轻量高性价比" if is_value else "旗舰主力")
+            mp_entry = {
+                "rank": int(entry.get("rank") or len(mp_entries) + 1),
+                "modelName": mname,
+                "orgId": entry.get("org_id") or "",
+                "orgName": _sanitize_mp_text(entry.get("org_name")),
+                "rating": float(entry.get("rating") or 0.0),
+                "ciMargin": float(entry.get("ci_margin") or 0.0),
+                "votes": int(entry.get("votes") or 0),
+                "rankDelta": entry.get("rank_delta"),
+                "ratingDelta": entry.get("rating_delta"),
+                "openWeight": open_w,
+                "license": _sanitize_mp_text(entry.get("license") or "Proprietary"),
+                "isNew": bool(entry.get("is_new")),
+                "valuePick": is_value,
+                "valueTag": value_tag,
+            }
+            mp_entries.append(mp_entry)
+            rd = entry.get("rank_delta")
+            if isinstance(rd, int) and rd != 0:
+                movers.append(
+                    {
+                        "modelName": mname,
+                        "orgName": mp_entry["orgName"],
+                        "rank": mp_entry["rank"],
+                        "rankDelta": rd,
+                        "ratingDelta": float(entry.get("rating_delta") or 0.0),
+                        "rating": mp_entry["rating"],
+                    }
+                )
+        movers.sort(key=lambda m: (-abs(m["rankDelta"]), m["rank"]))
+        cat_hist = arena_hist.get(cid) if isinstance(arena_hist, dict) else None
+        mp_categories.append(
+            {
+                "id": cid,
+                "label": _sanitize_mp_text(cat.get("label") or short_label),
+                "shortLabel": short_label,
+                "sceneHint": scene_hint,
+                "publishDate": cat.get("publish_date") or "",
+                "comparedTo": cat.get("compared_to") or "",
+                "totalModels": int(cat.get("total_models") or len(mp_entries)),
+                "historySnapshots": len(cat_hist) if isinstance(cat_hist, dict) else 0,
+                "movers": movers[:6],
+                "entries": mp_entries,
+            }
+        )
+
+    mp_highlights = {}
+    for hk, hv in (arena_raw.get("highlights") or {}).items():
+        if isinstance(hv, dict) and hv.get("model_name"):
+            mp_highlights[hk] = {
+                "modelName": _sanitize_mp_text(hv.get("model_name")),
+                "orgName": _sanitize_mp_text(hv.get("org_name")),
+                "orgId": hv.get("org_id") or "",
+                "rating": float(hv.get("rating") or 0.0),
+                "rank": int(hv.get("rank") or 1),
+            }
+
+    return {
+        "schemaVersion": 1,
+        "meta": {
+            "appName": "重置雷达",
+            "updatedAt": updated_iso,
+            "updatedLabel": updated_label,
+            "historyFrom": payload.get("history_from") or "",
+            "historyTo": payload.get("history_to") or "",
+            "arenaPublishDate": arena_raw.get("publish_date") or "",
+            "sourceNote": "数据源自公开官方公告与 LMArena 公开盲测集，纯只读效率看板",
+        },
+        "models": mp_models,
+        "offers": mp_offers,
+        "signals": mp_signals,
+        "arena": {
+            "publishDate": arena_raw.get("publish_date") or "",
+            "sourceName": "LMArena 公开盲测榜",
+            "categories": mp_categories,
+            "highlights": mp_highlights,
+        },
+    }
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description="Build dashboard status.json")
     parser.add_argument("--offline", action="store_true", help="Reuse existing local avatars without network fetches")
@@ -643,7 +867,9 @@ def main() -> None:
     add_overview(payload, events, now=now)
     attach_avatars(payload, offline=args.offline)
     _atomic_write_json(OUT, payload, mode=0o644)
-    print(f"wrote {OUT} signals={len(signals)} offers={len(offers)}")
+    feed = build_miniprogram_feed(payload, now=now)
+    _atomic_write_json(FEED_OUT, feed, mode=0o644)
+    print(f"wrote {OUT} & {FEED_OUT} signals={len(signals)} offers={len(offers)}")
 
 
 if __name__ == "__main__":
