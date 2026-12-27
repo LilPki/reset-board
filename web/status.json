@@ -1,0 +1,2948 @@
+{
+  "checked_at": "2026-12-27T15:15:37.892508+00:00",
+  "last_success_at": "2026-12-27T15:15:37.892508+00:00",
+  "attempted_at": "2026-12-27T15:15:37.892508+00:00",
+  "all_failed": false,
+  "errors": [],
+  "counts": {
+    "thsottiaux": 20,
+    "_mohansolo": 17,
+    "antigravity": 14,
+    "GoogleDeepMind": 13,
+    "ClaudeDevs": 20,
+    "claudeai": 9,
+    "AnthropicAI": 13,
+    "lydiahallie": 19,
+    "alexalbert__": 18,
+    "bcherny": 5,
+    "OpenAI": 13,
+    "sama": 10,
+    "gdb": 18,
+    "SpaceXSI": 19,
+    "grok": 13,
+    "elonmusk": 5,
+    "bot": 19
+  },
+  "offers": [
+    {
+      "id": "2135099285721289000",
+      "username": "ClaudeDevs",
+      "org": "Anthropic",
+      "product": "Claude",
+      "action": "自动生效",
+      "action_en": "Auto-active",
+      "due": "用到 2027年1月3日 16:00 PT",
+      "due_en": "Through Jan 3, 2027, 4:00 PM PT",
+      "due_on": "2027-01-03",
+      "due_at": "2027-01-03T16:00:00-08:00",
+      "ends_on": "2027-01-03",
+      "ends_at": "2027-01-03T16:00:00-08:00",
+      "ends_title": "Claude 圣诞最高 2 倍用量用到这天",
+      "ends_title_en": "Claude holiday up to 2x usage runs through this day",
+      "model": "claude",
+      "title": "圣诞福利：最高 2 倍用量",
+      "title_en": "Holiday promo: up to 2x usage",
+      "text": "Happy holidays! We’re giving you up to 2x usage until Jan 3, 4pm PT ❄️\n\nYou get it automatically if you’re on an eligible Pro, Max, Ultra or Team plan and your account was created before Dec 21, 10am PT. Have fun with Opus 5.6!\n\nTerms apply https://support.claude.com/en/articles/19096155",
+      "detail": "符合条件的 Pro / Max / Ultra / Team（12月21日 10:00 PT 前创建）自动生效，无需手动兑换，最高 2 倍用量持续至 2027年1月3日 16:00 PT（北京时间 1月4日 08:00）。",
+      "detail_en": "Automatically active on eligible Pro, Max, Ultra, and Team accounts created before Dec 21, 10:00 AM PT — up to 2x usage through Jan 3, 2027, 4:00 PM PT.",
+      "expires_at": "2027-01-04T00:00:00+00:00",
+      "expires_label": "2027-01-03 16:00 PST（北京时间 2027年1月4日 08:00）",
+      "url": "https://x.com/ClaudeDevs/status/2135099285721289000",
+      "avatar": "avatars/ClaudeDevs.png"
+    },
+    {
+      "id": "2135511441415491678",
+      "username": "bot",
+      "org": "xAI",
+      "product": "Grok Bot",
+      "action": "自动生效",
+      "action_en": "Auto-active",
+      "due": "用到 2027年1月4日",
+      "due_en": "Through Jan 4, 2027",
+      "due_on": "2027-01-04",
+      "due_at": "2027-01-04T23:59:00-08:00",
+      "ends_on": "2027-01-04",
+      "ends_at": "2027-01-04T23:59:00-08:00",
+      "ends_title": "Grok Bot 全体周限额翻倍用到这天",
+      "ends_title_en": "Grok Bot 2x weekly limits run through this day",
+      "model": "grok",
+      "title": "圣诞福利：全体周限额翻倍",
+      "title_en": "Holiday promo: 2x weekly limits",
+      "text": "We've doubled weekly limits for all Grok Bot users through January 4. Enjoy!",
+      "detail": "全体 Grok Bot 用户自动生效，无需手动领取，周限额翻倍持续至 2027年1月4日 23:59 PT（北京时间 1月5日 15:59）。",
+      "detail_en": "Automatically active for all Grok Bot users with doubled weekly usage limits through Jan 4, 2027, 11:59 PM PT.",
+      "expires_at": "2027-01-05T07:59:00+00:00",
+      "expires_label": "2027-01-04 23:59 PST（北京时间 2027年1月5日 15:59）",
+      "url": "https://x.com/bot/status/2135511441415491678",
+      "avatar": "avatars/bot.jpg"
+    },
+    {
+      "id": "2125299248782778588",
+      "username": "thsottiaux",
+      "org": "OpenAI",
+      "product": "ChatGPT Business",
+      "action": "生效中",
+      "action_en": "Active",
+      "due": "用到 12月31日 23:59 PT",
+      "due_en": "Through Dec 31, 11:59 PM PT",
+      "due_on": "2026-12-31",
+      "due_at": "2026-12-31T23:59:00-08:00",
+      "ends_on": "2026-12-31",
+      "ends_at": "2026-12-31T23:59:00-08:00",
+      "ends_title": "ChatGPT Business 免费 fast mode 到这天",
+      "ends_title_en": "ChatGPT Business free fast mode runs through this day",
+      "model": "codex",
+      "title": "Business 团队免费 fast mode",
+      "title_en": "Free fast mode for Business teams",
+      "text": "To all the ChatGPT Business teams out there. We have two small things for you, a banked reset and fast mode at no extra charge through Dec 31. Have fun!",
+      "detail": "ChatGPT Business 团队获赠一次 banked reset，且 fast mode 免费用到 12月31日 23:59 PT（北京时间 2027年1月1日 15:59）。",
+      "detail_en": "ChatGPT Business teams received a banked reset plus fast mode at no extra charge through Dec 31, 11:59 PM PT.",
+      "expires_at": "2027-01-01T07:59:00+00:00",
+      "expires_label": "2026-12-31 23:59 PST（北京时间 2027年1月1日 15:59）",
+      "url": "https://x.com/thsottiaux/status/2125299248782778588",
+      "avatar": "avatars/thsottiaux.jpg"
+    },
+    {
+      "id": "2124922313019953319",
+      "username": "thsottiaux",
+      "org": "OpenAI",
+      "product": "ChatGPT Business",
+      "action": "去新建",
+      "action_en": "Create",
+      "due": "11月30日前",
+      "due_en": "Create by Nov 30",
+      "due_on": "2026-11-30",
+      "due_at": "2026-11-30T23:59:00-08:00",
+      "ends_on": "2026-12-31",
+      "ends_at": "2026-12-31T23:59:00-08:00",
+      "ends_title": "ChatGPT Business 用量翻倍用到这天",
+      "ends_title_en": "ChatGPT Business doubled usage runs through this day",
+      "model": "codex",
+      "title": "新建工作区，用量翻倍到 12月31日",
+      "title_en": "New Business workspaces: 2x usage through Dec 31",
+      "detail": "11月30日前新建的 Business 工作区，所有席位类型用量翻倍持续至 12月31日 23:59 PT（申请已截止，已开通团队继续享有）。",
+      "detail_en": "Business workspaces created by Nov 30 get 2x usage across all seat types through Dec 31, 11:59 PM PT (signup closed; existing eligible workspaces remain active).",
+      "expires_at": "2027-01-01T07:59:00+00:00",
+      "expires_label": "新建截止 2026-11-30；翻倍用到 2026-12-31 23:59 PST",
+      "url": "https://x.com/thsottiaux/status/2124922313019953319",
+      "avatar": "avatars/thsottiaux.jpg"
+    }
+  ],
+  "signals": [
+    {
+      "id": "2136995950824673692",
+      "username": "thsottiaux",
+      "name": "Tibo（Thibault Sottiaux）",
+      "org": "OpenAI",
+      "role": "operator",
+      "topics": [
+        "Codex",
+        "ChatGPT"
+      ],
+      "level": "alert",
+      "reason": "reset",
+      "text": "Plus reset got a bit stuck, but done now. Tomorrow there is another one to celebrate the holidays. Lands by 4pm PST.",
+      "created_at": "2026-12-27T01:21:52+00:00",
+      "created_at_pt": "2026-12-26 17:21 PST",
+      "created_at_cn": "2026-12-27 09:21 CST",
+      "age_hours": 3.1,
+      "url": "https://x.com/thsottiaux/status/2136995950824673692",
+      "quoted": {
+        "id": "2136950463580999714",
+        "username": "thsottiaux",
+        "name": "Tibo",
+        "text": "It is time",
+        "url": "https://x.com/thsottiaux/status/2136950463580999714",
+        "avatar": "avatars/thsottiaux.jpg"
+      },
+      "metrics": {
+        "replies": 2349,
+        "reposts": 687,
+        "likes": 11370,
+        "quotes": 966
+      },
+      "edited": false,
+      "model": "codex",
+      "avatar": "avatars/thsottiaux.jpg"
+    },
+    {
+      "id": "2136898716070227969",
+      "username": "_mohansolo",
+      "name": "Varun Mohan",
+      "org": "Google DeepMind",
+      "role": "operator",
+      "topics": [
+        "Antigravity",
+        "Gemini"
+      ],
+      "level": "watch",
+      "reason": "gift",
+      "text": "All Antigravity users can now deploy their apps straight from their remote agents hosted on Google Cloud!\n\nGive the gift of an app to your friends and family for the holidays ❤️\n\nWill also give some presents to folks who build and share the coolest apps here 🙂",
+      "created_at": "2026-12-26T18:55:30+00:00",
+      "created_at_pt": "2026-12-26 10:55 PST",
+      "created_at_cn": "2026-12-27 02:55 CST",
+      "age_hours": 9.6,
+      "url": "https://x.com/_mohansolo/status/2136898716070227969",
+      "quoted": null,
+      "metrics": {
+        "replies": 327,
+        "reposts": 163,
+        "likes": 4169,
+        "quotes": 89
+      },
+      "edited": false,
+      "model": "antigravity",
+      "avatar": "avatars/_mohansolo.jpg"
+    },
+    {
+      "id": "2136713824992731588",
+      "username": "thsottiaux",
+      "name": "Tibo（Thibault Sottiaux）",
+      "org": "OpenAI",
+      "role": "operator",
+      "topics": [
+        "Codex",
+        "ChatGPT"
+      ],
+      "level": "alert",
+      "reason": "reset",
+      "text": "How about I reset every single day for a few days. Also, merry Christmas Chubby.",
+      "created_at": "2026-12-26T06:40:48+00:00",
+      "created_at_pt": "2026-12-25 22:40 PST",
+      "created_at_cn": "2026-12-26 14:40 CST",
+      "age_hours": 21.8,
+      "url": "https://x.com/thsottiaux/status/2136713824992731588",
+      "quoted": null,
+      "metrics": {
+        "replies": null,
+        "reposts": null,
+        "likes": null,
+        "quotes": null
+      },
+      "edited": false,
+      "source": "tiboreset",
+      "title": "[Reset talk] How about I reset every single day for a few days. Also, merry Christmas Chubby.",
+      "model": "codex",
+      "avatar": "avatars/thsottiaux.jpg"
+    },
+    {
+      "id": "2136595292728484104",
+      "username": "thsottiaux",
+      "name": "Tibo（Thibault Sottiaux）",
+      "org": "OpenAI",
+      "role": "operator",
+      "topics": [
+        "Codex",
+        "ChatGPT"
+      ],
+      "level": "alert",
+      "reason": "reset",
+      "text": "Mostly propagated. Second reset landing tomorrow by 4pm PST. Enjoy the holidays.",
+      "created_at": "2026-12-25T22:49:48+00:00",
+      "created_at_pt": "2026-12-25 14:49 PST",
+      "created_at_cn": "2026-12-26 06:49 CST",
+      "age_hours": 7.9,
+      "url": "https://x.com/thsottiaux/status/2136595292728484104",
+      "quoted": {
+        "id": "2136547424890200433",
+        "username": "thsottiaux",
+        "name": "Tibo",
+        "text": "Reset lands before 1pm PST today. Hope you have a fabulous day.",
+        "url": "https://x.com/thsottiaux/status/2136547424890200433",
+        "avatar": "avatars/thsottiaux.jpg"
+      },
+      "metrics": {
+        "replies": 2655,
+        "reposts": 876,
+        "likes": 15514,
+        "quotes": 1545
+      },
+      "edited": false,
+      "model": "codex",
+      "avatar": "avatars/thsottiaux.jpg"
+    },
+    {
+      "id": "2136547424890200433",
+      "username": "thsottiaux",
+      "name": "Tibo（Thibault Sottiaux）",
+      "org": "OpenAI",
+      "role": "operator",
+      "topics": [
+        "Codex",
+        "ChatGPT"
+      ],
+      "level": "alert",
+      "reason": "Reset",
+      "text": "Reset lands before 1pm PST today. Hope you have a fabulous day.",
+      "created_at": "2026-12-25T19:39:35+00:00",
+      "created_at_pt": "2026-12-25 11:39 PST",
+      "created_at_cn": "2026-12-26 03:39 CST",
+      "age_hours": 11.0,
+      "url": "https://x.com/thsottiaux/status/2136547424890200433",
+      "quoted": null,
+      "metrics": {
+        "replies": 3106,
+        "reposts": 685,
+        "likes": 12473,
+        "quotes": 1031
+      },
+      "edited": false,
+      "model": "codex",
+      "avatar": "avatars/thsottiaux.jpg"
+    },
+    {
+      "id": "2136353322076643684",
+      "username": "_mohansolo",
+      "name": "Varun Mohan",
+      "org": "Google DeepMind",
+      "role": "operator",
+      "topics": [
+        "Antigravity",
+        "Gemini"
+      ],
+      "level": "watch",
+      "reason": "gift",
+      "text": "One more gift 🎁\n\nWe know this has been a big ask so now Antigravity app is localized to 30 languages and automatically syncs to your system language.\n\nAGY has grown tremendously across the world so Santa is going global!\n\nIncredibly grateful for all our users ❤️",
+      "created_at": "2026-12-25T06:48:18+00:00",
+      "created_at_pt": "2026-12-24 22:48 PST",
+      "created_at_cn": "2026-12-25 14:48 CST",
+      "age_hours": 8.4,
+      "url": "https://x.com/_mohansolo/status/2136353322076643684",
+      "quoted": null,
+      "metrics": {
+        "replies": 442,
+        "reposts": 102,
+        "likes": 4740,
+        "quotes": 56
+      },
+      "edited": false,
+      "model": "antigravity",
+      "avatar": "avatars/_mohansolo.jpg"
+    },
+    {
+      "id": "2136234006907883978",
+      "username": "antigravity",
+      "name": "Antigravity",
+      "org": "Google",
+      "role": "official",
+      "topics": [
+        "Antigravity"
+      ],
+      "level": "alert",
+      "reason": "resetting Gemini quota",
+      "text": "A holiday surprise is waiting in the Antigravity app ✨ https://t.co/lKMmpOYqlu",
+      "created_at": "2026-12-24T22:54:11+00:00",
+      "created_at_pt": "2026-12-24 14:54 PST",
+      "created_at_cn": "2026-12-25 06:54 CST",
+      "age_hours": 31.7,
+      "url": "https://x.com/antigravity/status/2136234006907883978",
+      "quoted": {
+        "id": "2136233307503525904",
+        "username": "_mohansolo",
+        "name": "Varun Mohan",
+        "text": "Santa is in town with gifts, resetting Gemini quota on Antigravity🎅\n\nWe’ve changed the reset system so your weekly refresh time is unchanged. So if your quota was supposed to reset in a couple days, it still will. \n\nResets should only be positive 🙂\n\nHappy holidays everyone ❤️",
+        "url": "https://x.com/_mohansolo/status/2136233307503525904",
+        "avatar": "avatars/_mohansolo.jpg"
+      },
+      "metrics": {
+        "replies": 415,
+        "reposts": 427,
+        "likes": 8682,
+        "quotes": 274
+      },
+      "edited": false,
+      "model": "antigravity",
+      "avatar": "avatars/antigravity.png"
+    },
+    {
+      "id": "2136233307503525904",
+      "username": "_mohansolo",
+      "name": "Varun Mohan",
+      "org": "Google DeepMind",
+      "role": "operator",
+      "topics": [
+        "Antigravity",
+        "Gemini"
+      ],
+      "level": "alert",
+      "reason": "resetting",
+      "text": "Santa is in town with gifts, resetting Gemini quota on Antigravity🎅\n\nWe’ve changed the reset system so your weekly refresh time is unchanged. So if your quota was supposed to reset in a couple days, it still will. \n\nResets should only be positive 🙂\n\nHappy holidays everyone ❤️",
+      "created_at": "2026-12-24T22:51:24+00:00",
+      "created_at_pt": "2026-12-24 14:51 PST",
+      "created_at_cn": "2026-12-25 06:51 CST",
+      "age_hours": 16.3,
+      "url": "https://x.com/_mohansolo/status/2136233307503525904",
+      "quoted": null,
+      "metrics": {
+        "replies": 1687,
+        "reposts": 739,
+        "likes": 15864,
+        "quotes": 885
+      },
+      "edited": false,
+      "model": "antigravity",
+      "avatar": "avatars/_mohansolo.jpg"
+    },
+    {
+      "id": "2136144788642513305",
+      "username": "lydiahallie",
+      "name": "Lydia Hallie",
+      "org": "Anthropic",
+      "role": "operator",
+      "topics": [
+        "Claude Code"
+      ],
+      "level": "alert",
+      "reason": "reset",
+      "text": "Don't forget to use your holiday reset if you haven't already! 🙏 It expires today at 11:59pm PT\n\nhttps://t.co/qXOsTIzM29",
+      "created_at": "2026-12-24T16:59:39+00:00",
+      "created_at_pt": "2026-12-24 08:59 PST",
+      "created_at_cn": "2026-12-25 00:59 CST",
+      "age_hours": 59.5,
+      "url": "https://x.com/lydiahallie/status/2136144788642513305",
+      "quoted": null,
+      "metrics": {
+        "replies": 395,
+        "reposts": 111,
+        "likes": 2248,
+        "quotes": 47
+      },
+      "edited": false,
+      "model": "claude",
+      "avatar": "avatars/lydiahallie.jpg"
+    },
+    {
+      "id": "2135894450614550969",
+      "username": "thsottiaux",
+      "name": "Tibo（Thibault Sottiaux）",
+      "org": "OpenAI",
+      "role": "operator",
+      "topics": [
+        "Codex",
+        "ChatGPT"
+      ],
+      "level": "alert",
+      "reason": "reset",
+      "text": "Sound on. You can now generate sound for all your animation work, game dev, podcasts, videos, ... or just for fun (generating one for my reset button right now). Things were weirdly silent before.",
+      "created_at": "2026-12-24T00:24:54+00:00",
+      "created_at_pt": "2026-12-23 16:24 PST",
+      "created_at_cn": "2026-12-24 08:24 CST",
+      "age_hours": 38.8,
+      "url": "https://x.com/thsottiaux/status/2135894450614550969",
+      "quoted": {
+        "id": "2135893530501685493",
+        "username": "OpenAIDevs",
+        "name": "OpenAI Developers",
+        "text": "We’ve improved sound generation in ChatGPT and Codex.\n\nGenerate and layer realistic audio effects, ambience, instrumental music, and speech in high-fidelity stereo for your games, videos, and worlds.\n\nHeadphones on 🔊 https://t.co/DJYlEApTG1",
+        "url": "https://x.com/OpenAIDevs/status/2135893530501685493",
+        "avatar": "avatars/OpenAIDevs.jpg"
+      },
+      "metrics": {
+        "replies": 6001,
+        "reposts": 662,
+        "likes": 13880,
+        "quotes": 527
+      },
+      "edited": false,
+      "model": "codex",
+      "avatar": "avatars/thsottiaux.jpg"
+    },
+    {
+      "id": "2135511441415491678",
+      "username": "bot",
+      "name": "Grok Bot",
+      "org": "xAI",
+      "role": "operator",
+      "topics": [
+        "Grok"
+      ],
+      "level": "alert",
+      "reason": "doubled weekly limits",
+      "text": "We've doubled weekly limits for all Grok Bot users through January 4.\n\nEnjoy! https://t.co/z7KquqNpca",
+      "created_at": "2026-12-22T23:02:58+00:00",
+      "created_at_pt": "2026-12-22 15:02 PST",
+      "created_at_cn": "2026-12-23 07:02 CST",
+      "age_hours": 79.7,
+      "url": "https://x.com/bot/status/2135511441415491678",
+      "quoted": null,
+      "metrics": {
+        "replies": 4231,
+        "reposts": 1868,
+        "likes": 23499,
+        "quotes": 1560
+      },
+      "edited": false,
+      "model": "grok",
+      "avatar": "avatars/bot.jpg"
+    },
+    {
+      "id": "2135116346262430156",
+      "username": "thsottiaux",
+      "name": "Tibo（Thibault Sottiaux）",
+      "org": "OpenAI",
+      "role": "operator",
+      "topics": [
+        "Codex",
+        "ChatGPT"
+      ],
+      "level": "watch",
+      "reason": "Big day",
+      "text": "Big day for cyber defenders. We're bringing new frontier capabilities to Daybreak Blue & Red.",
+      "created_at": "2026-12-21T20:53:00+00:00",
+      "created_at_pt": "2026-12-21 12:53 PST",
+      "created_at_cn": "2026-12-22 04:53 CST",
+      "age_hours": 90.3,
+      "url": "https://x.com/thsottiaux/status/2135116346262430156",
+      "quoted": {
+        "id": "2135114759423078503",
+        "username": "OpenAI",
+        "name": "OpenAI",
+        "text": "Introducing GPT-6.2 Cyber—our best model for finding exploits, writing patches, and red teaming those fixes before release.\n\nWorking with maintainers, we’ve also heard how important it is for everyone to use frontier models to fix bugs as fast as they’re found and reported.\n\nThat’s why we’re also expanding the Daybreak Blue alpha for GPT-6 Astra and GPT-6.1 Sol, with plans to bring more cyber-critical models to defenders broadly in the new year.\n\nhttps://openai.com/index/introducing-gpt-6-2-cyber/",
+        "url": "https://x.com/OpenAI/status/2135114759423078503",
+        "avatar": "avatars/OpenAI.jpg"
+      },
+      "metrics": {
+        "replies": 685,
+        "reposts": 157,
+        "likes": 4344,
+        "quotes": 36
+      },
+      "edited": false,
+      "model": "codex",
+      "avatar": "avatars/thsottiaux.jpg"
+    },
+    {
+      "id": "2135100350172725327",
+      "username": "lydiahallie",
+      "name": "Lydia Hallie",
+      "org": "Anthropic",
+      "role": "operator",
+      "topics": [
+        "Claude Code"
+      ],
+      "level": "alert",
+      "reason": "2x usage",
+      "text": "Yess we're also giving you up to 2x usage! 🧡 Have fun building over the holidays!",
+      "created_at": "2026-12-21T19:49:26+00:00",
+      "created_at_pt": "2026-12-21 11:49 PST",
+      "created_at_cn": "2026-12-22 03:49 CST",
+      "age_hours": 128.6,
+      "url": "https://x.com/lydiahallie/status/2135100350172725327",
+      "quoted": {
+        "id": "2135099285721289000",
+        "username": "ClaudeDevs",
+        "name": "ClaudeDevs",
+        "text": "Happy holidays! We’re giving you up to 2x usage until Jan 3, 4pm PT ❄️\n\nYou get it automatically if you’re on an eligible Pro, Max, Ultra or Team plan and your account was created before Dec 21, 10am PT. Have fun with Opus 5.6!\n\nTerms apply https://support.claude.com/en/articles/19096155",
+        "url": "https://x.com/ClaudeDevs/status/2135099285721289000",
+        "avatar": "avatars/ClaudeDevs.png"
+      },
+      "metrics": {
+        "replies": 361,
+        "reposts": 98,
+        "likes": 3638,
+        "quotes": 24
+      },
+      "edited": false,
+      "model": "claude",
+      "avatar": "avatars/lydiahallie.jpg"
+    },
+    {
+      "id": "2135099285721289000",
+      "username": "ClaudeDevs",
+      "name": "Claude Developers",
+      "org": "Anthropic",
+      "role": "operator",
+      "topics": [
+        "Claude",
+        "Claude Code"
+      ],
+      "level": "alert",
+      "reason": "2x usage",
+      "text": "Happy holidays! We’re giving you up to 2x usage until Jan 3, 4pm PT ❄️\n\nYou get it automatically if you’re on an eligible Pro, Max, Ultra or Team plan and your account was created before Dec 21, 10am PT. Have fun with Opus 5.6!\n\nTerms apply https://support.claude.com/en/articles/19096155",
+      "created_at": "2026-12-21T19:45:12+00:00",
+      "created_at_pt": "2026-12-21 11:45 PST",
+      "created_at_cn": "2026-12-22 03:45 CST",
+      "age_hours": 106.9,
+      "url": "https://x.com/ClaudeDevs/status/2135099285721289000",
+      "quoted": null,
+      "metrics": {
+        "replies": 1707,
+        "reposts": 3543,
+        "likes": 48044,
+        "quotes": 3299
+      },
+      "edited": false,
+      "model": "claude",
+      "avatar": "avatars/ClaudeDevs.png"
+    },
+    {
+      "id": "2134686491343569189",
+      "username": "_mohansolo",
+      "name": "Varun Mohan",
+      "org": "Google DeepMind",
+      "role": "operator",
+      "topics": [
+        "Antigravity",
+        "Gemini"
+      ],
+      "level": "watch",
+      "reason": "more to come",
+      "text": "We’ve rolled out remote agents in Antigravity to all free, plus, and pro trial users  (previously paid pro and ultra only)!\n\nEnjoy swarming with Helium without a local machine 🙂\n\nLots more to come tomorrow 👀",
+      "created_at": "2026-12-20T16:24:54+00:00",
+      "created_at_pt": "2026-12-20 08:24 PST",
+      "created_at_cn": "2026-12-21 00:24 CST",
+      "age_hours": 118.8,
+      "url": "https://x.com/_mohansolo/status/2134686491343569189",
+      "quoted": null,
+      "metrics": {
+        "replies": 746,
+        "reposts": 456,
+        "likes": 10621,
+        "quotes": 355
+      },
+      "edited": false,
+      "model": "antigravity",
+      "avatar": "avatars/_mohansolo.jpg"
+    },
+    {
+      "id": "2134413765903069224",
+      "username": "thsottiaux",
+      "name": "Tibo（Thibault Sottiaux）",
+      "org": "OpenAI",
+      "role": "operator",
+      "topics": [
+        "Codex",
+        "ChatGPT"
+      ],
+      "level": "alert",
+      "reason": "Reset",
+      "text": "Back to 100%. What will you do this weekend?",
+      "created_at": "2026-12-19T22:21:11+00:00",
+      "created_at_pt": "2026-12-19 14:21 PST",
+      "created_at_cn": "2026-12-20 06:21 CST",
+      "age_hours": 136.8,
+      "url": "https://x.com/thsottiaux/status/2134413765903069224",
+      "quoted": {
+        "id": "2134162240869916889",
+        "username": "thsottiaux",
+        "name": "Tibo",
+        "text": "OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra.",
+        "url": "https://x.com/thsottiaux/status/2134162240869916889",
+        "avatar": "avatars/thsottiaux.jpg"
+      },
+      "metrics": {
+        "replies": 4410,
+        "reposts": 365,
+        "likes": 13566,
+        "quotes": 452
+      },
+      "edited": false,
+      "model": "codex",
+      "avatar": "avatars/thsottiaux.jpg"
+    },
+    {
+      "id": "2134162240869916889",
+      "username": "thsottiaux",
+      "name": "Tibo（Thibault Sottiaux）",
+      "org": "OpenAI",
+      "role": "operator",
+      "topics": [
+        "Codex",
+        "ChatGPT"
+      ],
+      "level": "alert",
+      "reason": "Reset",
+      "text": "OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra.",
+      "created_at": "2026-12-19T05:41:43+00:00",
+      "created_at_pt": "2026-12-18 21:41 PST",
+      "created_at_cn": "2026-12-19 13:41 CST",
+      "age_hours": 153.5,
+      "url": "https://x.com/thsottiaux/status/2134162240869916889",
+      "quoted": {
+        "id": "2133941874406859131",
+        "username": "kimmonismus",
+        "name": "Chubby♨️",
+        "text": "Now that 6.3 is my daily driver, is miss @thsottiaux daily resets more than ever.",
+        "url": "https://x.com/kimmonismus/status/2133941874406859131",
+        "avatar": "avatars/kimmonismus.jpg"
+      },
+      "metrics": {
+        "replies": 4165,
+        "reposts": 1616,
+        "likes": 31901,
+        "quotes": 2073
+      },
+      "edited": false,
+      "model": "codex",
+      "avatar": "avatars/thsottiaux.jpg"
+    },
+    {
+      "id": "2133981701261189459",
+      "username": "_mohansolo",
+      "name": "Varun Mohan",
+      "org": "Google DeepMind",
+      "role": "operator",
+      "topics": [
+        "Antigravity",
+        "Gemini"
+      ],
+      "level": "alert",
+      "reason": "quota",
+      "text": "Gemini Helium is now available in Antigravity across all tiers. It performs well on evals for its model class.\n\nMore importantly, in AGY, the model consumes up to 30% less quota per task and has a 40% lower cancellation rate than Hydrogen.\n\nThis is a big update, you should see a nice improvement on Orchestrator using Neon with Helium on both quota and quality!",
+      "created_at": "2026-12-18T17:44:19+00:00",
+      "created_at_pt": "2026-12-18 09:44 PST",
+      "created_at_cn": "2026-12-19 01:44 CST",
+      "age_hours": 165.4,
+      "url": "https://x.com/_mohansolo/status/2133981701261189459",
+      "quoted": null,
+      "metrics": {
+        "replies": 513,
+        "reposts": 167,
+        "likes": 4049,
+        "quotes": 57
+      },
+      "edited": false,
+      "model": "antigravity",
+      "avatar": "avatars/_mohansolo.jpg"
+    },
+    {
+      "id": "2133040332355125715",
+      "username": "_mohansolo",
+      "name": "Varun Mohan",
+      "org": "Google DeepMind",
+      "role": "operator",
+      "topics": [
+        "Antigravity",
+        "Gemini"
+      ],
+      "level": "watch",
+      "reason": "more to come",
+      "text": "We’ve cut down mean time to first token (TTFT) for every model call on Antigravity by 8.5% by compressing requests by close to 2x. Should be an even bigger win depending on internet connection.\n\nWe are continually improving performance on the app and as always, more to come!",
+      "created_at": "2026-12-16T03:23:39+00:00",
+      "created_at_pt": "2026-12-15 19:23 PST",
+      "created_at_cn": "2026-12-16 11:23 CST",
+      "age_hours": 227.8,
+      "url": "https://x.com/_mohansolo/status/2133040332355125715",
+      "quoted": null,
+      "metrics": {
+        "replies": 491,
+        "reposts": 82,
+        "likes": 4251,
+        "quotes": 44
+      },
+      "edited": false,
+      "model": "antigravity",
+      "avatar": "avatars/_mohansolo.jpg"
+    },
+    {
+      "id": "2132740550780686522",
+      "username": "_mohansolo",
+      "name": "Varun Mohan",
+      "org": "Google DeepMind",
+      "role": "operator",
+      "topics": [
+        "Antigravity",
+        "Gemini"
+      ],
+      "level": "watch",
+      "reason": "More to come",
+      "text": "Cut a release today (2.41.0) that fixes excessive background disk writes. Thanks for catching this!\n\nMore to come very soon 👀",
+      "created_at": "2026-12-15T07:32:26+00:00",
+      "created_at_pt": "2026-12-14 23:32 PST",
+      "created_at_cn": "2026-12-15 15:32 CST",
+      "age_hours": 247.6,
+      "url": "https://x.com/_mohansolo/status/2132740550780686522",
+      "quoted": {
+        "id": "2132012141607829886",
+        "username": "NullNekoAI",
+        "name": "NullNeko",
+        "text": "Google Antigravity's SSD-burning bug from 2.36/2.37 is still live in yesterday's 2.40.0 build.\n\nJust ran a quick test on Windows: spin up a 200 KB background task printing 8 bytes a second, and language_server.exe blasts ~388 KB/s of write I/O every single tick. Instead of appending, LogProgress rewrites the entire log file from scratch whenever a single byte changes.\n\nThat's how one runaway background search on a 245 MB minified JSON line ended up dumping 210 TB onto a few-month-old Mac.\n\nAnd the crazy part is that's not even the only disk leak. Even in normal use with zero runaway tasks, 2.40.0 still creates conversation SQLite DBs with 32 KB pages and keeps flushing protobuf summary files on a 1-second loop, quietly burning ~30 GB a day on developer drives.\n\nIf you run Antigravity daily, check your ~/.gemini/antigravity/brain folder for bloated task logs and don't leave recursive searches running unattended.",
+        "url": "https://x.com/NullNekoAI/status/2132012141607829886",
+        "avatar": "avatars/NullNekoAI.jpg"
+      },
+      "metrics": {
+        "replies": 385,
+        "reposts": 106,
+        "likes": 2805,
+        "quotes": 54
+      },
+      "edited": false,
+      "model": "antigravity",
+      "avatar": "avatars/_mohansolo.jpg"
+    },
+    {
+      "id": "2130797063868965307",
+      "username": "_mohansolo",
+      "name": "Varun Mohan",
+      "org": "Google DeepMind",
+      "role": "operator",
+      "topics": [
+        "Antigravity",
+        "Gemini"
+      ],
+      "level": "alert",
+      "reason": "Quota",
+      "text": "Your ultra subscription can now be used with other major harnesses for the next month!",
+      "created_at": "2026-12-09T22:49:42+00:00",
+      "created_at_pt": "2026-12-09 14:49 PST",
+      "created_at_cn": "2026-12-10 06:49 CST",
+      "age_hours": 376.4,
+      "url": "https://x.com/_mohansolo/status/2130797063868965307",
+      "quoted": {
+        "id": "2130793015321215148",
+        "username": "OfficialLoganK",
+        "name": "Logan Kilpatrick",
+        "text": "You can now use your Google AI Ultra subscription in Hermes, Amp, Omp, Pi, fx, Open Code, and Open Claw :)\n\nThis is a 30 day pilot so you can try Gemini Neon and so we can learn!\n\nQuota is a small monthly bucket for 3P harnesses. The most Neon for your buck is still Antigravity!",
+        "url": "https://x.com/OfficialLoganK/status/2130793015321215148",
+        "avatar": "avatars/OfficialLoganK.jpg"
+      },
+      "metrics": {
+        "replies": 574,
+        "reposts": 55,
+        "likes": 2143,
+        "quotes": 28
+      },
+      "edited": false,
+      "model": "antigravity",
+      "avatar": "avatars/_mohansolo.jpg"
+    },
+    {
+      "id": "2129671417801441444",
+      "username": "_mohansolo",
+      "name": "Varun Mohan",
+      "org": "Google DeepMind",
+      "role": "operator",
+      "topics": [
+        "Antigravity",
+        "Gemini"
+      ],
+      "level": "alert",
+      "reason": "quota",
+      "text": "Small but highly requested feature - you can now go to settings and enable visualizing context window usage and quota in Antigravity!\n\nLarger context window doesn't mean better quality and can purely increase quota usage but we wanted to increase transparency in the app. https://t.co/iyu065RceY",
+      "created_at": "2026-12-06T20:16:48+00:00",
+      "created_at_pt": "2026-12-06 12:16 PST",
+      "created_at_cn": "2026-12-07 04:16 CST",
+      "age_hours": 450.9,
+      "url": "https://x.com/_mohansolo/status/2129671417801441444",
+      "quoted": null,
+      "metrics": {
+        "replies": 430,
+        "reposts": 111,
+        "likes": 4082,
+        "quotes": 96
+      },
+      "edited": false,
+      "model": "antigravity",
+      "avatar": "avatars/_mohansolo.jpg"
+    },
+    {
+      "id": "2129336314948681895",
+      "username": "_mohansolo",
+      "name": "Varun Mohan",
+      "org": "Google DeepMind",
+      "role": "operator",
+      "topics": [
+        "Antigravity",
+        "Gemini"
+      ],
+      "level": "alert",
+      "reason": "Resetting",
+      "text": "Antigravity is growing quickly, just hit 5 million weekly active users 🚀\n\nResetting Gemini quota for everyone!\n\nOnce again, thank you all for being users and keep the feedback coming, lots more to come!",
+      "created_at": "2026-12-05T22:05:13+00:00",
+      "created_at_pt": "2026-12-05 14:05 PST",
+      "created_at_cn": "2026-12-06 06:05 CST",
+      "age_hours": 473.1,
+      "url": "https://x.com/_mohansolo/status/2129336314948681895",
+      "quoted": null,
+      "metrics": {
+        "replies": 2722,
+        "reposts": 1170,
+        "likes": 25889,
+        "quotes": 1334
+      },
+      "edited": false,
+      "model": "antigravity",
+      "avatar": "avatars/_mohansolo.jpg"
+    },
+    {
+      "id": "2127648858826223888",
+      "username": "_mohansolo",
+      "name": "Varun Mohan",
+      "org": "Google DeepMind",
+      "role": "operator",
+      "topics": [
+        "Antigravity",
+        "Gemini"
+      ],
+      "level": "alert",
+      "reason": "Resetting",
+      "text": "Resetting Gemini quota on AGY for all users 🚀\n\nSome of the models like Gemini 3.8 Flash and Argon are leaving AGY. This allows us to simplify the options we provide in the model selector and consolidate capacity around the models you love like Neon.\n\nKeep swarming with Neon 🐝",
+      "created_at": "2026-12-01T06:19:52+00:00",
+      "created_at_pt": "2026-11-30 22:19 PST",
+      "created_at_cn": "2026-12-01 14:19 CST",
+      "age_hours": 0.7,
+      "url": "https://x.com/_mohansolo/status/2127648858826223888",
+      "quoted": null,
+      "metrics": {
+        "replies": 723,
+        "reposts": 291,
+        "likes": 4111,
+        "quotes": 377
+      },
+      "edited": false,
+      "model": "antigravity",
+      "avatar": "avatars/_mohansolo.jpg"
+    },
+    {
+      "id": "2127647342405054646",
+      "username": "thsottiaux",
+      "name": "Tibo（Thibault Sottiaux）",
+      "org": "OpenAI",
+      "role": "operator",
+      "topics": [
+        "Codex",
+        "ChatGPT"
+      ],
+      "level": "alert",
+      "reason": "reset",
+      "text": "Global reset tomorrow around 4pm PST. We're so back",
+      "created_at": "2026-12-01T06:13:50+00:00",
+      "created_at_pt": "2026-11-30 22:13 PST",
+      "created_at_cn": "2026-12-01 14:13 CST",
+      "age_hours": 0.8,
+      "url": "https://x.com/thsottiaux/status/2127647342405054646",
+      "quoted": null,
+      "metrics": {
+        "replies": 1102,
+        "reposts": 264,
+        "likes": 4162,
+        "quotes": 427
+      },
+      "edited": false,
+      "model": "codex",
+      "avatar": "avatars/thsottiaux.jpg"
+    },
+    {
+      "id": "2125853628250599730",
+      "username": "thsottiaux",
+      "name": "Tibo（Thibault Sottiaux）",
+      "org": "OpenAI",
+      "role": "operator",
+      "topics": [
+        "Codex",
+        "ChatGPT"
+      ],
+      "level": "alert",
+      "reason": "Banked",
+      "text": "Banked reset is online",
+      "created_at": "2026-11-26T07:26:16+00:00",
+      "created_at_pt": "2026-11-25 23:26 PST",
+      "created_at_cn": "2026-11-26 15:26 CST",
+      "age_hours": 0.6,
+      "url": "https://x.com/thsottiaux/status/2125853628250599730",
+      "quoted": null,
+      "metrics": {
+        "replies": 488,
+        "reposts": 66,
+        "likes": 1832,
+        "quotes": 76
+      },
+      "edited": false,
+      "model": "codex",
+      "avatar": "avatars/thsottiaux.jpg"
+    },
+    {
+      "id": "2125851902009311306",
+      "username": "_mohansolo",
+      "name": "Varun Mohan",
+      "org": "Google DeepMind",
+      "role": "operator",
+      "topics": [
+        "Antigravity",
+        "Gemini"
+      ],
+      "level": "alert",
+      "reason": "Resetting",
+      "text": "Resetting Gemini quota for all Antigravity users for Thanksgiving!\n\nWe’re very thankful for all of our users ❤️\n\nWe’re growing very quickly and are working tirelessly to make sure you all have a great experience!",
+      "created_at": "2026-11-26T07:19:24+00:00",
+      "created_at_pt": "2026-11-25 23:19 PST",
+      "created_at_cn": "2026-11-26 15:19 CST",
+      "age_hours": 0.7,
+      "url": "https://x.com/_mohansolo/status/2125851902009311306",
+      "quoted": null,
+      "metrics": {
+        "replies": 898,
+        "reposts": 306,
+        "likes": 5101,
+        "quotes": 446
+      },
+      "edited": false,
+      "model": "antigravity",
+      "avatar": "avatars/_mohansolo.jpg"
+    },
+    {
+      "id": "2125784147889393806",
+      "username": "thsottiaux",
+      "name": "Tibo（Thibault Sottiaux）",
+      "org": "OpenAI",
+      "role": "operator",
+      "topics": [
+        "Codex",
+        "ChatGPT"
+      ],
+      "level": "alert",
+      "reason": "banked",
+      "text": "We made a billing mistake at launch of GPT-6.2 that incorrectly discounted GPT-6.2 Astra and Sol usage for most users. \n\nWe’ve fixed this now, so the same work will use more of your plan’s usage allowance. Comparing to last week, you will reach your limits 40% faster on GPT-6.2 Astra and 25% faster on Sol. You should still see these go further in usage compared to 6 Astra and 6.1 Sol. Other models weren’t affected, and we won’t charge you for the difference on past usage.\n\nAs a small token to apologize for the mistake, we’ll be adding one banked reset for everyone on Go, Plus, Pro, and Business.",
+      "created_at": "2026-11-26T02:50:10+00:00",
+      "created_at_pt": "2026-11-25 18:50 PST",
+      "created_at_cn": "2026-11-26 10:50 CST",
+      "age_hours": 5.2,
+      "url": "https://x.com/thsottiaux/status/2125784147889393806",
+      "quoted": null,
+      "metrics": {
+        "replies": 4217,
+        "reposts": 640,
+        "likes": 11392,
+        "quotes": 1736
+      },
+      "edited": false,
+      "model": "codex",
+      "avatar": "avatars/thsottiaux.jpg"
+    },
+    {
+      "id": "2125641696377712968",
+      "username": "_mohansolo",
+      "name": "Varun Mohan",
+      "org": "Google DeepMind",
+      "role": "operator",
+      "topics": [
+        "Antigravity",
+        "Gemini"
+      ],
+      "level": "alert",
+      "reason": "quota",
+      "text": "We've increased the cache hit rate for Neon in Antigravity again by another 4.5%. This means you can complete 28% more tasks within quota.\n\nIn the last 5 days, we've effectively increased Neon usage on the subscription by close to 75% through caching and harness improvements!",
+      "created_at": "2026-11-25T17:24:07+00:00",
+      "created_at_pt": "2026-11-25 09:24 PST",
+      "created_at_cn": "2026-11-26 01:24 CST",
+      "age_hours": 0.6,
+      "url": "https://x.com/_mohansolo/status/2125641696377712968",
+      "quoted": null,
+      "metrics": {
+        "replies": 299,
+        "reposts": 88,
+        "likes": 2465,
+        "quotes": 59
+      },
+      "edited": false,
+      "model": "antigravity",
+      "avatar": "avatars/_mohansolo.jpg"
+    },
+    {
+      "id": "2125337132021780867",
+      "username": "_mohansolo",
+      "name": "Varun Mohan",
+      "org": "Google DeepMind",
+      "role": "operator",
+      "topics": [
+        "Antigravity",
+        "Gemini"
+      ],
+      "level": "alert",
+      "reason": "quota",
+      "text": "We've optimized the AGY harness even more in the new release.\n\nOn Neon, it now consumes 12% less quota per task and finishes tasks 17% faster!\n\nWe are relentlessly making Antigravity better, cheaper, and faster for our users.\n\nMore to come today 👀",
+      "created_at": "2026-11-24T21:13:53+00:00",
+      "created_at_pt": "2026-11-24 13:13 PST",
+      "created_at_cn": "2026-11-25 05:13 CST",
+      "age_hours": 0.3,
+      "url": "https://x.com/_mohansolo/status/2125337132021780867",
+      "quoted": null,
+      "metrics": {
+        "replies": 106,
+        "reposts": 26,
+        "likes": 616,
+        "quotes": 13
+      },
+      "edited": false,
+      "model": "antigravity",
+      "avatar": "avatars/_mohansolo.jpg"
+    },
+    {
+      "id": "2125318340004720839",
+      "username": "_mohansolo",
+      "name": "Varun Mohan",
+      "org": "Google DeepMind",
+      "role": "operator",
+      "topics": [
+        "Antigravity",
+        "Gemini"
+      ],
+      "level": "watch",
+      "reason": "More to come",
+      "text": "We’ve reduced unnecessary approvals in Auto mode by 50% in Antigravity!\n\nWe will have more wins here soon but big quality of life improvement in the today’s release.\n\nMore to come today 👀",
+      "created_at": "2026-11-24T19:59:13+00:00",
+      "created_at_pt": "2026-11-24 11:59 PST",
+      "created_at_cn": "2026-11-25 03:59 CST",
+      "age_hours": 0.0,
+      "url": "https://x.com/_mohansolo/status/2125318340004720839",
+      "quoted": null,
+      "metrics": {
+        "replies": 7,
+        "reposts": 1,
+        "likes": 38,
+        "quotes": 0
+      },
+      "edited": false,
+      "model": "antigravity",
+      "avatar": "avatars/_mohansolo.jpg"
+    },
+    {
+      "id": "2125299248782778588",
+      "username": "thsottiaux",
+      "name": "Tibo（Thibault Sottiaux）",
+      "org": "OpenAI",
+      "role": "operator",
+      "topics": [
+        "Codex",
+        "ChatGPT"
+      ],
+      "level": "alert",
+      "reason": "banked",
+      "text": "To all the ChatGPT Business teams out there. We have two small things for you, a banked reset and fast mode at no extra charge through Dec 31. Have fun!",
+      "created_at": "2026-11-24T18:43:21+00:00",
+      "created_at_pt": "2026-11-24 10:43 PST",
+      "created_at_cn": "2026-11-25 02:43 CST",
+      "age_hours": 0.3,
+      "url": "https://x.com/thsottiaux/status/2125299248782778588",
+      "quoted": null,
+      "metrics": {
+        "replies": 225,
+        "reposts": 35,
+        "likes": 830,
+        "quotes": 46
+      },
+      "edited": false,
+      "model": "codex",
+      "avatar": "avatars/thsottiaux.jpg"
+    },
+    {
+      "id": "2124971131312734707",
+      "username": "_mohansolo",
+      "name": "Varun Mohan",
+      "org": "Google DeepMind",
+      "role": "operator",
+      "topics": [
+        "Antigravity",
+        "Gemini"
+      ],
+      "level": "alert",
+      "reason": "Resetting",
+      "text": "One more thing…\n\nAs part of this change, we’re also getting rid of the separate Argon bucket for paid Pro users. The capacity from that is moving to the general Gemini bucket, so you can also just use more Argon, Carbon, and (most importantly) Neon!",
+      "created_at": "2026-11-23T20:59:32+00:00",
+      "created_at_pt": "2026-11-23 12:59 PST",
+      "created_at_cn": "2026-11-24 04:59 CST",
+      "age_hours": 4.8,
+      "url": "https://x.com/_mohansolo/status/2124971131312734707",
+      "quoted": {
+        "id": "2124960419429458207",
+        "username": "_mohansolo",
+        "name": "Varun Mohan",
+        "text": "Resetting Gemini quotas for everyone on Antigravity because we’re upgrading models across tiers!\n\nPaid Pro users will now have access to Carbon and Hydrogen will be available to all users as promised!\n\nAnd as always, keep swarming with Neon 🚀",
+        "url": "https://x.com/_mohansolo/status/2124960419429458207",
+        "avatar": "avatars/_mohansolo.jpg"
+      },
+      "metrics": {
+        "replies": 324,
+        "reposts": 150,
+        "likes": 3716,
+        "quotes": 114
+      },
+      "edited": false,
+      "model": "antigravity",
+      "avatar": "avatars/_mohansolo.jpg"
+    },
+    {
+      "id": "2124960419429458207",
+      "username": "_mohansolo",
+      "name": "Varun Mohan",
+      "org": "Google DeepMind",
+      "role": "operator",
+      "topics": [
+        "Antigravity",
+        "Gemini"
+      ],
+      "level": "alert",
+      "reason": "Resetting",
+      "text": "Resetting Gemini quotas for everyone on Antigravity because we’re upgrading models across tiers!\n\nPaid Pro users will now have access to Carbon and Hydrogen will be available to all users as promised!\n\nAnd as always, keep swarming with Neon 🚀",
+      "created_at": "2026-11-23T20:16:58+00:00",
+      "created_at_pt": "2026-11-23 12:16 PST",
+      "created_at_cn": "2026-11-24 04:16 CST",
+      "age_hours": 5.5,
+      "url": "https://x.com/_mohansolo/status/2124960419429458207",
+      "quoted": null,
+      "metrics": {
+        "replies": 1198,
+        "reposts": 840,
+        "likes": 14000,
+        "quotes": 713
+      },
+      "edited": false,
+      "model": "antigravity",
+      "avatar": "avatars/_mohansolo.jpg"
+    },
+    {
+      "id": "2124922313019953319",
+      "username": "thsottiaux",
+      "name": "Tibo（Thibault Sottiaux）",
+      "org": "OpenAI",
+      "role": "operator",
+      "topics": [
+        "Codex",
+        "ChatGPT"
+      ],
+      "level": "alert",
+      "reason": "double the included",
+      "text": "New ChatGPT Business workspaces created by Nov 30 get double the included usage for every seat type through Dec 31. \n\nAlready on Business? We will have a gift for you, too. Stay tuned 👀 https://t.co/Lw8q9Qw00r",
+      "created_at": "2026-11-23T17:45:33+00:00",
+      "created_at_pt": "2026-11-23 09:45 PST",
+      "created_at_cn": "2026-11-24 01:45 CST",
+      "age_hours": 8.1,
+      "url": "https://x.com/thsottiaux/status/2124922313019953319",
+      "quoted": null,
+      "metrics": {
+        "replies": 294,
+        "reposts": 64,
+        "likes": 1533,
+        "quotes": 68
+      },
+      "edited": false,
+      "model": "codex",
+      "avatar": "avatars/thsottiaux.jpg"
+    },
+    {
+      "id": "2124917777630961911",
+      "username": "_mohansolo",
+      "name": "Varun Mohan",
+      "org": "Google DeepMind",
+      "role": "operator",
+      "topics": [
+        "Antigravity",
+        "Gemini"
+      ],
+      "level": "watch",
+      "reason": "big day",
+      "text": "Today will be a big day for Antigravity users!\n\nSmall quality life improvement in the meantime. You can  explicitly set the pair of models and effort levels you want to use with Orchestrator. I've set Neon High with Hydrogen High.\n\nMuch more to come today 👀 https://t.co/rTeKULkPxS",
+      "created_at": "2026-11-23T17:27:31+00:00",
+      "created_at_pt": "2026-11-23 09:27 PST",
+      "created_at_cn": "2026-11-24 01:27 CST",
+      "age_hours": 8.4,
+      "url": "https://x.com/_mohansolo/status/2124917777630961911",
+      "quoted": null,
+      "metrics": {
+        "replies": 432,
+        "reposts": 184,
+        "likes": 4551,
+        "quotes": 94
+      },
+      "edited": false,
+      "model": "antigravity",
+      "avatar": "avatars/_mohansolo.jpg"
+    },
+    {
+      "id": "2119873095129550880",
+      "username": "bcherny",
+      "name": "Boris Cherny",
+      "org": "Anthropic",
+      "role": "operator",
+      "topics": [
+        "Claude Code"
+      ],
+      "level": "alert",
+      "reason": "resets",
+      "text": "We wanted to do more for the people who’ve been with us the longest. So with Fable 5.2, the longer you’ve been subscribed, the more Fable resets you get. https://t.co/g2Y5cwS0L2",
+      "created_at": "2026-11-09T19:21:45+00:00",
+      "created_at_pt": "2026-11-09 11:21 PST",
+      "created_at_cn": "2026-11-10 03:21 CST",
+      "age_hours": 342.5,
+      "url": "https://x.com/bcherny/status/2119873095129550880",
+      "quoted": {
+        "id": "2119867114450268322",
+        "username": "claudeai",
+        "name": "Claude",
+        "text": "Introducing Claude Fable 5.2 and Claude Mythos 5.2, designed to tackle the most daunting technical challenges.\n\nThey’re capable collaborators on ambitious projects in many fields, and show improvements in areas like coding, reasoning, and vision. https://t.co/jP0AutLxXb",
+        "url": "https://x.com/claudeai/status/2119867114450268322",
+        "avatar": "avatars/claudeai.jpg"
+      },
+      "metrics": {
+        "replies": 1313,
+        "reposts": 652,
+        "likes": 17423,
+        "quotes": 635
+      },
+      "edited": false,
+      "model": "claude",
+      "avatar": "avatars/bcherny.jpg"
+    },
+    {
+      "id": "2116227345501880781",
+      "username": "alexalbert__",
+      "name": "Alex Albert",
+      "org": "Anthropic",
+      "role": "operator",
+      "topics": [
+        "Claude"
+      ],
+      "level": "alert",
+      "reason": "rate limits",
+      "text": "Ultra has a better ring to it than Max 20x. Also no more 5 hour rate limits for Ultra subs.",
+      "created_at": "2026-10-30T17:54:51+00:00",
+      "created_at_pt": "2026-10-30 10:54 PDT",
+      "created_at_cn": "2026-10-31 01:54 CST",
+      "age_hours": 1356.7,
+      "url": "https://x.com/alexalbert__/status/2116227345501880781",
+      "quoted": {
+        "id": "2116220869479428500",
+        "username": "claudeai",
+        "name": "Claude",
+        "text": "We’re renaming our Max plans: \n\nMax 5x → Max\nMax 20x → Ultra\n\nMax is still $100/month, and Ultra is still $200. If you’re a subscriber, there’s nothing you need to do.\n\nWe’re also removing the 5-hour limit for verified Ultra accounts, starting today with most existing subscribers. Newer accounts keep a temporary limit until they’re verified, which helps us prevent fraud and abuse. You'll get an email when it's removed.\n\nWeekly limits remain unchanged. View our plans here:  http://claude.com/pricing",
+        "url": "https://x.com/claudeai/status/2116220869479428500",
+        "avatar": "avatars/claudeai.jpg"
+      },
+      "metrics": {
+        "replies": 125,
+        "reposts": 4,
+        "likes": 413,
+        "quotes": 3
+      },
+      "edited": false,
+      "model": "claude",
+      "avatar": "avatars/alexalbert__.jpg"
+    },
+    {
+      "id": "2116227346869194935",
+      "username": "alexalbert__",
+      "name": "Alex Albert",
+      "org": "Anthropic",
+      "role": "operator",
+      "topics": [
+        "Claude"
+      ],
+      "level": "alert",
+      "reason": "removing the 5-hour limit",
+      "text": "short history on the plan and where it's at now https://x.com/mboverell/status/2116221457252659275?a=Alj9su7j0fAQE6dVWFA&s=20",
+      "created_at": "2026-10-30T17:54:51+00:00",
+      "created_at_pt": "2026-10-30 10:54 PDT",
+      "created_at_cn": "2026-10-31 01:54 CST",
+      "age_hours": 1356.7,
+      "url": "https://x.com/alexalbert__/status/2116227346869194935",
+      "quoted": {
+        "id": "2116221457252659275",
+        "username": "mboverell",
+        "name": "mike overell",
+        "text": "I lead product for Claude subscriptions. Today we're renaming our Max plans, and I want to explain why.\n\nWhen we launched our top plan in April 2025, it had a single limit: 5 hours. It gave you 20x Pro's limit, so we called it Max 20x. When we added weekly limits to Max 20x, we set them to 10x Pro's (the 5-hour limit stayed at 20x).\n\nI get that some new users assumed 20x applied to both limits. We could have done better here, and I'm sorry.\n\nThe Ultra plan keeps the weekly limit (10x Pro), but we're removing the 5-hour limit so you can keep building without getting blocked mid-session. This starts today and rolls out in stages. To help prevent fraud and abuse, a temporary limit applies until we've verified your account. You'll get an email when your limit is removed.\n\nWe've got more cooking and can't wait to share it. Thanks for building with Claude 🙏",
+        "url": "https://x.com/mboverell/status/2116221457252659275",
+        "avatar": "avatars/mboverell.jpg"
+      },
+      "metrics": {
+        "replies": 2,
+        "reposts": 0,
+        "likes": 40,
+        "quotes": 0
+      },
+      "edited": false,
+      "model": "claude",
+      "avatar": "avatars/alexalbert__.jpg"
+    }
+  ],
+  "info_count": 146,
+  "accounts": [
+    {
+      "username": "thsottiaux",
+      "name": "Tibo（Thibault Sottiaux）",
+      "org": "OpenAI",
+      "role": "operator",
+      "topics": [
+        "Codex",
+        "ChatGPT"
+      ],
+      "why": "Codex 和 ChatGPT 用量重置、banked reset 的主要发布人"
+    },
+    {
+      "username": "_mohansolo",
+      "name": "Varun Mohan",
+      "org": "Google DeepMind",
+      "role": "operator",
+      "topics": [
+        "Antigravity",
+        "Gemini"
+      ],
+      "why": "Antigravity 额度重置和模型档位调整的发布人"
+    },
+    {
+      "username": "antigravity",
+      "name": "Antigravity",
+      "org": "Google",
+      "role": "official",
+      "topics": [
+        "Antigravity"
+      ],
+      "why": "Antigravity 产品账号"
+    },
+    {
+      "username": "GoogleDeepMind",
+      "name": "Google DeepMind",
+      "org": "Google DeepMind",
+      "role": "official",
+      "topics": [
+        "Gemini",
+        "Antigravity"
+      ],
+      "why": "DeepMind 官方账号"
+    },
+    {
+      "username": "ClaudeDevs",
+      "name": "Claude Developers",
+      "org": "Anthropic",
+      "role": "operator",
+      "topics": [
+        "Claude",
+        "Claude Code"
+      ],
+      "why": "Claude / Claude Code 重置和限额变更的主要官方发布账号"
+    },
+    {
+      "username": "claudeai",
+      "name": "Claude",
+      "org": "Anthropic",
+      "role": "official",
+      "topics": [
+        "Claude"
+      ],
+      "why": "Claude 产品官方账号"
+    },
+    {
+      "username": "AnthropicAI",
+      "name": "Anthropic",
+      "org": "Anthropic",
+      "role": "official",
+      "topics": [
+        "Claude",
+        "Anthropic"
+      ],
+      "why": "Anthropic 公司官方账号"
+    },
+    {
+      "username": "lydiahallie",
+      "name": "Lydia Hallie",
+      "org": "Anthropic",
+      "role": "operator",
+      "topics": [
+        "Claude Code"
+      ],
+      "why": "Claude Code 团队，发过周限额重置"
+    },
+    {
+      "username": "alexalbert__",
+      "name": "Alex Albert",
+      "org": "Anthropic",
+      "role": "operator",
+      "topics": [
+        "Claude"
+      ],
+      "why": "Anthropic 员工，会转发或补充重置消息"
+    },
+    {
+      "username": "bcherny",
+      "name": "Boris Cherny",
+      "org": "Anthropic",
+      "role": "operator",
+      "topics": [
+        "Claude Code"
+      ],
+      "why": "Claude Code 负责人，偶尔转发重置说明"
+    },
+    {
+      "username": "OpenAI",
+      "name": "OpenAI",
+      "org": "OpenAI",
+      "role": "official",
+      "topics": [
+        "GPT",
+        "Codex",
+        "ChatGPT"
+      ],
+      "why": "OpenAI 官方账号"
+    },
+    {
+      "username": "sama",
+      "name": "Sam Altman",
+      "org": "OpenAI",
+      "role": "official",
+      "topics": [
+        "GPT",
+        "ChatGPT"
+      ],
+      "why": "OpenAI CEO，偶尔宣布福利或额度"
+    },
+    {
+      "username": "gdb",
+      "name": "Greg Brockman",
+      "org": "OpenAI",
+      "role": "official",
+      "topics": [
+        "GPT",
+        "Codex"
+      ],
+      "why": "OpenAI 联合创始人"
+    },
+    {
+      "username": "SpaceXSI",
+      "name": "SpaceX Super Intelligence",
+      "org": "xAI",
+      "role": "official",
+      "topics": [
+        "Grok"
+      ],
+      "why": "原 @xai 官方账号，现已改名为 @SpaceXSI"
+    },
+    {
+      "username": "grok",
+      "name": "Grok",
+      "org": "xAI",
+      "role": "official",
+      "topics": [
+        "Grok"
+      ],
+      "why": "Grok 产品官方账号"
+    },
+    {
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "org": "xAI",
+      "role": "official",
+      "topics": [
+        "Grok"
+      ],
+      "why": "会宣布 Grok 免费档、额度或福利"
+    },
+    {
+      "username": "bot",
+      "name": "Grok Bot",
+      "org": "xAI",
+      "role": "operator",
+      "topics": [
+        "Grok"
+      ],
+      "why": "Grok Bot 官方账号，发过全体用量重置"
+    }
+  ],
+  "arena": {
+    "publish_date": "2026-12-24",
+    "fetched_at": "2026-12-27T07:28:21.290088+00:00",
+    "stale": false,
+    "source_url": "https://lmarena.ai/leaderboard",
+    "categories": 5,
+    "highlights": {
+      "overall_top": {
+        "category": "overall",
+        "rank": 1,
+        "model_name": "GPT-6.3 Astra (Max)",
+        "raw_model_name": "GPT-6.3 Astra (Max)",
+        "org_id": "openai",
+        "org_name": "OpenAI",
+        "icon": "avatars/OpenAI.jpg",
+        "rating": 1547.5,
+        "ci_margin": 9.9,
+        "open_weight": false,
+        "license": "Proprietary",
+        "rank_delta": 0,
+        "is_new": false
+      },
+      "challenger_top": {
+        "category": "overall",
+        "rank": 2,
+        "model_name": "Gemini 4 Carbon (High)",
+        "raw_model_name": "Gemini 4 Carbon (High)",
+        "org_id": "google",
+        "org_name": "Google",
+        "icon": "avatars/GoogleDeepMind.jpg",
+        "rating": 1539.1,
+        "ci_margin": 6.4,
+        "open_weight": false,
+        "license": "Proprietary",
+        "rank_delta": 0,
+        "is_new": false,
+        "role": "runner_up",
+        "gap_to_top": -8.4
+      },
+      "coding_top": {
+        "category": "coding",
+        "rank": 1,
+        "model_name": "GPT-6.3 Astra (Max)",
+        "raw_model_name": "GPT-6.3 Astra (Max)",
+        "org_id": "openai",
+        "org_name": "OpenAI",
+        "icon": "avatars/OpenAI.jpg",
+        "rating": 1569.1,
+        "ci_margin": 22.0,
+        "open_weight": false,
+        "license": "Proprietary",
+        "rank_delta": 0,
+        "is_new": false
+      },
+      "webdev_top": {
+        "category": "webdev",
+        "rank": 1,
+        "model_name": "GPT-6.3 Astra (Max)",
+        "raw_model_name": "GPT-6.3 Astra (Max)",
+        "org_id": "openai",
+        "org_name": "OpenAI",
+        "icon": "avatars/OpenAI.jpg",
+        "rating": 1938.4,
+        "ci_margin": 18.2,
+        "open_weight": false,
+        "license": "Proprietary",
+        "rank_delta": 0,
+        "is_new": false
+      },
+      "open_weight_top": {
+        "category": "overall",
+        "rank": 15,
+        "model_name": "MiMo-V2.6-Pro",
+        "raw_model_name": "MiMo-V2.6-Pro",
+        "org_id": "xiaomi",
+        "org_name": "Xiaomi",
+        "icon": "avatars/Xiaomi.jpg",
+        "rating": 1492.4,
+        "ci_margin": 9.5,
+        "open_weight": true,
+        "license": "MIT",
+        "rank_delta": 1,
+        "is_new": false
+      },
+      "mover_top": {
+        "category": "overall",
+        "rank": 7,
+        "model_name": "Muse Wonder (Max)",
+        "raw_model_name": "Muse Wonder (Max)",
+        "org_id": "meta",
+        "org_name": "Meta",
+        "icon": "avatars/AIatMeta.png",
+        "rating": 1506.7,
+        "ci_margin": 5.1,
+        "open_weight": false,
+        "license": "Proprietary",
+        "rank_delta": 2,
+        "is_new": false,
+        "role": "top_climber"
+      },
+      "vision_top": {
+        "category": "vision",
+        "rank": 1,
+        "model_name": "GPT-6.3 Astra (Max)",
+        "raw_model_name": "GPT-6.3 Astra (Max)",
+        "org_id": "openai",
+        "org_name": "OpenAI",
+        "icon": "avatars/OpenAI.jpg",
+        "rating": 1379.8,
+        "ci_margin": 20.5,
+        "open_weight": false,
+        "license": "Proprietary",
+        "rank_delta": null,
+        "is_new": true
+      }
+    },
+    "endpoint": "arena.json"
+  },
+  "models": [
+    {
+      "id": "claude",
+      "name": "Claude",
+      "icon_user": "claudeai",
+      "summary": "圣诞福利：最高 2 倍用量，用到 2027年1月3日 16:00 PT。",
+      "summary_en": "Holiday promo: up to 2x usage · Through Jan 3, 2027, 4:00 PM PT.",
+      "active_perk": true,
+      "resets": 5,
+      "gap": "10 天",
+      "gap_en": "10d",
+      "probability": 4,
+      "launch": 3,
+      "incident": 1,
+      "other": 1,
+      "window": "07:00–17:00",
+      "forecast": {
+        "last": "2026-11-10",
+        "median": 10,
+        "next_on": "2026-11-20",
+        "overdue": true,
+        "skewed": false,
+        "calm_days": 18,
+        "calm_on": "2026-11-28",
+        "calm_overdue": true,
+        "mark_on": null
+      },
+      "icon": "avatars/claudeai.jpg"
+    },
+    {
+      "id": "codex",
+      "name": "Codex / ChatGPT",
+      "icon_user": "OpenAI",
+      "summary": "Business 团队免费 fast mode，用到 12月31日 23:59 PT；最近全员重置 12月26日。",
+      "summary_en": "Free fast mode for Business teams · Through Dec 31, 11:59 PM PT; latest reset Dec 26.",
+      "active_perk": true,
+      "resets": 31,
+      "gap": "3 天",
+      "gap_en": "3d",
+      "probability": 25,
+      "launch": 5,
+      "incident": 5,
+      "other": 21,
+      "window": "00:00–23:00",
+      "forecast": {
+        "last": "2026-12-26",
+        "median": 3,
+        "next_on": "2026-12-29",
+        "overdue": false,
+        "skewed": false,
+        "calm_days": 5,
+        "calm_on": "2026-12-31",
+        "calm_overdue": false,
+        "mark_on": "2026-12-29"
+      },
+      "icon": "avatars/OpenAI.jpg"
+    },
+    {
+      "id": "antigravity",
+      "name": "Antigravity",
+      "icon_user": "antigravity",
+      "summary": "当前没有待兑换福利，最近一次记录的重置是 12月24日。",
+      "summary_en": "No open perk. Latest recorded reset was Dec 24.",
+      "active_perk": false,
+      "resets": 12,
+      "gap": "5 天",
+      "gap_en": "5d",
+      "probability": 10,
+      "launch": 4,
+      "incident": 3,
+      "other": 5,
+      "window": "07:00–23:00",
+      "forecast": {
+        "last": "2026-12-24",
+        "median": 5,
+        "next_on": "2026-12-29",
+        "overdue": false,
+        "skewed": false,
+        "calm_days": 7,
+        "calm_on": "2026-12-31",
+        "calm_overdue": false,
+        "mark_on": "2026-12-29"
+      },
+      "icon": "avatars/antigravity.png"
+    },
+    {
+      "id": "grok",
+      "name": "Grok",
+      "icon_user": "grok",
+      "summary": "圣诞福利：全体周限额翻倍，用到 2027年1月4日。",
+      "summary_en": "Holiday promo: 2x weekly limits · Through Jan 4, 2027.",
+      "active_perk": true,
+      "resets": 5,
+      "gap": "16 天",
+      "gap_en": "16d",
+      "probability": 4,
+      "launch": 0,
+      "incident": 1,
+      "other": 4,
+      "window": "09:00–16:00",
+      "forecast": {
+        "last": "2026-11-09",
+        "median": 16,
+        "next_on": "2026-11-25",
+        "overdue": true,
+        "skewed": false,
+        "calm_days": 16,
+        "calm_on": "2026-11-25",
+        "calm_overdue": true,
+        "mark_on": null
+      },
+      "icon": "avatars/grok.jpg"
+    }
+  ],
+  "history_from": "2026-08-24",
+  "history_to": "2026-12-27",
+  "calendar": {
+    "months": [
+      {
+        "year": 2026,
+        "month": 8
+      },
+      {
+        "year": 2026,
+        "month": 9
+      },
+      {
+        "year": 2026,
+        "month": 10
+      },
+      {
+        "year": 2026,
+        "month": 11
+      },
+      {
+        "year": 2026,
+        "month": 12
+      },
+      {
+        "year": 2027,
+        "month": 1
+      }
+    ],
+    "marks": {
+      "2026-09-01": {
+        "kinds": [
+          "reset"
+        ],
+        "models": [
+          "claude",
+          "grok"
+        ],
+        "events": [
+          {
+            "model": "claude",
+            "kind": "reset",
+            "cause": "launch",
+            "title": "Fable 5.1 发布，全体 5 小时和周限额重置",
+            "title_en": "Fable 5.1 shipped with a reset of 5-hour and weekly limits for everyone",
+            "url": "https://clauderesets.com/resets/2026-09-01-all-users",
+            "at": ""
+          },
+          {
+            "model": "grok",
+            "kind": "reset",
+            "cause": "gift",
+            "title": "马斯克宣布又一次 Grok Bot 免费重置",
+            "title_en": "Elon announced another free Grok Bot token reset",
+            "url": "https://airesets.dev/resets/codex/",
+            "at": ""
+          }
+        ]
+      },
+      "2026-09-04": {
+        "kinds": [
+          "reset"
+        ],
+        "models": [
+          "claude",
+          "codex"
+        ],
+        "events": [
+          {
+            "model": "claude",
+            "kind": "reset",
+            "cause": "gift",
+            "title": "Claude Max 周限额被重置",
+            "title_en": "Weekly limits reset for Claude Max",
+            "url": "https://limitdigest.com/resets/claude/log/",
+            "at": ""
+          },
+          {
+            "model": "codex",
+            "kind": "reset",
+            "cause": "launch",
+            "title": "Astra 发布日，Plus / Pro / Business 得到 banked reset",
+            "title_en": "Full banked reset on Astra launch day for Plus, Pro and Business",
+            "url": "https://x.com/thsottiaux/status/2096035437299237298",
+            "at": ""
+          }
+        ]
+      },
+      "2026-09-22": {
+        "kinds": [
+          "reset"
+        ],
+        "models": [
+          "claude",
+          "codex"
+        ],
+        "events": [
+          {
+            "model": "claude",
+            "kind": "reset",
+            "cause": "launch",
+            "title": "Opus 5.5 发布，Pro / Max / Team 得到可保存的重置，用到 10 月 22 日",
+            "title_en": "Opus 5.5 launch included a saved reset for Pro, Max and Team, usable until Oct 22",
+            "url": "https://x.com/ClaudeDevs/status/2102438803013333469",
+            "at": ""
+          },
+          {
+            "model": "codex",
+            "kind": "reset",
+            "cause": "launch",
+            "title": "GPT-6 Sol 和 Luna 发布，约定的重置一起发出",
+            "title_en": "The promised reset went out with GPT-6 Sol and Luna",
+            "url": "https://x.com/thsottiaux/status/2102254445082116335",
+            "at": ""
+          }
+        ]
+      },
+      "2026-11-09": {
+        "kinds": [
+          "reset"
+        ],
+        "models": [
+          "claude",
+          "grok"
+        ],
+        "events": [
+          {
+            "model": "claude",
+            "kind": "reset",
+            "cause": "launch",
+            "title": "Fable 5.2 发布，按订阅时长给 Max / Ultra / Team 1 到 3 次 Fable 重置",
+            "title_en": "Fable 5.2 launch gave 1 to 3 saved Fable resets by subscription age",
+            "url": "https://didreset.com/sources/claudedevs",
+            "at": ""
+          },
+          {
+            "model": "grok",
+            "kind": "reset",
+            "cause": "incident",
+            "title": "万圣节限额被打满之后，全体 Grok Bot 周限额重置",
+            "title_en": "Weekly limits reset for all Grok Bot users after the Halloween cap",
+            "url": "https://reasonmachines.com/grokbot/usage-limit-changes",
+            "at": ""
+          }
+        ]
+      },
+      "2026-11-10": {
+        "kinds": [
+          "reset"
+        ],
+        "models": [
+          "claude"
+        ],
+        "events": [
+          {
+            "model": "claude",
+            "kind": "reset",
+            "cause": "incident",
+            "title": "多扣限额的问题修好后，Pro / Max / Ultra / Team 得到一次免费 full reset，用到 12 月 10 日",
+            "title_en": "After limits were draining too fast, one free full reset for Pro, Max, Ultra and Team, usable until Dec 10",
+            "url": "https://x.com/ClaudeDevs/status/2120275296637321476",
+            "at": ""
+          }
+        ]
+      },
+      "2026-12-21": {
+        "kinds": [
+          "perk"
+        ],
+        "models": [
+          "claude"
+        ],
+        "events": [
+          {
+            "model": "claude",
+            "kind": "perk",
+            "cause": "gift",
+            "title": "Claude 圣诞福利：符合条件的付费账号自动最高 2 倍用量至 2027 年 1 月 3 日",
+            "title_en": "Holiday promo: automatic up to 2x usage on eligible paid plans through Jan 3, 2027",
+            "url": "https://x.com/ClaudeDevs/status/2135099285721289000",
+            "at": ""
+          }
+        ]
+      },
+      "2027-01-03": {
+        "kinds": [
+          "due"
+        ],
+        "models": [
+          "claude"
+        ],
+        "events": [
+          {
+            "model": "claude",
+            "kind": "due",
+            "cause": "due",
+            "title": "圣诞福利：最高 2 倍用量 · 用到 2027年1月3日 16:00 PT",
+            "title_en": "Through Jan 3, 2027, 4:00 PM PT",
+            "url": "https://x.com/ClaudeDevs/status/2135099285721289000",
+            "at": "2027-01-03T16:00:00-08:00"
+          }
+        ]
+      },
+      "2026-08-30": {
+        "kinds": [
+          "reset"
+        ],
+        "models": [
+          "codex"
+        ],
+        "events": [
+          {
+            "model": "codex",
+            "kind": "reset",
+            "cause": "gift",
+            "title": "2500 万活跃用户，付费 Codex / Work 用量重置",
+            "title_en": "Paid Codex and ChatGPT Work usage reset for 25 million active users",
+            "url": "https://x.com/thsottiaux/status/2094252447271366730",
+            "at": ""
+          }
+        ]
+      },
+      "2026-09-03": {
+        "kinds": [
+          "reset"
+        ],
+        "models": [
+          "codex",
+          "antigravity"
+        ],
+        "events": [
+          {
+            "model": "codex",
+            "kind": "reset",
+            "cause": "incident",
+            "title": "还在等 Astra 的用户，按等待天数发 banked reset",
+            "title_en": "One banked reset per day users were still waiting for Astra",
+            "url": "https://x.com/thsottiaux/status/2095651088502591861",
+            "at": ""
+          },
+          {
+            "model": "antigravity",
+            "kind": "reset",
+            "cause": "incident",
+            "title": "Gemini 3.8 Flash 把 TPU 打满，重置 Gemini 额度让人继续用",
+            "title_en": "Gemini quotas reset while 3.8 Flash load melted TPUs",
+            "url": "https://www.agyresets.com/",
+            "at": ""
+          }
+        ]
+      },
+      "2026-09-08": {
+        "kinds": [
+          "reset"
+        ],
+        "models": [
+          "codex"
+        ],
+        "events": [
+          {
+            "model": "codex",
+            "kind": "reset",
+            "cause": "launch",
+            "title": "Astra 周，全体付费用量重置",
+            "title_en": "Astra-week usage reset reached every paid subscription",
+            "url": "https://x.com/thsottiaux/status/2097174560412246215",
+            "at": ""
+          }
+        ]
+      },
+      "2026-09-12": {
+        "kinds": [
+          "reset"
+        ],
+        "models": [
+          "codex"
+        ],
+        "events": [
+          {
+            "model": "codex",
+            "kind": "reset",
+            "cause": "incident",
+            "title": "Astra 质量问题处理后，相关用户用量重置",
+            "title_en": "Usage reset for Astra users after quality issues were addressed",
+            "url": "https://x.com/thsottiaux/status/2098685367058612394",
+            "at": ""
+          }
+        ]
+      },
+      "2026-09-26": {
+        "kinds": [
+          "reset"
+        ],
+        "models": [
+          "codex"
+        ],
+        "events": [
+          {
+            "model": "codex",
+            "kind": "reset",
+            "cause": "incident",
+            "title": "服务中断恢复后，用量重置已传完",
+            "title_en": "Reset propagated after the outage",
+            "url": "https://x.com/thsottiaux/status/2103911959544610829",
+            "at": ""
+          }
+        ]
+      },
+      "2026-10-02": {
+        "kinds": [
+          "reset"
+        ],
+        "models": [
+          "codex",
+          "grok"
+        ],
+        "events": [
+          {
+            "model": "codex",
+            "kind": "reset",
+            "cause": "incident",
+            "title": "GPT-6.1 Sol 起步变慢之后，付费账号全局重置",
+            "title_en": "Global reset for paid ChatGPT after the GPT-6.1 Sol slow start",
+            "url": "https://x.com/thsottiaux/status/2106131810921136451",
+            "at": ""
+          },
+          {
+            "model": "grok",
+            "kind": "reset",
+            "cause": "gift",
+            "title": "全体 Grok Bot 用量重置",
+            "title_en": "Usage limits reset for all Grok Bot users",
+            "url": "https://x.com/bot/status/2106083136002310193",
+            "at": ""
+          }
+        ]
+      },
+      "2026-10-06": {
+        "kinds": [
+          "reset"
+        ],
+        "models": [
+          "codex"
+        ],
+        "events": [
+          {
+            "model": "codex",
+            "kind": "reset",
+            "cause": "gift",
+            "title": "28 天系列第 2 天，社区投票后全体重置",
+            "title_en": "Day 2 of the 28-day run: a community vote picked a full reset",
+            "url": "https://x.com/thsottiaux/status/2107676072871600470",
+            "at": ""
+          }
+        ]
+      },
+      "2026-10-07": {
+        "kinds": [
+          "reset"
+        ],
+        "models": [
+          "codex"
+        ],
+        "events": [
+          {
+            "model": "codex",
+            "kind": "reset",
+            "cause": "launch",
+            "title": "GPT-6 进入 Chat，同时给每个付费账号装入 banked reset",
+            "title_en": "GPT-6 reached Chat and a banked reset was loaded into every paid account",
+            "url": "https://x.com/thsottiaux/status/2107913674593644711",
+            "at": ""
+          }
+        ]
+      },
+      "2026-10-10": {
+        "kinds": [
+          "reset"
+        ],
+        "models": [
+          "codex"
+        ],
+        "events": [
+          {
+            "model": "codex",
+            "kind": "reset",
+            "cause": "gift",
+            "title": "28 天系列第 6 天，全局重置",
+            "title_en": "Day 6 global reset, later marked all propagated",
+            "url": "https://x.com/thsottiaux/status/2109045220411351517",
+            "at": ""
+          }
+        ]
+      },
+      "2026-10-12": {
+        "kinds": [
+          "reset"
+        ],
+        "models": [
+          "codex"
+        ],
+        "events": [
+          {
+            "model": "codex",
+            "kind": "reset",
+            "cause": "gift",
+            "title": "28 天系列第 8 天，全局重置",
+            "title_en": "Day 8 global reset, confirmed done",
+            "url": "https://x.com/thsottiaux/status/2109812216212099456",
+            "at": ""
+          }
+        ]
+      },
+      "2026-10-14": {
+        "kinds": [
+          "reset"
+        ],
+        "models": [
+          "codex"
+        ],
+        "events": [
+          {
+            "model": "codex",
+            "kind": "reset",
+            "cause": "gift",
+            "title": "28 天系列第 10 天，全局重置",
+            "title_en": "Day 10 global reset",
+            "url": "https://x.com/thsottiaux/status/2110595484180214059",
+            "at": ""
+          }
+        ]
+      },
+      "2026-10-17": {
+        "kinds": [
+          "reset"
+        ],
+        "models": [
+          "codex"
+        ],
+        "events": [
+          {
+            "model": "codex",
+            "kind": "reset",
+            "cause": "gift",
+            "title": "28 天系列第 13 天，全局重置",
+            "title_en": "Day 13 global reset, confirmed done",
+            "url": "https://x.com/thsottiaux/status/2111492673890824348",
+            "at": ""
+          }
+        ]
+      },
+      "2026-10-19": {
+        "kinds": [
+          "reset"
+        ],
+        "models": [
+          "codex"
+        ],
+        "events": [
+          {
+            "model": "codex",
+            "kind": "reset",
+            "cause": "gift",
+            "title": "28 天系列第 15 天，全局重置",
+            "title_en": "Day 15 global reset",
+            "url": "https://x.com/thsottiaux/status/2112432076767289678",
+            "at": ""
+          }
+        ]
+      },
+      "2026-10-21": {
+        "kinds": [
+          "reset"
+        ],
+        "models": [
+          "codex"
+        ],
+        "events": [
+          {
+            "model": "codex",
+            "kind": "reset",
+            "cause": "gift",
+            "title": "28 天系列第 17 天，全局重置",
+            "title_en": "Day 17 global reset, landing before 10am PT",
+            "url": "https://x.com/thsottiaux/status/2113162277688070445",
+            "at": ""
+          }
+        ]
+      },
+      "2026-10-22": {
+        "kinds": [
+          "reset"
+        ],
+        "models": [
+          "codex"
+        ],
+        "events": [
+          {
+            "model": "codex",
+            "kind": "reset",
+            "cause": "gift",
+            "title": "28 天系列第 18 天，全局重置",
+            "title_en": "Day 18 global reset, landing before 10am PT",
+            "url": "https://x.com/thsottiaux/status/2113492187770175603",
+            "at": ""
+          }
+        ]
+      },
+      "2026-10-24": {
+        "kinds": [
+          "reset"
+        ],
+        "models": [
+          "codex"
+        ],
+        "events": [
+          {
+            "model": "codex",
+            "kind": "reset",
+            "cause": "gift",
+            "title": "28 天系列第 20 天，全局重置",
+            "title_en": "Day 20 global reset, confirmed propagated",
+            "url": "https://x.com/thsottiaux/status/2114200152701575656",
+            "at": ""
+          }
+        ]
+      },
+      "2026-10-25": {
+        "kinds": [
+          "reset"
+        ],
+        "models": [
+          "codex"
+        ],
+        "events": [
+          {
+            "model": "codex",
+            "kind": "reset",
+            "cause": "gift",
+            "title": "28 天系列第 21 天，全局重置",
+            "title_en": "Day 21 global reset",
+            "url": "https://x.com/thsottiaux/status/2114588174249071102",
+            "at": ""
+          }
+        ]
+      },
+      "2026-10-26": {
+        "kinds": [
+          "perk"
+        ],
+        "models": [
+          "codex"
+        ],
+        "events": [
+          {
+            "model": "codex",
+            "kind": "perk",
+            "cause": "launch",
+            "title": "GPT-6.1 Terra 回来，用量是 Sol 的 2 倍",
+            "title_en": "GPT-6.1 Terra returned and gives 2x the usage of GPT-6.1 Sol",
+            "url": "https://x.com/thsottiaux/status/2114800277677092936",
+            "at": ""
+          }
+        ]
+      },
+      "2026-10-27": {
+        "kinds": [
+          "reset"
+        ],
+        "models": [
+          "codex"
+        ],
+        "events": [
+          {
+            "model": "codex",
+            "kind": "reset",
+            "cause": "gift",
+            "title": "28 天系列第 23 天，全局重置",
+            "title_en": "Day 23 global reset, landing by midnight PT",
+            "url": "https://x.com/thsottiaux/status/2115273064481218829",
+            "at": ""
+          }
+        ]
+      },
+      "2026-10-29": {
+        "kinds": [
+          "perk"
+        ],
+        "models": [
+          "codex"
+        ],
+        "events": [
+          {
+            "model": "codex",
+            "kind": "perk",
+            "cause": "gift",
+            "title": "Pro 100/200/500 和 Business Premium 用量翻倍",
+            "title_en": "Usage limits doubled for Pro 100/200/500 and Business Premium",
+            "url": "https://x.com/thsottiaux/status/2115850175868727621",
+            "at": ""
+          }
+        ]
+      },
+      "2026-10-31": {
+        "kinds": [
+          "reset"
+        ],
+        "models": [
+          "codex"
+        ],
+        "events": [
+          {
+            "model": "codex",
+            "kind": "reset",
+            "cause": "gift",
+            "title": "28 天系列第 27 天，banked reset 1/2",
+            "title_en": "Day 27 banked reset, first of two",
+            "url": "https://x.com/thsottiaux/status/2116692529970311254",
+            "at": ""
+          }
+        ]
+      },
+      "2026-11-01": {
+        "kinds": [
+          "reset"
+        ],
+        "models": [
+          "codex"
+        ],
+        "events": [
+          {
+            "model": "codex",
+            "kind": "reset",
+            "cause": "gift",
+            "title": "28 天系列第 28 天，banked reset 2/2",
+            "title_en": "Day 28 banked reset, closing the 28-day run",
+            "url": "https://x.com/thsottiaux/status/2117035794678546764",
+            "at": ""
+          }
+        ]
+      },
+      "2026-11-12": {
+        "kinds": [
+          "reset"
+        ],
+        "models": [
+          "codex"
+        ],
+        "events": [
+          {
+            "model": "codex",
+            "kind": "reset",
+            "cause": "gift",
+            "title": "banked reset 已打开，会进到各个账号",
+            "title_en": "A banked reset was activated and set to land in accounts",
+            "url": "https://x.com/thsottiaux",
+            "at": ""
+          }
+        ]
+      },
+      "2026-11-23": {
+        "kinds": [
+          "perk",
+          "reset"
+        ],
+        "models": [
+          "codex",
+          "antigravity"
+        ],
+        "events": [
+          {
+            "model": "codex",
+            "kind": "perk",
+            "cause": "gift",
+            "title": "11 月 30 日前新建的 ChatGPT Business 工作区，用量翻倍到 12 月 31 日",
+            "title_en": "Business workspaces created by Nov 30 get double usage through Dec 31",
+            "url": "https://x.com/thsottiaux/status/2124922313019953319",
+            "at": ""
+          },
+          {
+            "model": "antigravity",
+            "kind": "reset",
+            "cause": "launch",
+            "title": "模型分档升级，重置全体 Gemini 额度；Pro 开放 Carbon，所有人开放 Hydrogen",
+            "title_en": "Gemini quotas reset while tiers changed: Carbon for Pro, Hydrogen for everyone",
+            "url": "https://x.com/_mohansolo/status/2124960419429458207",
+            "at": ""
+          }
+        ]
+      },
+      "2026-11-24": {
+        "kinds": [
+          "reset"
+        ],
+        "models": [
+          "codex"
+        ],
+        "events": [
+          {
+            "model": "codex",
+            "kind": "reset",
+            "cause": "gift",
+            "title": "ChatGPT Business 团队获 banked reset，并免费开放 fast mode 至 12 月 31 日",
+            "title_en": "ChatGPT Business teams received a banked reset and free fast mode through Dec 31",
+            "url": "https://x.com/thsottiaux/status/2125299248782778588",
+            "at": ""
+          }
+        ]
+      },
+      "2026-11-25": {
+        "kinds": [
+          "reset"
+        ],
+        "models": [
+          "codex",
+          "antigravity"
+        ],
+        "events": [
+          {
+            "model": "codex",
+            "kind": "reset",
+            "cause": "incident",
+            "title": "GPT-6.2 计费故障致歉，给 Go / Plus / Pro / Business 发一次 banked reset",
+            "title_en": "One banked reset for Go, Plus, Pro and Business after a GPT-6.2 billing mistake",
+            "url": "https://x.com/thsottiaux/status/2125784147889393806",
+            "at": ""
+          },
+          {
+            "model": "antigravity",
+            "kind": "reset",
+            "cause": "gift",
+            "title": "感恩节重置全体 Antigravity 用户的 Gemini 额度",
+            "title_en": "Thanksgiving Gemini quota reset for all Antigravity users",
+            "url": "https://x.com/_mohansolo/status/2125851902009311306",
+            "at": ""
+          }
+        ]
+      },
+      "2026-12-01": {
+        "kinds": [
+          "reset"
+        ],
+        "models": [
+          "codex"
+        ],
+        "events": [
+          {
+            "model": "codex",
+            "kind": "reset",
+            "cause": "gift",
+            "title": "全局重置完成传播",
+            "title_en": "Global reset finished propagating",
+            "url": "https://x.com/thsottiaux/status/2127987172976529572",
+            "at": ""
+          }
+        ]
+      },
+      "2026-12-02": {
+        "kinds": [
+          "reset"
+        ],
+        "models": [
+          "codex"
+        ],
+        "events": [
+          {
+            "model": "codex",
+            "kind": "reset",
+            "cause": "gift",
+            "title": "连续第二天全局重置完成",
+            "title_en": "Back-to-back global reset confirmed done",
+            "url": "https://x.com/thsottiaux/status/2128395632465576043",
+            "at": ""
+          }
+        ]
+      },
+      "2026-12-11": {
+        "kinds": [
+          "reset"
+        ],
+        "models": [
+          "codex"
+        ],
+        "events": [
+          {
+            "model": "codex",
+            "kind": "reset",
+            "cause": "launch",
+            "title": "GPT-6.3 Astra 上线与 OpenAI 11 周年，全局重置落地",
+            "title_en": "Global reset landed for GPT-6.3 Astra launch and OpenAI's 11th birthday",
+            "url": "https://x.com/thsottiaux/status/2131602423676641488",
+            "at": ""
+          }
+        ]
+      },
+      "2026-12-19": {
+        "kinds": [
+          "reset"
+        ],
+        "models": [
+          "codex"
+        ],
+        "events": [
+          {
+            "model": "codex",
+            "kind": "reset",
+            "cause": "gift",
+            "title": "GPT-6.3 Astra 节日全局重置回到 100%",
+            "title_en": "Holiday GPT-6.3 Astra reset brought accounts back to 100%",
+            "url": "https://x.com/thsottiaux/status/2134413765903069224",
+            "at": ""
+          }
+        ]
+      },
+      "2026-12-25": {
+        "kinds": [
+          "reset"
+        ],
+        "models": [
+          "codex"
+        ],
+        "events": [
+          {
+            "model": "codex",
+            "kind": "reset",
+            "cause": "gift",
+            "title": "圣诞节第一波 Codex 全局重置落地（太平洋 13:00 前完成）",
+            "title_en": "Christmas Day wave 1 global Codex reset landed before 1pm PST",
+            "url": "https://x.com/thsottiaux/status/2136547424890200433",
+            "at": ""
+          }
+        ]
+      },
+      "2026-12-26": {
+        "kinds": [
+          "reset"
+        ],
+        "models": [
+          "codex"
+        ],
+        "events": [
+          {
+            "model": "codex",
+            "kind": "reset",
+            "cause": "gift",
+            "title": "圣诞节第二波 Codex 全局重置完成（Plus 卡顿已修复），并预告次日第三波",
+            "title_en": "Holiday wave 2 global Codex reset completed (Plus unstuck), with wave 3 announced for the next day",
+            "url": "https://x.com/thsottiaux/status/2136995950824673692",
+            "at": ""
+          }
+        ]
+      },
+      "2026-12-31": {
+        "kinds": [
+          "due"
+        ],
+        "models": [
+          "codex"
+        ],
+        "events": [
+          {
+            "model": "codex",
+            "kind": "due",
+            "cause": "due",
+            "title": "Business 团队免费 fast mode · 用到 12月31日 23:59 PT",
+            "title_en": "Through Dec 31, 11:59 PM PT",
+            "url": "https://x.com/thsottiaux/status/2125299248782778588",
+            "at": "2026-12-31T23:59:00-08:00"
+          },
+          {
+            "model": "codex",
+            "kind": "due",
+            "cause": "due",
+            "title": "ChatGPT Business 用量翻倍用到这天",
+            "title_en": "ChatGPT Business doubled usage runs through this day",
+            "url": "https://x.com/thsottiaux/status/2124922313019953319",
+            "at": "2026-12-31T23:59:00-08:00"
+          }
+        ]
+      },
+      "2026-11-30": {
+        "kinds": [
+          "due",
+          "reset"
+        ],
+        "models": [
+          "codex",
+          "antigravity"
+        ],
+        "events": [
+          {
+            "model": "codex",
+            "kind": "due",
+            "cause": "due",
+            "title": "新建工作区，用量翻倍到 12月31日 · 11月30日前",
+            "title_en": "Create by Nov 30",
+            "url": "https://x.com/thsottiaux/status/2124922313019953319",
+            "at": "2026-11-30T23:59:00-08:00"
+          },
+          {
+            "model": "antigravity",
+            "kind": "reset",
+            "cause": "launch",
+            "title": "Gemini 3.8 Flash 与 Argon 退出 AGY，重置全体 Gemini 额度",
+            "title_en": "Gemini quotas reset as 3.8 Flash and Argon left AGY to consolidate around Neon",
+            "url": "https://x.com/_mohansolo/status/2127648858826223888",
+            "at": ""
+          }
+        ]
+      },
+      "2026-12-29": {
+        "kinds": [
+          "guess"
+        ],
+        "models": [
+          "codex",
+          "antigravity"
+        ],
+        "events": [
+          {
+            "model": "codex",
+            "kind": "guess",
+            "cause": "guess",
+            "title": "按中位间隔估计的下一次，不是已经发布的公告。",
+            "title_en": "Estimated from the median gap. Not an announced reset.",
+            "url": "",
+            "at": ""
+          },
+          {
+            "model": "antigravity",
+            "kind": "guess",
+            "cause": "guess",
+            "title": "按中位间隔估计的下一次，不是已经发布的公告。",
+            "title_en": "Estimated from the median gap. Not an announced reset.",
+            "url": "",
+            "at": ""
+          }
+        ]
+      },
+      "2026-09-16": {
+        "kinds": [
+          "reset"
+        ],
+        "models": [
+          "antigravity"
+        ],
+        "events": [
+          {
+            "model": "antigravity",
+            "kind": "reset",
+            "cause": "incident",
+            "title": "Gemini 3.8 Flash 加载错误修好后，补发全体额度重置",
+            "title_en": "Quota resets rolled out after the Gemini 3.8 Flash load errors were fixed",
+            "url": "https://www.agyresets.com/",
+            "at": ""
+          }
+        ]
+      },
+      "2026-10-16": {
+        "kinds": [
+          "reset"
+        ],
+        "models": [
+          "antigravity"
+        ],
+        "events": [
+          {
+            "model": "antigravity",
+            "kind": "reset",
+            "cause": "launch",
+            "title": "Argon 和 Gemini 当周上线热度后，全体重置这两档额度",
+            "title_en": "Argon and Gemini quotas reset for everyone after that week's launch interest",
+            "url": "https://www.agyresets.com/",
+            "at": ""
+          }
+        ]
+      },
+      "2026-11-06": {
+        "kinds": [
+          "reset"
+        ],
+        "models": [
+          "antigravity"
+        ],
+        "events": [
+          {
+            "model": "antigravity",
+            "kind": "reset",
+            "cause": "gift",
+            "title": "本周更新较多，重置全体 Gemini 和 Argon 额度",
+            "title_en": "Gemini and Argon quotas reset so people could build over the weekend",
+            "url": "https://www.agyresets.com/",
+            "at": ""
+          }
+        ]
+      },
+      "2026-11-13": {
+        "kinds": [
+          "reset"
+        ],
+        "models": [
+          "antigravity"
+        ],
+        "events": [
+          {
+            "model": "antigravity",
+            "kind": "reset",
+            "cause": "gift",
+            "title": "连续发版一周，重置全体 Gemini 额度",
+            "title_en": "Gemini quota reset to mark a week of shipping",
+            "url": "https://www.agyresets.com/",
+            "at": ""
+          }
+        ]
+      },
+      "2026-11-17": {
+        "kinds": [
+          "reset"
+        ],
+        "models": [
+          "antigravity"
+        ],
+        "events": [
+          {
+            "model": "antigravity",
+            "kind": "reset",
+            "cause": "launch",
+            "title": "Antigravity 一周年，全体全模型额度重置",
+            "title_en": "Quota reset across all models for Antigravity's first anniversary",
+            "url": "https://www.agyresets.com/",
+            "at": ""
+          }
+        ]
+      },
+      "2026-11-21": {
+        "kinds": [
+          "reset"
+        ],
+        "models": [
+          "antigravity"
+        ],
+        "events": [
+          {
+            "model": "antigravity",
+            "kind": "reset",
+            "cause": "incident",
+            "title": "Neon 缓存命中太低、额度烧得快，修好后重置全体 Gemini 额度，同样额度能多做约 22%",
+            "title_en": "Gemini quota reset after a Neon cache fix; the same quota now goes about 22% further",
+            "url": "https://www.agyresets.com/",
+            "at": ""
+          }
+        ]
+      },
+      "2026-12-05": {
+        "kinds": [
+          "reset"
+        ],
+        "models": [
+          "antigravity"
+        ],
+        "events": [
+          {
+            "model": "antigravity",
+            "kind": "reset",
+            "cause": "gift",
+            "title": "Antigravity 周活破 500 万，重置全体 Gemini 额度",
+            "title_en": "Gemini quota reset for everyone as Antigravity reached 5M weekly active users",
+            "url": "https://x.com/_mohansolo/status/2129336314948681895",
+            "at": ""
+          }
+        ]
+      },
+      "2026-12-24": {
+        "kinds": [
+          "reset"
+        ],
+        "models": [
+          "antigravity"
+        ],
+        "events": [
+          {
+            "model": "antigravity",
+            "kind": "reset",
+            "cause": "gift",
+            "title": "平安夜重置全体 Gemini 额度，且不再推迟个人每周刷新时间",
+            "title_en": "Christmas Eve Gemini quota reset without pushing back personal weekly refresh timers",
+            "url": "https://x.com/_mohansolo/status/2136233307503525904",
+            "at": ""
+          }
+        ]
+      },
+      "2026-08-26": {
+        "kinds": [
+          "reset"
+        ],
+        "models": [
+          "grok"
+        ],
+        "events": [
+          {
+            "model": "grok",
+            "kind": "reset",
+            "cause": "gift",
+            "title": "SuperGrok 和 Cursor Pro 开通 Grok Bot，并重置全体周限额",
+            "title_en": "Grok Bot opened to SuperGrok and Cursor Pro, with a weekly reset for everyone",
+            "url": "https://www.grokati.com/articles/2026-08-26-grok-bot-opens-to-supergrok-and-cursor-pro",
+            "at": ""
+          }
+        ]
+      },
+      "2026-09-05": {
+        "kinds": [
+          "reset"
+        ],
+        "models": [
+          "grok"
+        ],
+        "events": [
+          {
+            "model": "grok",
+            "kind": "reset",
+            "cause": "gift",
+            "title": "全体 Grok Bot 用量重置",
+            "title_en": "Usage limits reset for all Grok Bot users",
+            "url": "https://airesets.dev/news/grok-bot-sep5-reset-2026-09-05/",
+            "at": ""
+          }
+        ]
+      },
+      "2026-12-22": {
+        "kinds": [
+          "perk"
+        ],
+        "models": [
+          "grok"
+        ],
+        "events": [
+          {
+            "model": "grok",
+            "kind": "perk",
+            "cause": "gift",
+            "title": "Grok Bot 全体用户周限额翻倍至 2027 年 1 月 4 日",
+            "title_en": "Weekly limits doubled for all Grok Bot users through Jan 4, 2027",
+            "url": "https://x.com/bot/status/2135511441415491678",
+            "at": ""
+          }
+        ]
+      },
+      "2027-01-04": {
+        "kinds": [
+          "due"
+        ],
+        "models": [
+          "grok"
+        ],
+        "events": [
+          {
+            "model": "grok",
+            "kind": "due",
+            "cause": "due",
+            "title": "圣诞福利：全体周限额翻倍 · 用到 2027年1月4日",
+            "title_en": "Through Jan 4, 2027",
+            "url": "https://x.com/bot/status/2135511441415491678",
+            "at": "2027-01-04T23:59:00-08:00"
+          }
+        ]
+      }
+    },
+    "span_note": "概率是 2026-08-24 至 2026-12-27（共 126 天）里出现公开重置公告的天数占比，不是账户自动刷新的概率。",
+    "span_note_en": "Probability is the share of days from 2026-08-24 to 2026-12-27 (126 days) with a public reset post, not your account's automatic refresh."
+  },
+  "icons": {
+    "claude": "avatars/claudeai.jpg",
+    "codex": "avatars/OpenAI.jpg",
+    "antigravity": "avatars/antigravity.png",
+    "grok": "avatars/grok.jpg"
+  }
+}

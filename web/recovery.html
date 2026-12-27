@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#101315">
+  <title>精力恢复 · 民航AI工程师</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="recovery.css">
+  <script type="module" src="recovery.mjs"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <div class="brand">
+        <svg viewBox="0 0 28 24" aria-hidden="true"><path d="M1 12h5L11 3l5 18 5-9h6"/></svg>
+        RESET BOARD
+      </div>
+      <a href="index.html">额度看板 <span aria-hidden="true">↗</span></a>
+    </header>
+    <noscript>请启用 JavaScript 以使用精力恢复清单。</noscript>
+    <div class="layout">
+      <section class="assessment" aria-label="精力自评">
+        <div class="status">
+          <div>
+            <div class="meta"><time id="clock"></time><span id="label"></span></div>
+            <h1 id="title" aria-live="polite">精力恢复</h1>
+            <p id="reason"></p>
+          </div>
+          <svg class="dial" viewBox="0 0 108 108" aria-hidden="true">
+            <circle class="track" cx="54" cy="54" r="48" pathLength="120"/>
+            <circle id="arc" cx="54" cy="54" r="42" pathLength="100" transform="rotate(-90 54 54)"/>
+            <path class="moon" d="M56 35A19 19 0 1 0 73 57A16 16 0 0 1 56 35ZM67 33V43M62 38H72"/>
+            <path class="sun" d="M43 54a11 11 0 1 0 22 0a11 11 0 1 0-22 0M54 32v5M54 71v5M32 54h5M71 54h5M38 38l4 4M66 66l4 4M38 70l4-4M66 42l4-4"/>
+            <path class="done" d="M37 54l12 12 22-24"/>
+          </svg>
+        </div>
+        <div class="inputs">
+          <div class="choice" role="group" aria-label="当前精力">
+            <span>当前精力</span>
+            <div>
+              <button data-energy="high">充足</button>
+              <button data-energy="mid">一般</button>
+              <button data-energy="low">见底</button>
+            </div>
+          </div>
+          <div class="choice" role="group" aria-label="连续工作时长">
+            <span>连续工作</span>
+            <div>
+              <button data-work="0">&lt; 1h</button>
+              <button data-work="60">1–2h</button>
+              <button data-work="120">≥ 2h</button>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="protocol" aria-labelledby="heading">
+        <div class="progress">
+          <h2 id="heading"></h2>
+          <span id="count" aria-live="polite"></span>
+        </div>
+        <div class="steps">
+          <button data-step="0"></button>
+          <button data-step="1"></button>
+          <button data-step="2"></button>
+        </div>
+        <button id="start"></button>
+      </section>
+    </div>
+    <footer><span>民航AI工程师</span><span id="storage" role="status">仅保存在本机</span></footer>
+  </main>
+</body>
+</html>

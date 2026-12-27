@@ -1,0 +1,29 @@
+{
+  "checked_at": "2026-12-27T15:15:37.892508+00:00",
+  "new_alerts": [],
+  "new_watches": [],
+  "new_info": [],
+  "errors": [],
+  "counts": {
+    "thsottiaux": 20,
+    "_mohansolo": 17,
+    "antigravity": 14,
+    "GoogleDeepMind": 13,
+    "ClaudeDevs": 20,
+    "claudeai": 9,
+    "AnthropicAI": 13,
+    "lydiahallie": 19,
+    "alexalbert__": 18,
+    "bcherny": 5,
+    "OpenAI": 13,
+    "sama": 10,
+    "gdb": 18,
+    "SpaceXSI": 19,
+    "grok": 13,
+    "elonmusk": 5,
+    "bot": 19
+  },
+  "attempted_at": "2026-12-27T15:15:37.892508+00:00",
+  "all_failed": false,
+  "last_success_at": "2026-12-27T15:15:37.892508+00:00"
+}

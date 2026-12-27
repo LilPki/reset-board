@@ -1,0 +1,140 @@
+{
+  "accounts": [
+    {
+      "username": "thsottiaux",
+      "name": "Tibo（Thibault Sottiaux）",
+      "org": "OpenAI",
+      "role": "operator",
+      "topics": ["Codex", "ChatGPT"],
+      "why": "Codex 和 ChatGPT 用量重置、banked reset 的主要发布人"
+    },
+    {
+      "username": "_mohansolo",
+      "name": "Varun Mohan",
+      "org": "Google DeepMind",
+      "role": "operator",
+      "topics": ["Antigravity", "Gemini"],
+      "why": "Antigravity 额度重置和模型档位调整的发布人"
+    },
+    {
+      "username": "antigravity",
+      "name": "Antigravity",
+      "org": "Google",
+      "role": "official",
+      "topics": ["Antigravity"],
+      "why": "Antigravity 产品账号"
+    },
+    {
+      "username": "GoogleDeepMind",
+      "name": "Google DeepMind",
+      "org": "Google DeepMind",
+      "role": "official",
+      "topics": ["Gemini", "Antigravity"],
+      "why": "DeepMind 官方账号"
+    },
+    {
+      "username": "ClaudeDevs",
+      "name": "Claude Developers",
+      "org": "Anthropic",
+      "role": "operator",
+      "topics": ["Claude", "Claude Code"],
+      "why": "Claude / Claude Code 重置和限额变更的主要官方发布账号"
+    },
+    {
+      "username": "claudeai",
+      "name": "Claude",
+      "org": "Anthropic",
+      "role": "official",
+      "topics": ["Claude"],
+      "why": "Claude 产品官方账号"
+    },
+    {
+      "username": "AnthropicAI",
+      "name": "Anthropic",
+      "org": "Anthropic",
+      "role": "official",
+      "topics": ["Claude", "Anthropic"],
+      "why": "Anthropic 公司官方账号"
+    },
+    {
+      "username": "lydiahallie",
+      "name": "Lydia Hallie",
+      "org": "Anthropic",
+      "role": "operator",
+      "topics": ["Claude Code"],
+      "why": "Claude Code 团队，发过周限额重置"
+    },
+    {
+      "username": "alexalbert__",
+      "name": "Alex Albert",
+      "org": "Anthropic",
+      "role": "operator",
+      "topics": ["Claude"],
+      "why": "Anthropic 员工，会转发或补充重置消息"
+    },
+    {
+      "username": "bcherny",
+      "name": "Boris Cherny",
+      "org": "Anthropic",
+      "role": "operator",
+      "topics": ["Claude Code"],
+      "why": "Claude Code 负责人，偶尔转发重置说明"
+    },
+    {
+      "username": "OpenAI",
+      "name": "OpenAI",
+      "org": "OpenAI",
+      "role": "official",
+      "topics": ["GPT", "Codex", "ChatGPT"],
+      "why": "OpenAI 官方账号"
+    },
+    {
+      "username": "sama",
+      "name": "Sam Altman",
+      "org": "OpenAI",
+      "role": "official",
+      "topics": ["GPT", "ChatGPT"],
+      "why": "OpenAI CEO，偶尔宣布福利或额度"
+    },
+    {
+      "username": "gdb",
+      "name": "Greg Brockman",
+      "org": "OpenAI",
+      "role": "official",
+      "topics": ["GPT", "Codex"],
+      "why": "OpenAI 联合创始人"
+    },
+    {
+      "username": "SpaceXSI",
+      "name": "SpaceX Super Intelligence",
+      "org": "xAI",
+      "role": "official",
+      "topics": ["Grok"],
+      "why": "原 @xai 官方账号，现已改名为 @SpaceXSI"
+    },
+    {
+      "username": "grok",
+      "name": "Grok",
+      "org": "xAI",
+      "role": "official",
+      "topics": ["Grok"],
+      "why": "Grok 产品官方账号"
+    },
+    {
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "org": "xAI",
+      "role": "official",
+      "topics": ["Grok"],
+      "why": "会宣布 Grok 免费档、额度或福利"
+    },
+    {
+      "username": "bot",
+      "name": "Grok Bot",
+      "org": "xAI",
+      "role": "operator",
+      "topics": ["Grok"],
+      "why": "Grok Bot 官方账号，发过全体用量重置"
+    }
+  ]
+}

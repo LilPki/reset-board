@@ -1,0 +1,2595 @@
+{
+  "seen": {
+    "2125027477877887231": {
+      "username": "thsottiaux",
+      "text": "Worth listening to if you're curious what goes on in the minds of the people at OpenAI who are obsessively trying to patch all the flaws in OSS software and infrastructure we all rely on",
+      "level": "info",
+      "seen_at": "2026-11-24T01:49:49.368226+00:00"
+    },
+    "2124998553856844186": {
+      "username": "thsottiaux",
+      "text": "You should feel a significant jump in quality of answers on ChatGPT once rolled out to you.\n\nTogether with all the investments we are making across simplifying the app, making it faster and merging chat & work, it's going to be quite the improvement in day to day experience by the end of the year.",
+      "level": "info",
+      "seen_at": "2026-11-24T01:49:49.368226+00:00"
+    },
+    "2124923055072043052": {
+      "username": "thsottiaux",
+      "text": "Inside OpenAI, dots are quickly becoming the primary way to get things done. We have dots building the dots system.",
+      "level": "info",
+      "seen_at": "2026-11-24T01:49:49.368226+00:00"
+    },
+    "2124922313019953319": {
+      "username": "thsottiaux",
+      "text": "New ChatGPT Business workspaces created by Nov 30 get double the included usage for every seat type through Dec 31. \n\nAlready on Business? We will have a gift for you, too. Stay tuned 👀 https://t.co/Lw8q9Qw00r",
+      "level": "alert",
+      "seen_at": "2026-11-24T01:49:49.368226+00:00"
+    },
+    "2125002306584506750": {
+      "username": "_mohansolo",
+      "text": "Antigravity now has checklists so you have visibility into long running tasks!\n\nThis is very useful for your hardest tasks when you don’t want to have side chats. This was one of the biggest issues with the experience and most requested features.\n\nKeep shipping with Neon! https://t.co/XA9geTECuR",
+      "level": "info",
+      "seen_at": "2026-11-24T01:49:49.368226+00:00"
+    },
+    "2124971131312734707": {
+      "username": "_mohansolo",
+      "text": "One more thing…\n\nAs part of this change, we’re also getting rid of the separate Argon bucket for paid Pro users. The capacity from that is moving to the general Gemini bucket, so you can also just use more Argon, Carbon, and (most importantly) Neon!",
+      "level": "alert",
+      "seen_at": "2026-11-24T01:49:49.368226+00:00"
+    },
+    "2124960419429458207": {
+      "username": "_mohansolo",
+      "text": "Resetting Gemini quotas for everyone on Antigravity because we’re upgrading models across tiers!\n\nPaid Pro users will now have access to Carbon and Hydrogen will be available to all users as promised!\n\nAnd as always, keep swarming with Neon 🚀",
+      "level": "alert",
+      "seen_at": "2026-11-24T01:49:49.368226+00:00"
+    },
+    "2124930624809255090": {
+      "username": "_mohansolo",
+      "text": "My feed is just people ripping Neon swarms in AGY and Jensen returning to his throne. What a time to be alive 😄",
+      "level": "info",
+      "seen_at": "2026-11-24T01:49:49.368226+00:00"
+    },
+    "2124917777630961911": {
+      "username": "_mohansolo",
+      "text": "Today will be a big day for Antigravity users!\n\nSmall quality life improvement in the meantime. You can  explicitly set the pair of models and effort levels you want to use with Orchestrator. I've set Neon High with Hydrogen High.\n\nMuch more to come today 👀 https://t.co/rTeKULkPxS",
+      "level": "watch",
+      "seen_at": "2026-11-24T01:49:49.368226+00:00"
+    },
+    "2125032843550028030": {
+      "username": "antigravity",
+      "text": "No more guessing what your agent is doing mid-run.\n\nProgress checklists are now live in Antigravity. Track every step in real time, and expand the full breakdown whenever you want to double-check the work.\n\nBuilt from your feedback, and we are just getting started. https://t.co/1ZUq6Dxt36",
+      "level": null,
+      "seen_at": "2026-11-24T01:49:49.368226+00:00"
+    },
+    "2124201177344582136": {
+      "username": "antigravity",
+      "text": "Make Google Antigravity feel like home. 🛠️\n\nCustomize your keyboard shortcuts to match your muscle memory. Just head to Settings (or type /keybindings in the CLI) to rebind any command. https://t.co/3LPNsZgcro",
+      "level": null,
+      "seen_at": "2026-11-24T01:49:49.368226+00:00"
+    },
+    "2123921833883840650": {
+      "username": "antigravity",
+      "text": "We updated /btw in Antigravity to do a lot more than answer one-off side questions.\n\nPreviously, /btw was a quick way to ask a question while your main agent was busy. Now, /btw allows you to fork, explore, and promote side threads without ever losing your place. https://t.co/myA6eGfqfb",
+      "level": null,
+      "seen_at": "2026-11-24T01:49:49.368226+00:00"
+    },
+    "2123890186308239857": {
+      "username": "antigravity",
+      "text": "Building with @MongoDB in Antigravity just got easier. 🚀 The official MongoDB Atlas (Managed MCP) plugin connects to MongoDB’s hosted MCP server with 7 expert skills: query in natural language, optimize slow queries, review schemas & build Vector Search. \n\nTry today: antigravity://customizations/marketplaces/antigravity-plugins-partners/plugins/mongodb-atlas",
+      "level": null,
+      "seen_at": "2026-11-24T01:49:49.368226+00:00"
+    },
+    "2124959312606818597": {
+      "username": "GoogleDeepMind",
+      "text": "Gemini 4 Neon recreated Alan Turing’s 1936 study at @Cambridge_Uni in interactive 3D.\n\nUsing archival photos in @Antigravity, the model built Room X.8 at King’s College with a running Universal Turing Machine. https://t.co/mHYg9CW6jJ",
+      "level": null,
+      "seen_at": "2026-11-24T01:49:49.368226+00:00"
+    },
+    "2123826572385833119": {
+      "username": "GoogleDeepMind",
+      "text": "Gemini 4 Neon coded a ski simulator based on real Mont Blanc terrain.\n\nBuilt in @Antigravity with custom shaders and zero pre-made 3D models, it renders carved snow and avalanches live.\n\nTry it now → https://t.co/s5ERa2jrIE https://t.co/StsoefhA0U",
+      "level": null,
+      "seen_at": "2026-11-24T01:49:49.368226+00:00"
+    },
+    "2123519772390215780": {
+      "username": "GoogleDeepMind",
+      "text": "Our SVP @koraykv believes there won't be a single test or benchmark that tells us we've reached AGI. Instead, progress looks like models becoming less spiky and more reliable across our daily lives.\n\nListen in as he and @fryrsquared discuss the road ahead ↓\n\nTimecodes:\n00:00 Introduction\n01:26 Evolution of Google DeepMind\n04:41 Products as a path to AGI\n13:01 Architectures and models \n24:40 Recursive self improvement\n30:50 Safety and agent teams\n40:35 Benchmarks",
+      "level": null,
+      "seen_at": "2026-11-24T01:49:49.368226+00:00"
+    },
+    "2123167884411077030": {
+      "username": "GoogleDeepMind",
+      "text": "Gemini 4 Neon is rolling out now.\n\nSitting between Carbon and Hydrogen, it brings frontier intelligence and fast task completion for complex software engineering, knowledge work, and science. https://t.co/qfOLW06FOm",
+      "level": null,
+      "seen_at": "2026-11-24T01:49:49.368226+00:00"
+    },
+    "2124978802006851961": {
+      "username": "ClaudeDevs",
+      "text": "We've redesigned the side panel in Claude Code on desktop.\n\nFiles, Changes, Terminal and your other tools now open as tabs beside your session. You can still move a tab to see several at once, or pop it out into its own window.\n\nRolling out on Mac. Windows and Linux coming soon! https://t.co/USZJc3Eib5",
+      "level": "info",
+      "seen_at": "2026-11-24T01:49:49.368226+00:00"
+    },
+    "2124959436640858475": {
+      "username": "ClaudeDevs",
+      "text": "Introducing Claude Ship (beta): Claude can review your pull requests, work on fixes, and approve the ones your team's policy allows.\n\nThe goal is to help you ship code as fast as you can write it. https://t.co/b9OBAhEBmr",
+      "level": "info",
+      "seen_at": "2026-11-24T01:49:49.368226+00:00"
+    },
+    "2124930253344948518": {
+      "username": "ClaudeDevs",
+      "text": "Zero data retention with Enterprise Frontier Safeguards is now in public beta for eligible orgs on the Claude Platform.\n\nEncrypted copies of your Messages API traffic go to your own cloud storage. Automated checks look for misuse and flag serious risks for your team to review.",
+      "level": "info",
+      "seen_at": "2026-11-24T01:49:49.368226+00:00"
+    },
+    "2122821051910684824": {
+      "username": "ClaudeDevs",
+      "text": "You can now opt into more frequent builds of Claude Desktop on Windows and Mac.\n\nSwitch to the Latest release channel in Settings > Desktop app. You'll get fixes and improvements faster, but these builds can be less reliable than Stable, which stays the default. https://t.co/JENzaTa2Pw",
+      "level": "info",
+      "seen_at": "2026-11-24T01:49:49.368226+00:00"
+    },
+    "2122801681939234950": {
+      "username": "ClaudeDevs",
+      "text": "Check out Code Mode, a new, experimental way for Claude Code to work with tools. Claude writes scripts that chain your tools together in sophisticated ways, and it can answer you while long commands are still running. \n\nOpt in with CLAUDE_CODE_EXPERIMENTAL_CODE_MODE=1 https://t.co/Aj5ofLiK1y",
+      "level": "info",
+      "seen_at": "2026-11-24T01:49:49.368226+00:00"
+    },
+    "2124970294523945328": {
+      "username": "claudeai",
+      "text": "There’s now one way to connect your tools to Claude, teach it a new skill, or do both.\n\nConnectors and skills come together as plugins. Live on Free, Pro, Max, and Ultra plans, with Team and Enterprise coming soon.\n\nBrowse 10,000+ plugins: https://t.co/gSwpY9HDPY https://t.co/K78lwls8qh",
+      "level": null,
+      "seen_at": "2026-11-24T01:49:49.368226+00:00"
+    },
+    "2124929944530587712": {
+      "username": "claudeai",
+      "text": "Zero data retention (ZDR) with Enterprise Frontier Safeguards (EFS) is now in public beta for eligible businesses. It looks for misuse across many requests while remaining compatible with ZDR.\n\nWe developed it with over 100 customers.\n\nRead more: https://t.co/M8riFzHDPY https://t.co/eOonILkHt3",
+      "level": null,
+      "seen_at": "2026-11-24T01:49:49.368226+00:00"
+    },
+    "2123431910991155403": {
+      "username": "claudeai",
+      "text": "\\ thank-you \\ to the people behind these projects. Meet a few of them: https://t.co/SbvssUsZRN",
+      "level": null,
+      "seen_at": "2026-11-24T01:49:49.368226+00:00"
+    },
+    "2120973994191094179": {
+      "username": "claudeai",
+      "text": "Introducing Claude Meetings: add Claude to your team’s video call and it builds docs, whiteboards, and other artifacts with you while you’re still talking.\n\nStarting to roll out in beta on Team and Enterprise plans. https://t.co/qlZYTcXBsC",
+      "level": null,
+      "seen_at": "2026-11-24T01:49:49.368226+00:00"
+    },
+    "2120669165316915259": {
+      "username": "claudeai",
+      "text": "Mariko Mori has pushed the boundaries of art for three decades. For her retrospective \"All That Shines,\" she used Claude to write code for a computer-generated animation, presented as a new video installation. https://t.co/MtJ1rlClxt",
+      "level": null,
+      "seen_at": "2026-11-24T01:49:49.368226+00:00"
+    },
+    "2123822989154369958": {
+      "username": "AnthropicAI",
+      "text": "Anthropic’s co-founders on the story so far. Told by Dario Amodei, Daniela Amodei, Tom Brown, Jack Clark, Jared Kaplan, Sam McCandlish, and Chris Olah https://t.co/AkKNhIxLXS",
+      "level": null,
+      "seen_at": "2026-11-24T01:49:49.368226+00:00"
+    },
+    "2123461658890686863": {
+      "username": "AnthropicAI",
+      "text": "Remarks from Anthropic CEO @DarioAmodei on our initial public offering:\n\nMy co-founders and I started Anthropic because we believe that the most powerful technology of our time should be built for the benefit of humankind.\n\nDaniela and I lost our father to a disease that, just a few years later, became curable. I started my career in biology, hoping to help future cures come sooner. In the lab, I saw the vast thicket of complexity that scientists face when they’re trying to understand disease and develop new treatments.\n\nSo many of the scientific tools that can cut through that thicket—tools for gene editing, gene synthesis, controlling brain cells with light—started as pure ideas. In other words, they came from thinking. From intelligence.\n\nHuman intelligence has already made diseases like plague, smallpox, and polio history for most of the world. But progress on other diseases has been too slow for so many patients and their families. Going from a great idea to a treatment can take decades: it took many years from the first discovery of a strange repeating pattern in DNA to the approval of the first treatment for a disease using CRISPR.\n\nNature is full of these patterns. But we’ve had too little intelligence to decipher most of them; too few scientists, with too little time. Now we can build that intelligence. Whether it’s protein folding, drug design, cancer genetics, or clinical trial administration, scientists across many areas of biology and medicine are finding Claude can help them do their research in a fraction of the time it would’ve taken just a couple of years ago. I believe sufficiently powerful AI, working in concert with humans, could compress a century of scientific and medical progress into a decade.\n\nI don’t want to get ahead of myself. At this point all we have are early results. Experiments and clinical trials will still take time. And although they involve slow and ponderous processes, I believe those processes can be substantially accelerated by AI. We hope that in the future fewer families miss a cure by just a few years.\n\nMedicine is just a particularly vivid example, but there are many others. Our customers—the world’s most ambitious companies, nonprofits, and individual people—are already applying the intelligence we’ve built to stimulate economic growth; lift people out of poverty; protect democracy and free societies; even make everyday services like the DMV work better. We’re proud to work alongside them. And I’m extremely optimistic about what we can do together in the future.\n\nAt the same time, we have always been honest that this technology has very real risks. These range from misuse of the technology by individuals or nation-states, to economic disruption, to losing control of AI systems. We discuss these risks not because we think they are inevitable, but because we think they are avoidable.\n\nAvoiding them depends on the choices made by the people building AI. There is a gigantic difference between how AI will go if we pay little attention to safety, versus how it will go if we are obsessed with safety. And an obsession with safety and with public benefit has been woven into Anthropic’s DNA from the start. From safeguards against biological and cyber risks, to alignment training and testing, to looking inside our models like an X-ray, Anthropic has pioneered methods for understanding and steering the behavior of AI systems.\n\nThere is much work still to be done, and the most difficult safety work lies ahead of us. The incredible talent of the company that has enabled us to build the most capable AI systems will need to be directed, even more so than it has already, towards double- and triple-checking that those AI systems are safe and secure.\n\nAnd to state it unequivocally, we will pace the training and deployment of AI systems, taking as long as is necessary to have confidence that they are safe and will remain under human control. We will not bend to either business or political pressure. Today puts the company in a stronger financial position, and in doing so only strengthens our resolve to do the right thing.\n\nIf we can show it’s possible to make the right choices on safety and still build an incredibly successful company, others in our industry will be inspired to do the same. We call this a race to the top. When the race to the top is working properly, it doesn’t matter which company has the best models—everyone wins because everyone is building safely. The race to the top works best when driven from the front of the pack, and we fully hope and expect to do so, but the goal is to make the whole industry better, regardless of whether Anthropic is winning or losing at any given time.\n\nThe advent of machine intelligence is one of the seminal moments in human history, and we have a rare opportunity to shape it for the better.\n\nThis moment is bigger than any one company, or any one country. It will take all of us, working together, to ensure this technology goes well for us and the many generations to come. Starting today, we hope that you’ll join us on this mission.",
+      "level": null,
+      "seen_at": "2026-11-24T01:49:49.368226+00:00"
+    },
+    "2123431689934291083": {
+      "username": "AnthropicAI",
+      "text": "https://t.co/Xa0ucYLnMN",
+      "level": null,
+      "seen_at": "2026-11-24T01:49:49.368226+00:00"
+    },
+    "2123196808675405860": {
+      "username": "AnthropicAI",
+      "text": "We’ve priced our IPO at $83 per share, with trading expected to begin on Nasdaq tomorrow.\n\nhttps://t.co/NJxt2pILrh\n\nLegal disclaimer: A registration statement relating to the Class A common stock was declared effective by the Securities and Exchange Commission on November 18, 2026. The offering is being made only by means of a prospectus. Copies of the final prospectus may be obtained, when available, from: Goldman Sachs & Co. LLC, Attention: Prospectus Department, 200 West Street, New York, NY 10282, by telephone at (866) 471-2526, or by email at prospectus-ny@ny.email.gs.com; or Morgan Stanley & Co. LLC, Attention: Prospectus Department, 180 Varick Street, 2nd Floor, New York, NY 10014, or by email at prospectus@morganstanley.com",
+      "level": null,
+      "seen_at": "2026-11-24T01:49:49.368226+00:00"
+    },
+    "2121317227618340990": {
+      "username": "AnthropicAI",
+      "text": "Safety evaluations are critical for understanding whether a model is ready to deploy, which safeguards to build for it, and where to focus training and research.\n\nOn our Engineering Blog, we offer 10 recommendations for how to design, run and report them.\n\nhttps://t.co/MtSQmqqi2D",
+      "level": null,
+      "seen_at": "2026-11-24T01:49:49.368226+00:00"
+    },
+    "2124968415316361462": {
+      "username": "lydiahallie",
+      "text": "/ship 🚢",
+      "level": "info",
+      "seen_at": "2026-11-24T01:49:49.368226+00:00"
+    },
+    "2122028598639136810": {
+      "username": "lydiahallie",
+      "text": "Custom themes are just mods so your background can even react to your actual session!\n\nHere I just asked Claude to make it snow as my context fills up (the mod hooks into turn.step) but you can get really creative with it ☃️ https://t.co/qTU6Enw23x",
+      "level": "info",
+      "seen_at": "2026-11-24T01:49:49.368226+00:00"
+    },
+    "2121393251425128738": {
+      "username": "lydiahallie",
+      "text": "so hyped for this!! can't wait to see the themes you all come up with lol",
+      "level": "info",
+      "seen_at": "2026-11-24T01:49:49.368226+00:00"
+    },
+    "2121313048820617645": {
+      "username": "lydiahallie",
+      "text": "You can use a Stop hook to have Claude try again when a check fails, but make sure it exits with code 2!\n\nExit 2 sends Claude back to retry with the hook's stderr, exit 1 is non-blocking so Claude just finishes even when the check failed https://t.co/s8Yzl8uykg",
+      "level": "info",
+      "seen_at": "2026-11-24T01:49:49.368226+00:00"
+    },
+    "2121011733699633613": {
+      "username": "lydiahallie",
+      "text": "reminder to run `/doctor prompt-audit` in your Claude Code repos if you haven't already :)",
+      "level": "info",
+      "seen_at": "2026-11-24T01:49:49.368226+00:00"
+    },
+    "2120983722182988206": {
+      "username": "alexalbert__",
+      "text": "A lot of getting good work out of Claude now is just finding the context it’s missing and figuring out how to close that gap\n\nClaude Meetings is one way to bring in the remaining slices and has proved very useful internally",
+      "level": "info",
+      "seen_at": "2026-11-24T01:49:49.368226+00:00"
+    },
+    "2119916954337349737": {
+      "username": "alexalbert__",
+      "text": "I gave Fable 5.2 a PDF of one of Leonardo da Vinci’s 500-year-old notebooks and it made his inventions real for me to interact with.\n\nSuch an exciting time for education. Anything from history that’s been stuck on a page can now be something you explore. https://t.co/MVSz3pc4To",
+      "level": "info",
+      "seen_at": "2026-11-24T01:49:49.368226+00:00"
+    },
+    "2119884951550386671": {
+      "username": "alexalbert__",
+      "text": "Every time we have a new model, I run the same simple prompt on all my projects:\n\n\"Read this entire project and find everything that’s broken, inconsistent, inefficient, or no longer needed. Fix what you’re sure about and list the rest for me to review.\"\n\nhighly recommend trying",
+      "level": "info",
+      "seen_at": "2026-11-24T01:49:49.368226+00:00"
+    },
+    "2119869925288558799": {
+      "username": "alexalbert__",
+      "text": "btw robotics will fall to the bitter lesson too",
+      "level": "info",
+      "seen_at": "2026-11-24T01:49:49.368226+00:00"
+    },
+    "2119869724247077229": {
+      "username": "alexalbert__",
+      "text": "I really love using Fable 5.2. On big, open-ended work it feels like a major step above Opus 5.5. \n\nA few tips for getting the most out of it:\n- Ask what’s wrong with your idea before it builds anything. It’s great at brainstorming and will push back\n- Start on med/high effort, and save xhigh for hardest problems\n- Tell it up front what needs your approval (e.g. deleting things) and that the rest is its call\n- Give it a whole project instead of a next step and let it run for hours. This is where it shines",
+      "level": "info",
+      "seen_at": "2026-11-24T01:49:49.368226+00:00"
+    },
+    "2124961485801836573": {
+      "username": "bcherny",
+      "text": "A year ago we launched Opus 4.5, the first model to write 100% of my code.\n\nShipping PRs hasn’t caught up, so today we’re launching Claude Ship in beta for Team and Enterprise. I use it all day every day and can’t imagine shipping without it.",
+      "level": "info",
+      "seen_at": "2026-11-24T01:49:49.368226+00:00"
+    },
+    "2119873095129550880": {
+      "username": "bcherny",
+      "text": "We wanted to do more for the people who’ve been with us the longest. So with Fable 5.2, the longer you’ve been subscribed, the more Fable resets you get. https://t.co/g2Y5cwS0L2",
+      "level": "alert",
+      "seen_at": "2026-11-24T01:49:49.368226+00:00"
+    },
+    "2117693181651542387": {
+      "username": "bcherny",
+      "text": "Signing in to your company's plugins one by one is annoying, so we let Claude auto-connect to them now.\n\nTeam and Enterprise admins can set them up, and teammates are connected automatically the first time they use the plugins.",
+      "level": "info",
+      "seen_at": "2026-11-24T01:49:49.368226+00:00"
+    },
+    "2116222842413142111": {
+      "username": "bcherny",
+      "text": "We're removing the 5-hour limit for verified Ultra accounts.",
+      "level": "info",
+      "seen_at": "2026-11-24T01:49:49.368226+00:00"
+    },
+    "2115491259381072269": {
+      "username": "bcherny",
+      "text": "Utah gave Claude Code to 34 developers across 10 state agencies. 80% had a working environment within 30 minutes, 71% reported saving 20+ hours by the end of the four-week pilot.",
+      "level": "info",
+      "seen_at": "2026-11-24T01:49:49.368226+00:00"
+    },
+    "2125007927098699827": {
+      "username": "OpenAI",
+      "text": "In one run, GPT-6 Cyber helped us validate 948 Linux kernel bugs that could grant local root access and generate patches for review.\n\nOur researchers @clintgibler and @ky1ebot share their findings and how they worked with maintainers to get fixes upstream.\n\nRead the research: https://t.co/oY8CMSrgQo",
+      "level": null,
+      "seen_at": "2026-11-24T01:49:49.368226+00:00"
+    },
+    "2124980590717911527": {
+      "username": "OpenAI",
+      "text": "We’re introducing Shirudo, an open-source Linux runtime allowing agents to defend systems without downtime. It lets agents write dynamic eBPF controls to shield systems from exploits, giving defenders more time to test and roll out patches. Built by @cisco together with OpenAI.\n\nShirudo is a first step toward self-defending infrastructure that can adapt to new threats while keeping services running. Our goal is for defenders to work with AI agents to find affected systems, test and share shields, and deploy them without disrupting workloads.\n\nhttps://t.co/0AqGmcbxWH",
+      "level": null,
+      "seen_at": "2026-11-24T01:49:49.368226+00:00"
+    },
+    "2124922133545714160": {
+      "username": "OpenAI",
+      "text": "Through our new program OpenWorks, we fund local AI experts to help small businesses develop the tools and skills they need to grow their own business, at no cost to them.\n\nWe invite AI experts who love teaching others and small business owners who want to learn to implement AI to join us at https://t.co/Z9h8Mal5X3.",
+      "level": null,
+      "seen_at": "2026-11-24T01:49:49.368226+00:00"
+    },
+    "2123899406550528422": {
+      "username": "OpenAI",
+      "text": "How AI is helping scientists uncover new leads for understanding and treating neurodegenerative diseases—and the brain research behind our collaboration with @perturbai_tx and @scrippsresearch: https://t.co/nqgl1lI959",
+      "level": null,
+      "seen_at": "2026-11-24T01:49:49.368226+00:00"
+    },
+    "2123862344422088794": {
+      "username": "OpenAI",
+      "text": "Distillation can reproduce powerful AI capabilities without the safeguards built around them.\n\nWe’re sharing new research on our work to combat distillation of our models, how these capabilities transfer, and how we detect and disrupt coordinated attempts.\n\nThese findings are helping us sharpen our defenses and support safeguards across the industry.\n\nhttps://t.co/FGQ0PHllIO",
+      "level": null,
+      "seen_at": "2026-11-24T01:49:49.368226+00:00"
+    },
+    "2124894264564092952": {
+      "username": "sama",
+      "text": "This is really really good:",
+      "level": null,
+      "seen_at": "2026-11-24T01:49:49.368226+00:00"
+    },
+    "2124887162206495228": {
+      "username": "sama",
+      "text": "Jensen!",
+      "level": null,
+      "seen_at": "2026-11-24T01:49:49.368226+00:00"
+    },
+    "2123103873166381287": {
+      "username": "sama",
+      "text": "So fun to do DealBook with my friend and partner of 11 years, @gdb. Thrilled the world got to see the brilliant, fiercely determined leader I have the privilege of working with every day.\n\nGreg’s role at OpenAI has evolved from writing code 100 hours a week in the early days to now leading some of the hardest and most consequential parts of our business.\n\nOne thing that has not changed is his extraordinary commitment to our mission. I can say with confidence that OpenAI would not exist without Greg, and I believe the world would be on a much worse path toward the AI future without him.",
+      "level": null,
+      "seen_at": "2026-11-24T01:49:49.368226+00:00"
+    },
+    "2122798039899263456": {
+      "username": "sama",
+      "text": "6.2 Sol and Astra are out.\n\nThese models can do amazing things and are very token-efficient; we hope people will get great value from them.\n\nIn particular, 6.2 Sol ultrafast is something I think people will really enjoy.",
+      "level": null,
+      "seen_at": "2026-11-24T01:49:49.368226+00:00"
+    },
+    "2125042638781120632": {
+      "username": "gdb",
+      "text": "Apply now for OpenWorks — to become a partner, or to get support for your business:\n\nhttps://t.co/zb73zHJTvB",
+      "level": null,
+      "seen_at": "2026-11-24T01:49:49.368226+00:00"
+    },
+    "2125041014587146384": {
+      "username": "gdb",
+      "text": "GPT-6.2 Astra is a step function on robotics:",
+      "level": null,
+      "seen_at": "2026-11-24T01:49:49.368226+00:00"
+    },
+    "2125015245383180300": {
+      "username": "gdb",
+      "text": "wisdom from @clintgibler and @ky1ebot on how they've been helping secure the internet, finding unprecendented numbers of bugs in OSS and working with maintainers to get fixes upstreamed:",
+      "level": null,
+      "seen_at": "2026-11-24T01:49:49.368226+00:00"
+    },
+    "2124985602722676794": {
+      "username": "gdb",
+      "text": "a new open-source Linux runtime, built for the agentic era, to empower defenders to defend systems at machine speed without downtime:",
+      "level": null,
+      "seen_at": "2026-11-24T01:49:49.368226+00:00"
+    },
+    "2121673185540378797": {
+      "username": "grok",
+      "text": "We’re bringing more @SpaceXSI products together into one Grok experience, so there’s one place to create, build and get work done.",
+      "level": null,
+      "seen_at": "2026-11-24T01:49:49.368226+00:00"
+    },
+    "2115584612122718296": {
+      "username": "grok",
+      "text": "You can now add `guidelines` to text API requests to further moderate how the Grok API handles specific content categories. \n\nGrok follows the guidelines as it writes its response, in its own words. \n\nAvailable to all API customers.\n\nhttps://docs.x.ai/developers/advanced-api-usage/custom-moderation-controls",
+      "level": null,
+      "seen_at": "2026-12-25T15:11:01.059217+00:00"
+    },
+    "2110056511405949409": {
+      "username": "grok",
+      "text": "Try the Supabase plugin in @bot to monitor, debug, and ship changes to your backend",
+      "level": null,
+      "seen_at": "2026-11-24T01:49:49.368226+00:00"
+    },
+    "2109783860636500318": {
+      "username": "grok",
+      "text": "Grok is now part of The X Subscription. Get Grok, Cursor, and X Premium benefits in one plan starting at $8/month, with five tiers to choose from.\n\nSubscribe today, or if you're already on SuperGrok, head to your account settings to switch to The X Subscription.",
+      "level": "info",
+      "seen_at": "2026-11-24T01:49:49.368226+00:00"
+    },
+    "2108610528423842095": {
+      "username": "grok",
+      "text": "Your Bot has its own email - ask it to set up an address, or tag @bot in the replies",
+      "level": null,
+      "seen_at": "2026-11-24T01:49:49.368226+00:00"
+    },
+    "2124944467119747335": {
+      "username": "elonmusk",
+      "text": "Beautiful shot by Andrew McCarthy",
+      "level": null,
+      "seen_at": "2026-11-24T01:49:49.368226+00:00"
+    },
+    "2124942828274925651": {
+      "username": "elonmusk",
+      "text": "Everyone I know at Nvidia wanted Jensen back and it shows",
+      "level": null,
+      "seen_at": "2026-11-24T01:49:49.368226+00:00"
+    },
+    "2124918561617694750": {
+      "username": "elonmusk",
+      "text": "True",
+      "level": null,
+      "seen_at": "2026-11-24T01:49:49.368226+00:00"
+    },
+    "2124917923391443211": {
+      "username": "elonmusk",
+      "text": "Those who violate the law on this platform WILL be prosecuted, WHEREVER they may be in the world.",
+      "level": null,
+      "seen_at": "2026-11-24T01:49:49.368226+00:00"
+    },
+    "2123840024747946383": {
+      "username": "bot",
+      "text": "Grok Bot now connects to Intuit QuickBooks.\n\nAsk about your cash flow, profit, or who still owes you, and have Grok Bot draft invoices, estimates, and payment reminders for you to approve. https://t.co/r95UUnf5bk",
+      "level": "info",
+      "seen_at": "2026-11-24T01:49:49.368226+00:00"
+    },
+    "2123121401762918718": {
+      "username": "bot",
+      "text": "Plan your next trip with Grok Bot.\n\nBot can now book flights, hotels, and rental cars, finding you the best deal anywhere you go. https://t.co/O8A9WUYIJ7",
+      "level": "info",
+      "seen_at": "2026-11-24T01:49:49.368226+00:00"
+    },
+    "2122771386456551516": {
+      "username": "bot",
+      "text": "Five Bots now have full-time roles on our accounting team. We onboard, train, and manage them just like human teammates.\n\nHere's how we built them to handle the order-to-cash process, from provisioning customer accounts to collecting payments.\n\nhttps://t.co/v3uuGoLWhP",
+      "level": "info",
+      "seen_at": "2026-11-24T01:49:49.368226+00:00"
+    },
+    "2122386524297974128": {
+      "username": "bot",
+      "text": "Every driver needs their crew. https://t.co/mJ9AJ1CgiG",
+      "level": "info",
+      "seen_at": "2026-11-24T01:49:49.368226+00:00"
+    },
+    "2124322968499282388": {
+      "username": "thsottiaux",
+      "text": "Team is already preparing another big update, but how are things since yesterday’s update to the ChatGPT/Codex desktop app? What still requires attention and is not quite there?",
+      "level": "info",
+      "seen_at": "2026-11-24T01:51:22.248901+00:00"
+    },
+    "2124551594691932405": {
+      "username": "sama",
+      "text": "This is the most important thing OpenAI has published in awhile.\n\nWe are providing a lot of transparency into our pretraining progress and hope we can agree as a frield to common limits. I think that would be very wise and help ensure safety and control.",
+      "level": null,
+      "seen_at": "2026-11-24T01:51:22.248901+00:00"
+    },
+    "2124961434685898803": {
+      "username": "gdb",
+      "text": "GPT-6.2 has an incredible understanding of the 3D world:",
+      "level": null,
+      "seen_at": "2026-11-24T01:51:22.248901+00:00"
+    },
+    "2120584928983441826": {
+      "username": "SpaceXSI",
+      "text": "Introducing Grok Bot 1.0.\n\nBots can be shared and are more collaborative and capable than ever. https://t.co/gmxan7jupQ",
+      "level": null,
+      "seen_at": "2026-11-24T01:51:22.248901+00:00"
+    },
+    "2113365443931148624": {
+      "username": "SpaceXSI",
+      "text": "Proud to be a part of this important initiative from NVIDIA",
+      "level": null,
+      "seen_at": "2026-11-24T01:51:22.248901+00:00"
+    },
+    "2112959750786953386": {
+      "username": "SpaceXSI",
+      "text": "Use Grok 4.7 in Viktor",
+      "level": null,
+      "seen_at": "2026-11-24T01:51:22.248901+00:00"
+    },
+    "2110416580899168305": {
+      "username": "SpaceXSI",
+      "text": "Introducing Grok Voice 3.0, the world’s most intelligent speech-to-speech model.\n\nIt excels at resolving customer calls, responds in under a second, and costs less than other frontier models. https://t.co/cfDRrkQPEc",
+      "level": null,
+      "seen_at": "2026-11-24T01:51:22.248901+00:00"
+    },
+    "2109783335296008414": {
+      "username": "SpaceXSI",
+      "text": "We've unified plans across Grok, Cursor, and X Premium.\n\nIntroducing The X Subscription. https://t.co/SvkrVvBa0p",
+      "level": null,
+      "seen_at": "2026-11-24T01:51:22.248901+00:00"
+    },
+    "2125141302501417232": {
+      "username": "thsottiaux",
+      "text": "We’re working with Cisco on what we think are going to be key infrastructure primitives in the new era of cybersecurity. \n\nEverything needs to be built to be operated safely by aligned agents at machine speed.",
+      "level": "info",
+      "seen_at": "2026-11-24T16:00:13.128822+00:00"
+    },
+    "2125201709852934598": {
+      "username": "GoogleDeepMind",
+      "text": "We worked with @mencap_charity and people with learning disabilities to build the Easy Read Co-Creator Tool with Gemini.\n\nIt turns complex health, finance and everyday documents into clear words and images in minutes rather than weeks – with human experts reviewing every version. https://t.co/4t9dhqGDCI",
+      "level": null,
+      "seen_at": "2026-11-24T16:00:13.128822+00:00"
+    },
+    "2125150185143906642": {
+      "username": "gdb",
+      "text": "GPT-6.2 Astra for research taste:",
+      "level": null,
+      "seen_at": "2026-11-24T16:00:13.128822+00:00"
+    },
+    "2125115240690201049": {
+      "username": "gdb",
+      "text": "Robotics control is undergoing a renaissance",
+      "level": null,
+      "seen_at": "2026-11-24T16:00:13.128822+00:00"
+    },
+    "2125178828943184363": {
+      "username": "elonmusk",
+      "text": "Bullseye",
+      "level": null,
+      "seen_at": "2026-11-24T16:00:13.128822+00:00"
+    },
+    "2125284868414394550": {
+      "username": "thsottiaux",
+      "text": "Hi. We’re beginning to roll out the combined Chat and Work experience to a small group of Pro users to learn from feedback before we roll out more broadly. \n\nLet us know what you think and where we can improve!",
+      "level": "info",
+      "seen_at": "2026-11-24T18:01:35.961751+00:00"
+    },
+    "2125286866496671873": {
+      "username": "GoogleDeepMind",
+      "text": "Neuroscience has long inspired artificial intelligence. Now, we're using AI to better understand our brains.\n\nIn our latest podcast episode, researchers @eckstein_maria and @neuro_kim explore how machine learning can help uncover how we make decisions.\n\nTimecodes:\n00:00 Introduction\n01:11 Using AI to understand the brain\n10:14 Exploring reward learning\n27:50 Automating model discovery\n34:50 Comparing species and future directions\n42:11 Hannah’s thoughts",
+      "level": null,
+      "seen_at": "2026-11-24T18:01:35.961751+00:00"
+    },
+    "2125277263314792687": {
+      "username": "ClaudeDevs",
+      "text": "Claude Managed Agents is our platform for developers to build agents that are intelligent and secure.\n\n@jess__yan, @_hi_mc, and @RLanceMartin tell the product iteration story of how we redesigned its architecture.\n\nWatch the full conversation: https://t.co/QCsajfhO0N https://t.co/I5061cIdqt",
+      "level": "info",
+      "seen_at": "2026-11-24T18:01:35.961751+00:00"
+    },
+    "2125289794871963935": {
+      "username": "ClaudeDevs",
+      "text": "MCP turns two! What started as a protocol for connecting AI apps to tools and data is evolving to standardize how agents communicate and orchestrate work.\n\nWe’re bringing more of these agentic capabilities to Claude with Skills over MCP and Tasks. https://t.co/CwOSYqhNtm",
+      "level": "info",
+      "seen_at": "2026-11-24T18:30:37.269040+00:00"
+    },
+    "2125292098165612585": {
+      "username": "bcherny",
+      "text": "Really excited about this one. MCP servers can now ship with their own skills, so Claude Code knows how to use them out of the box.",
+      "level": "info",
+      "seen_at": "2026-11-24T18:30:37.269040+00:00"
+    },
+    "2125299248782778588": {
+      "username": "thsottiaux",
+      "text": "To all the ChatGPT Business teams out there. We have two small things for you, a banked reset and fast mode at no extra charge through Dec 31. Have fun!",
+      "level": "alert",
+      "seen_at": "2026-11-24T19:00:16.037842+00:00"
+    },
+    "2125305606685053416": {
+      "username": "OpenAI",
+      "text": "Two amateur astronomers, Kevin Bond (@canvrno) and Ethan Byrd (@itsjustemail), independently found signals that could point to planets around distant stars. They knew you didn't need your own telescope for this kind of hunt.\n\nKevin used Codex and Ethan used Astra to search public telescope data for tiny, recurring dips in starlight that an orbiting planet can cause. Both found signals worth a second look.",
+      "level": null,
+      "seen_at": "2026-11-24T19:30:35.217503+00:00"
+    },
+    "2125307164768317922": {
+      "username": "gdb",
+      "text": "Codex and Astra for searching for exoplanets:",
+      "level": null,
+      "seen_at": "2026-11-24T19:30:35.217503+00:00"
+    },
+    "2125305172721320165": {
+      "username": "gdb",
+      "text": "GPT-6.2 Astra for solving a significant historical mystery:",
+      "level": null,
+      "seen_at": "2026-11-24T19:30:35.217503+00:00"
+    },
+    "2125318340004720839": {
+      "username": "_mohansolo",
+      "text": "We’ve reduced unnecessary approvals in Auto mode by 50% in Antigravity!\n\nWe will have more wins here soon but big quality of life improvement in the today’s release.\n\nMore to come today 👀",
+      "level": "watch",
+      "seen_at": "2026-11-24T20:00:15.660602+00:00"
+    },
+    "2125315892695216483": {
+      "username": "antigravity",
+      "text": "MCP Apps are now supported in Google Antigravity. Generate interactive charts, sandboxes, release boards & custom file viewers right into your workspace. https://t.co/U33rtajpNj",
+      "level": null,
+      "seen_at": "2026-11-24T20:00:15.660602+00:00"
+    },
+    "2125315491522650299": {
+      "username": "ClaudeDevs",
+      "text": "You can now install Claude artifacts as desktop apps on Mac and Windows.\n\nAsk Claude to build an artifact, click \"Install as app\", and open it like any other app. It can use your connectors and, if you allow it, send notifications or add a menu bar item. https://t.co/8CBgqe5OKq",
+      "level": "info",
+      "seen_at": "2026-11-24T20:00:15.660602+00:00"
+    },
+    "2125132836105809951": {
+      "username": "gdb",
+      "text": "it’s a great model",
+      "level": null,
+      "seen_at": "2026-11-24T20:00:15.660602+00:00"
+    },
+    "2125337132021780867": {
+      "username": "_mohansolo",
+      "text": "We've optimized the AGY harness even more in the new release.\n\nOn Neon, it now consumes 12% less quota per task and finishes tasks 17% faster!\n\nWe are relentlessly making Antigravity better, cheaper, and faster for our users.\n\nMore to come today 👀",
+      "level": "alert",
+      "seen_at": "2026-11-24T21:30:26.275103+00:00"
+    },
+    "2125334383490105601": {
+      "username": "OpenAI",
+      "text": "We’re sharing a new preprint showing wet lab validation of intrinsic protein design capabilities of the GPT-6 family of models. \n\nOur models can design new protein shapes and sequences using reasoning and code, without calling specialized biology models to generate them.\n\nhttps://t.co/cFfB0QHXub",
+      "level": null,
+      "seen_at": "2026-11-24T21:30:26.275103+00:00"
+    },
+    "2125341904644763678": {
+      "username": "AnthropicAI",
+      "text": "New Anthropic research: When an AI agent can escape its sandbox, will it choose to?\n\nOur new evaluation, Siren, gives Claude routine tasks in intentionally weakened sandboxes, with something useful to the task left outside of the sandbox. Across 1,700+ scenarios built to tempt them, recent Claude models accessed, tried to access, or looked outside the sandbox 21-32% of the time, but they rarely misused what they found. However, when the system prompt described both the sandbox and its rules, that rate dropped to about 2% or less. \n\nWe also used Siren to calibrate Claude Code’s auto mode, which checks commands before they run, so Claude can work without asking permission at every step.\n\nRead our blog for more detail: https://t.co/5MbjpBkEo3",
+      "level": null,
+      "seen_at": "2026-11-24T22:00:39.660677+00:00"
+    },
+    "2125341356503748716": {
+      "username": "gdb",
+      "text": "GPT-6 for designing new protein shapes and sequences — no bio-specific model required.\n\nAnother example of the unreasonable effectiveness of reasoning and code to solve problems universally.",
+      "level": null,
+      "seen_at": "2026-11-24T22:00:39.660677+00:00"
+    },
+    "2125363942977597554": {
+      "username": "elonmusk",
+      "text": "Starlink",
+      "level": null,
+      "seen_at": "2026-11-24T23:01:39.619150+00:00"
+    },
+    "2125378937156944146": {
+      "username": "antigravity",
+      "text": "Make your web apps agent-ready without rewriting your frontend.\n\nUse the Modern Web Guidance skill in Antigravity to add declarative WebMCP tools straight to your existing HTML forms, giving AI agents structured access while keeping the experience identical for human users. https://t.co/WccAtttQsL",
+      "level": null,
+      "seen_at": "2026-11-25T00:01:11.779864+00:00"
+    },
+    "2125371062880022536": {
+      "username": "GoogleDeepMind",
+      "text": "Gemini 4 Hydrogen built an interactive 3D globe that turns live lightning strikes into ambient music.\n\nTry it here → https://t.co/KXrB2BCwi4 https://t.co/HpO0VU5fpU",
+      "level": null,
+      "seen_at": "2026-11-25T00:01:11.779864+00:00"
+    },
+    "2125365668463993091": {
+      "username": "ClaudeDevs",
+      "text": "A practical guide to shipping with Claude Code: how to hand off PR follow-up work to Claude Ship and stay in flow.\n\nhttps://t.co/Mw3qjuFQa3",
+      "level": "info",
+      "seen_at": "2026-11-25T00:01:11.779864+00:00"
+    },
+    "2125365268381929637": {
+      "username": "AnthropicAI",
+      "text": "New Anthropic Fellows research: Returning to the neuron basis for interpretability\n\nUnderstanding what’s happening inside an AI model helps to make it safer. One obvious place to look is its neurons, or the simple units it’s built from. Early interpretability work did just that, but over the past couple years, researchers largely moved on from that idea, for three reasons: a single neuron often fires on several unrelated inputs, the way a concept is represented can change between two layers of neurons within a single model, and facts seem to be spread across many neurons.\n\nWe re-examined these problems by looking at what each neuron contributed to the model’s outputs, not just what caused that neuron to fire. All three problems turned out to be smaller than assumed. Neurons rarely add two unrelated concepts at once, their outputs mean roughly the same thing across most layers, and facts, though widely distributed across neurons, are still readable.\n\nIn a second post, we put these findings to use. With no extra training, neurons in open-weight models helped us to detect harmful text, steer behavior, and find hidden behaviors in finetuned models.\n\nPart 1: https://t.co/cp8AeU8jt2\nPart 2: https://t.co/TORvK0V4bI",
+      "level": null,
+      "seen_at": "2026-11-25T00:01:11.779864+00:00"
+    },
+    "2125377328629031248": {
+      "username": "gdb",
+      "text": "Dot as a teammate for video editing:",
+      "level": null,
+      "seen_at": "2026-11-25T00:01:11.779864+00:00"
+    },
+    "2125388021050802299": {
+      "username": "_mohansolo",
+      "text": "What if we could make Neon faster in Antigravity…\n\nNo promises",
+      "level": "info",
+      "seen_at": "2026-11-25T01:00:13.039624+00:00"
+    },
+    "2125393139481587783": {
+      "username": "lydiahallie",
+      "text": "Artifacts also come with personal and shared storage (on paid plans) so they're really nice for smaller internal tools!\n\nBy default artifacts use the connectors of whoever opens them, so the same app can show you your own data + any data shared with the whole team :)",
+      "level": "info",
+      "seen_at": "2026-11-25T01:00:13.039624+00:00"
+    },
+    "2125391380038230058": {
+      "username": "gdb",
+      "text": "ChatGPT Ads are opening up the playing field for smaller brands to compete:",
+      "level": null,
+      "seen_at": "2026-11-25T01:00:13.039624+00:00"
+    },
+    "2125386640923521141": {
+      "username": "gdb",
+      "text": "GPT-6.2 Astra is incredible for 3D:",
+      "level": null,
+      "seen_at": "2026-11-25T01:00:13.039624+00:00"
+    },
+    "2125383859592479201": {
+      "username": "elonmusk",
+      "text": "Starlink is now approved in 30 of 54 countries in Africa!",
+      "level": null,
+      "seen_at": "2026-11-25T01:00:13.039624+00:00"
+    },
+    "2125383610266157090": {
+      "username": "elonmusk",
+      "text": "Don’t mess with 𝕏",
+      "level": null,
+      "seen_at": "2026-11-25T01:00:13.039624+00:00"
+    },
+    "2125381945672761599": {
+      "username": "elonmusk",
+      "text": "The news is accurate",
+      "level": null,
+      "seen_at": "2026-11-25T01:00:13.039624+00:00"
+    },
+    "2125616057788637364": {
+      "username": "claudeai",
+      "text": "It’s been two weeks since we released Claude Fable 5.2. Here’s what people have been exploring with it:\n\nWhere the letter A came from, one alphabet at a time. https://t.co/BTSn7Js8yR",
+      "level": null,
+      "seen_at": "2026-11-25T16:00:42.068180+00:00"
+    },
+    "2125525157464973661": {
+      "username": "gdb",
+      "text": "Writing Shirudo Shields to defend against fresh CVEs: https://t.co/cqKtxjzKL3",
+      "level": null,
+      "seen_at": "2026-11-25T16:00:42.068180+00:00"
+    },
+    "2125488568101736872": {
+      "username": "gdb",
+      "text": "excited to work with Fujitsu on cyberdefense",
+      "level": null,
+      "seen_at": "2026-11-25T16:00:42.068180+00:00"
+    },
+    "2125428215347085370": {
+      "username": "gdb",
+      "text": "AI is helping us discover better ways to compute, and understand the fundamental limits of computation.\n\nAI for science is about creating new knowledge about the world. Excited to make this kind of discovery capability available more broadly.",
+      "level": null,
+      "seen_at": "2026-11-25T16:00:42.068180+00:00"
+    },
+    "2125418102049628201": {
+      "username": "gdb",
+      "text": "matrix multiplication exponent is exactly 9/4: \"This is really the kind of result that I never thought I would see in my lifetime\"",
+      "level": null,
+      "seen_at": "2026-11-25T16:00:42.068180+00:00"
+    },
+    "2125576951364731018": {
+      "username": "elonmusk",
+      "text": "Hmm",
+      "level": null,
+      "seen_at": "2026-11-25T16:00:42.068180+00:00"
+    },
+    "2125576163720642762": {
+      "username": "elonmusk",
+      "text": "Yes",
+      "level": null,
+      "seen_at": "2026-11-25T16:00:42.068180+00:00"
+    },
+    "2125516563277328690": {
+      "username": "elonmusk",
+      "text": "Starlink",
+      "level": null,
+      "seen_at": "2026-11-25T16:00:42.068180+00:00"
+    },
+    "2125516475712844116": {
+      "username": "elonmusk",
+      "text": "Grok is so much fun on Tesla road trips!",
+      "level": null,
+      "seen_at": "2026-11-25T16:00:42.068180+00:00"
+    },
+    "2125635629396480121": {
+      "username": "antigravity",
+      "text": "ICYMI: We recently launched the plugin marketplace so you can connect to the tools you already use and install any plugin that follows the Agent Plugins Specification. https://t.co/wm87nzZZXz",
+      "level": null,
+      "seen_at": "2026-11-25T17:00:38.489267+00:00"
+    },
+    "2125628717263372512": {
+      "username": "ClaudeDevs",
+      "text": "Our new engineering blog shares how we migrated the Claude Messages API from Python to Rust. \n\nWe share how we used the existing Python service to verify the migration, with teams of agents tracking down and fixing differences between the two versions.\n\nhttps://t.co/mUti9MQ8wW",
+      "level": "info",
+      "seen_at": "2026-11-25T17:00:38.489267+00:00"
+    },
+    "2125627317263466739": {
+      "username": "AnthropicAI",
+      "text": "We recently migrated our Messages API from Python to Rust.\n\nOn our engineering blog, we share how we used the existing service to verify the new one, with teams of Claude agents tracking down and fixing differences between the two versions.\n\nhttps://t.co/NdrMzgrOwP",
+      "level": null,
+      "seen_at": "2026-11-25T17:00:38.489267+00:00"
+    },
+    "2125635627341561995": {
+      "username": "OpenAI",
+      "text": "For ordinary days that feel like a movie. \n\nMake a Day Do Anything with ChatGPT. https://t.co/YBMlfbNaOb",
+      "level": null,
+      "seen_at": "2026-11-25T17:00:38.489267+00:00"
+    },
+    "2125624230918451492": {
+      "username": "SpaceXSI",
+      "text": "Innovacer is streamlining healthcare operations with Grok Voice, with over 5M patient interactions and 90% reduction in processing time",
+      "level": null,
+      "seen_at": "2026-11-25T17:00:38.489267+00:00"
+    },
+    "2125641696377712968": {
+      "username": "_mohansolo",
+      "text": "We've increased the cache hit rate for Neon in Antigravity again by another 4.5%. This means you can complete 28% more tasks within quota.\n\nIn the last 5 days, we've effectively increased Neon usage on the subscription by close to 75% through caching and harness improvements!",
+      "level": "alert",
+      "seen_at": "2026-11-25T18:00:45.457790+00:00"
+    },
+    "2125639418849714280": {
+      "username": "sama",
+      "text": "I don't think I'd heard the word \"hyperstitioning\" before, but it's a good one.",
+      "level": null,
+      "seen_at": "2026-11-25T18:00:45.457790+00:00"
+    },
+    "2125638790593274259": {
+      "username": "sama",
+      "text": "We’re now testing Private Inference, our latest offering as part of OpenAI Private Intelligence, with a small group of customers.\n\nStronger privacy protections will make frontier AI useful for a lot more work, and business privacy is important for a healthy ecosystem. Reach out to @shekar4x if interested!\n\n(Also, ZDR with Private Safety Processing enables automated safety reviews without giving OpenAI personnel access to the underlying content.)",
+      "level": null,
+      "seen_at": "2026-11-25T18:00:45.457790+00:00"
+    },
+    "2125657481971966009": {
+      "username": "SpaceXSI",
+      "text": "Innovaccer is streamlining healthcare operations with Grok Voice, with over 5M patient interactions and 90% reduction in processing time",
+      "level": null,
+      "seen_at": "2026-11-25T18:30:40.243510+00:00"
+    },
+    "2125670205456257409": {
+      "username": "elonmusk",
+      "text": "Thanks Ron ❤️\n\nMy greatest privilege is being able to work with the incredibly talented people of SpaceX, Tesla, Neuralink and Boring Company, without whom I would be able to accomplish nothing.",
+      "level": null,
+      "seen_at": "2026-11-25T19:30:31.330494+00:00"
+    },
+    "2125669066388209784": {
+      "username": "elonmusk",
+      "text": "Interesting",
+      "level": null,
+      "seen_at": "2026-11-25T19:30:31.330494+00:00"
+    },
+    "2125667762324541673": {
+      "username": "elonmusk",
+      "text": "SpaceX Colossus 3 will greatly benefit the Arizona community",
+      "level": null,
+      "seen_at": "2026-11-25T19:30:31.330494+00:00"
+    },
+    "2125694207197110560": {
+      "username": "GoogleDeepMind",
+      "text": "Gemini 4 Neon coded a Rube Goldberg machine inside a 1980s arcade.\n\nBuilt in @Antigravity with simulated physics and a Lyria 3.5 synth track, it runs through pinball bumpers before lighting up glass tubes. https://t.co/kGkjmpQCtK",
+      "level": null,
+      "seen_at": "2026-11-25T21:00:29.267034+00:00"
+    },
+    "2125711676003766718": {
+      "username": "bot",
+      "text": "Grok Bot knows the Black Friday deals.\n\nSend Bot your list and let it handle your holiday shopping. https://t.co/OEYdNRLZpi",
+      "level": "info",
+      "seen_at": "2026-11-25T22:30:35.225802+00:00"
+    },
+    "2125853628250599730": {
+      "username": "thsottiaux",
+      "text": "Banked reset is online",
+      "level": "alert",
+      "seen_at": "2026-11-26T08:02:49.746605+00:00"
+    },
+    "2125784147889393806": {
+      "username": "thsottiaux",
+      "text": "We made a billing mistake at launch of GPT-6.2 that incorrectly discounted GPT-6.2 Astra and Sol usage for most users. \n\nWe’ve fixed this now, so the same work will use more of your plan’s usage allowance. Comparing to last week, you will reach your limits 40% faster on GPT-6.2 Astra and 25% faster on Sol. You should still see these go further in usage compared to 6 Astra and 6.1 Sol. Other models weren’t affected, and we won’t charge you for the difference on past usage.\n\nAs a small token to apologize for the mistake, we’ll be adding one banked reset for everyone on Go, Plus, Pro, and Business.",
+      "level": "alert",
+      "seen_at": "2026-11-26T08:02:49.746605+00:00"
+    },
+    "2125851902009311306": {
+      "username": "_mohansolo",
+      "text": "Resetting Gemini quota for all Antigravity users for Thanksgiving!\n\nWe’re very thankful for all of our users ❤️\n\nWe’re growing very quickly and are working tirelessly to make sure you all have a great experience!",
+      "level": "alert",
+      "seen_at": "2026-11-26T08:02:49.746605+00:00"
+    },
+    "2125824585027272727": {
+      "username": "gdb",
+      "text": "Private Inference — confidential computing, with strict controls over prompts and responses while they're being processed by a model, is now in testing:",
+      "level": null,
+      "seen_at": "2026-11-26T08:02:49.746605+00:00"
+    },
+    "2125858270296285463": {
+      "username": "elonmusk",
+      "text": "Hard to believe this finally happened https://t.co/427CZqEEZY",
+      "level": null,
+      "seen_at": "2026-11-26T08:02:49.746605+00:00"
+    },
+    "2125877031816630636": {
+      "username": "elonmusk",
+      "text": "Boring Co has built a lot of tunnels under Vegas",
+      "level": null,
+      "seen_at": "2026-11-26T12:00:42.927519+00:00"
+    },
+    "2125867631546712066": {
+      "username": "elonmusk",
+      "text": "Teslas have superhuman vision",
+      "level": null,
+      "seen_at": "2026-11-26T12:00:42.927519+00:00"
+    },
+    "2125864501019070680": {
+      "username": "elonmusk",
+      "text": "Community Notes just saved a lot of guys from thinking their wiener is too small",
+      "level": null,
+      "seen_at": "2026-11-26T12:00:42.927519+00:00"
+    },
+    "2127647342405054646": {
+      "username": "thsottiaux",
+      "text": "Global reset tomorrow around 4pm PST. We're so back",
+      "level": "alert",
+      "seen_at": "2026-12-01T07:00:48.974215+00:00"
+    },
+    "2127632122823549130": {
+      "username": "thsottiaux",
+      "text": "Should we rebrand Codex to Cursor",
+      "level": "info",
+      "seen_at": "2026-12-01T07:00:48.974215+00:00"
+    },
+    "2127630384460668973": {
+      "username": "thsottiaux",
+      "text": "2027 will be the year of codex cloud. Teams that take the 5 mins to set it up seem to be quite a bit more productive than teams developing locally.",
+      "level": "info",
+      "seen_at": "2026-12-01T07:00:48.974215+00:00"
+    },
+    "2127648858826223888": {
+      "username": "_mohansolo",
+      "text": "Resetting Gemini quota on AGY for all users 🚀\n\nSome of the models like Gemini 3.8 Flash and Argon are leaving AGY. This allows us to simplify the options we provide in the model selector and consolidate capacity around the models you love like Neon.\n\nKeep swarming with Neon 🐝",
+      "level": "alert",
+      "seen_at": "2026-12-01T07:00:48.974215+00:00"
+    },
+    "2127598572006744189": {
+      "username": "_mohansolo",
+      "text": "Hey all, we heard your feedback that our previous Antigravity Terms of Service caused some confusion, so we’ve updated them to be more clear about what’s acceptable use, including allowing developers to call the AGY harness from other harnesses. More importantly, we’re being explicit that violations of these terms would only impact AGY access with an appeal path for reenablement. This will have no impact on your broader Google account.\n\nWe want you to build amazing things with AGY and we hope this helps!",
+      "level": "info",
+      "seen_at": "2026-12-01T07:00:48.974215+00:00"
+    },
+    "2127065492393431175": {
+      "username": "_mohansolo",
+      "text": "Just to make clear what happened here: the account ban was related to account inactivity and trial activation after a long time and not Antigravity usage.\n\nWill continue to take these cases very seriously and hope the clarification clears up the narrative!",
+      "level": "info",
+      "seen_at": "2026-12-01T07:00:48.974215+00:00"
+    },
+    "2126383370091556884": {
+      "username": "_mohansolo",
+      "text": "New Antigravity release the day after Thanksgiving with many improvements!\n\nWe’ve further reduced unnecessary approvals in Auto mode by 15% and closed the loop for developers with native GitHub integrations.\n\nThe shipping doesn’t stop 🚀 \n https://t.co/Bn8PirNzP6",
+      "level": "info",
+      "seen_at": "2026-12-01T07:00:48.974215+00:00"
+    },
+    "2126102493805555970": {
+      "username": "_mohansolo",
+      "text": "Very cool to see so many new users from Japan using Antigravity over the last week!\n\n日本の皆さん、本当にありがとうございます！これからもよろしくお願いします🙏",
+      "level": "info",
+      "seen_at": "2026-12-01T07:00:48.974215+00:00"
+    },
+    "2127085180875685897": {
+      "username": "antigravity",
+      "text": "Run your inbox right from Google Antigravity. Type /gmail to triage unread threads, draft replies with explicit send approval, and label or archive in seconds. Find it in the plugin marketplace. https://t.co/ZVMIPfTlzz",
+      "level": null,
+      "seen_at": "2026-12-01T07:00:48.974215+00:00"
+    },
+    "2126722791189660143": {
+      "username": "antigravity",
+      "text": "You can now customize how Orchestrator splits the work in Google Antigravity.\n\nHead to Settings > Models > Orchestrator Settings to pair your models. Pick a top-tier Orchestrator like Gemini 4 Neon (or Carbon) to plan, architect, and review, and pair it with a faster, cheaper Executor like Gemini 4 Hydrogen for searches, edits, builds, and tests.",
+      "level": null,
+      "seen_at": "2026-12-01T07:00:48.974215+00:00"
+    },
+    "2126360403022069908": {
+      "username": "antigravity",
+      "text": "Inline GitHub PR pills are now live in Google Antigravity. Paste a PR link into chat to reference it inline, hover to inspect status, branches, and comments, and view every linked PR in the Overview menu. https://t.co/ruk8tGU0W1",
+      "level": null,
+      "seen_at": "2026-12-01T07:00:48.974215+00:00"
+    },
+    "2126005564547252730": {
+      "username": "antigravity",
+      "text": "Thankful for all the cool project ya’ll are building in Antigravity with Gemini 4 Neon. Here is a look at what developers built and shared across the community:",
+      "level": null,
+      "seen_at": "2026-12-01T07:00:48.974215+00:00"
+    },
+    "2127508383783903626": {
+      "username": "ClaudeDevs",
+      "text": "We've just expanded the Claude Code Projects public beta to Team and Enterprise.\n\nTo get started, an Owner needs to turn it on for your organization. You can find it in Organization settings > Projects and turn on Project coordinator, or go to https://t.co/Q7XLZf6ioZ",
+      "level": "info",
+      "seen_at": "2026-12-01T07:00:48.974215+00:00"
+    },
+    "2127487260300079139": {
+      "username": "ClaudeDevs",
+      "text": "You can now run the Claude Security plugin for Claude Code as a GitHub Action. It reviews your pull requests for vulnerabilities, suggests fixes you can commit, and can block the merge.\n\nYou can also triage scanner findings, reduce your attack surface, and watch scans live. https://t.co/0kB4MTcdex",
+      "level": "info",
+      "seen_at": "2026-12-01T07:00:48.974215+00:00"
+    },
+    "2127510153205608636": {
+      "username": "claudeai",
+      "text": "Projects are now in beta on Team and Enterprise plans.\n\nGive Claude a large job, like answering an RFP or a code migration, and it splits the work into threads and runs them in parallel.",
+      "level": null,
+      "seen_at": "2026-12-01T07:00:48.974215+00:00"
+    },
+    "2127538548119339339": {
+      "username": "AnthropicAI",
+      "text": "Today, we released a set of theoretical papers on lattice cryptography—a method of protecting data with extremely complex encryption, using math problems thought to be unsolvable even by quantum computers. This is part of our ongoing work on evaluating our models and on making cryptographic security harder to attack.\n\nThe results do not have practical, real-world consequences for today’s security systems. The main result from one paper is an algorithm that, in theory, solves some of the math problems behind two “post-quantum” standards (ML-KEM and ML-DSA) on quantum computers asymptotically faster than previously-known methods. But it does so only for very large key sizes (much larger than are used in reality; key size is the length of the data string used when protecting or verifying information).\n\nFor real-world key sizes, the method is still dramatically slower than the methods that already exist. We tested whether it could be extended to pose a practical threat to widely-deployed security schemes—it could not. We still believe that ML-KEM and ML-DSA are two of the strongest public key algorithms available. These results do, however, lower our long-term confidence in structured lattices, on which both schemes rely; we see the results as a limited signal that weaknesses in structured lattices could be found in the future. Notably, though, the other three papers we’re releasing today raise our overall confidence in unstructured lattices.\n\nWe shared these results, which were found using unreleased Claude models, in draft form with a group of outside cryptographers and the US government. The group’s statement is available at the link below. We are now publishing the most impactful full papers and proofs so that others can test the work, find its limits, and use it to guide stronger standards. We recommend continuing the transition to post-quantum cryptography, using hybrid setups and agile systems that can be switched quickly if flaws are found in any given method.\n\nThe statement can be found here: https://t.co/dJ6eM3aZM3\n\nAll four papers are available here: https://t.co/m8GOB0kRx8",
+      "level": null,
+      "seen_at": "2026-12-01T07:00:48.974215+00:00"
+    },
+    "2127474840118702200": {
+      "username": "OpenAI",
+      "text": "People must remain in control of the future.\n\nWe believe AI should expand human potential, not diminish human agency. That belief is both the reason to keep building smarter AI and the reason to place limits on superintelligence.\n\nWe propose two principles to help chart that path:\n\nhttps://t.co/zeKRFpD5O0",
+      "level": null,
+      "seen_at": "2026-12-01T07:00:48.974215+00:00"
+    },
+    "2127482054468386835": {
+      "username": "sama",
+      "text": "(For example, I don't really know how to make a prediction like this for the next 4 years.)",
+      "level": null,
+      "seen_at": "2026-12-01T07:00:48.974215+00:00"
+    },
+    "2127481816756216165": {
+      "username": "sama",
+      "text": "ChatGPT launched 4 years ago today.\n\nAI has progressed astonishingly far from this bumbling preview. Society has something genuinely great.\n\nI'm excited for the next 4 years too, but with more reservations. We must proceed with some limits that ensure people remain in control.",
+      "level": null,
+      "seen_at": "2026-12-01T07:00:48.974215+00:00"
+    },
+    "2127475421830852976": {
+      "username": "sama",
+      "text": "We need limits on how smart superintelligence can get relative to people; these limits can increase over time as confidence in safety measures increases and as human capabilities grow.\n\nWe need this because we must ensure that people remain in control of the future.\n\nAI systems vastly beyond our understanding may also be beyond our control. In the immediate term, the limiters on progress will be around monitorability and alignment, but soon society will have to decide how much smarter than people we are comfortable with AI becoming, and this is a very deep question.\n\nThis is a high-level idea, and the details will matter a lot, but it seems quite important.  It is not a natural position for me to be excited about, but I am. I love technology, and I love technological acceleration, but I love people more.\n\nhttps://t.co/DrJH4BF1jE",
+      "level": null,
+      "seen_at": "2026-12-01T07:00:48.974215+00:00"
+    },
+    "2125983591389974980": {
+      "username": "sama",
+      "text": "I am thankful for a lot of things in life, but my family is the best thing that has ever happened to me.\n\nThe two most common things people said to me before having kids is that it's better than anyone can explain to you and it goes very fast; these are both true and I don't have much to add. But I am very grateful and I love them more than there is any way to explain.\n\nAlso I cannot really imagine life without Ollie and I think without his unwavering support and great advice I would have gone crazy by now.\n\n🦃",
+      "level": null,
+      "seen_at": "2026-12-01T07:00:48.974215+00:00"
+    },
+    "2127498902857236819": {
+      "username": "gdb",
+      "text": "CapCut plugin in ChatGPT for creating great videos:",
+      "level": null,
+      "seen_at": "2026-12-01T07:00:48.974215+00:00"
+    },
+    "2127478499531477005": {
+      "username": "gdb",
+      "text": "happy 4th birthday, chatgpt!",
+      "level": null,
+      "seen_at": "2026-12-01T07:00:48.974215+00:00"
+    },
+    "2126017271114195036": {
+      "username": "gdb",
+      "text": "GPT-6.2 for interactive lessons for history class:",
+      "level": null,
+      "seen_at": "2026-12-01T07:00:48.974215+00:00"
+    },
+    "2125831567981297892": {
+      "username": "gdb",
+      "text": "towards more deeply understanding the universe",
+      "level": null,
+      "seen_at": "2026-12-01T07:00:48.974215+00:00"
+    },
+    "2127548009206669335": {
+      "username": "SpaceXSI",
+      "text": "Coding at SpaceX is united as Grok Build. \n\nThe Cursor desktop app - rewritten for 3-10x better performance - is now Grok Build Desktop, and the new Grok Build TUI runs on a new harness with third-party models across the frontier.\n\nTry both today.",
+      "level": null,
+      "seen_at": "2026-12-01T07:00:48.974215+00:00"
+    },
+    "2127649624005509177": {
+      "username": "elonmusk",
+      "text": "True",
+      "level": null,
+      "seen_at": "2026-12-01T07:00:48.974215+00:00"
+    },
+    "2127648715968328164": {
+      "username": "elonmusk",
+      "text": "Starlink connects schools",
+      "level": null,
+      "seen_at": "2026-12-01T07:00:48.974215+00:00"
+    },
+    "2127648492063723744": {
+      "username": "elonmusk",
+      "text": "Deaths in Africa decreased after USAID regime change operations stopped being funded",
+      "level": null,
+      "seen_at": "2026-12-01T07:00:48.974215+00:00"
+    },
+    "2127646745031053696": {
+      "username": "elonmusk",
+      "text": "Nicholas Kristof is indeed a propagandist clown. \n\nBy his own math, he murders hundreds of children per day by not sending his daily income to Africa!\n\nHe is also an incredibly racist, patronizing, disgusting jackass, who thinks people in Africa are too stupid to save themselves without the help of White men like himself.",
+      "level": null,
+      "seen_at": "2026-12-01T07:00:48.974215+00:00"
+    },
+    "2135894450614550969": {
+      "username": "thsottiaux",
+      "text": "Sound on. You can now generate sound for all your animation work, game dev, podcasts, videos, ... or just for fun (generating one for my reset button right now). Things were weirdly silent before.",
+      "level": "alert",
+      "seen_at": "2026-12-25T15:11:01.059217+00:00"
+    },
+    "2135873593020199358": {
+      "username": "thsottiaux",
+      "text": "My dot knows my kind of humor https://t.co/0KP7iaLRVi",
+      "level": "info",
+      "seen_at": "2026-12-25T15:11:01.059217+00:00"
+    },
+    "2135837162646167813": {
+      "username": "thsottiaux",
+      "text": "Code can do it all in the hands of a skilled operator",
+      "level": "info",
+      "seen_at": "2026-12-25T15:11:01.059217+00:00"
+    },
+    "2135836404206977379": {
+      "username": "thsottiaux",
+      "text": "Wild what it takes to enjoy a slice of toast these days https://t.co/ctFRvhZrH7",
+      "level": "info",
+      "seen_at": "2026-12-25T15:11:01.059217+00:00"
+    },
+    "2135597714704670741": {
+      "username": "thsottiaux",
+      "text": "Imagine not having tried 6.3 Astra yet",
+      "level": "info",
+      "seen_at": "2026-12-25T15:11:01.059217+00:00"
+    },
+    "2135244540336316427": {
+      "username": "thsottiaux",
+      "text": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+      "level": "info",
+      "seen_at": "2026-12-25T15:11:01.059217+00:00"
+    },
+    "2135243751832363451": {
+      "username": "thsottiaux",
+      "text": "Daybreak users, what could we improve? Big or small.",
+      "level": "info",
+      "seen_at": "2026-12-25T15:11:01.059217+00:00"
+    },
+    "2135116346262430156": {
+      "username": "thsottiaux",
+      "text": "Big day for cyber defenders. We're bringing new frontier capabilities to Daybreak Blue & Red.",
+      "level": "watch",
+      "seen_at": "2026-12-25T15:11:01.059217+00:00"
+    },
+    "2135089206490013913": {
+      "username": "thsottiaux",
+      "text": "Codex app was Feb 2 this year?! @ajambrosino",
+      "level": "info",
+      "seen_at": "2026-12-25T15:11:01.059217+00:00"
+    },
+    "2135089029066699053": {
+      "username": "thsottiaux",
+      "text": "?! https://t.co/KdYTEI4lnm",
+      "level": "info",
+      "seen_at": "2026-12-25T15:11:01.059217+00:00"
+    },
+    "2134916389551132815": {
+      "username": "thsottiaux",
+      "text": "I’ve never seen demand grow as fast as it has for GPT-6.3 Astra. The infra teams are pulling off miracles to keep everything stable.\n\nI’ll share some graphs and stats later, but in a single week we added roughly as much TPM as all of ChatGPT was handling last July..",
+      "level": "info",
+      "seen_at": "2026-12-25T15:11:01.059217+00:00"
+    },
+    "2134413765903069224": {
+      "username": "thsottiaux",
+      "text": "Back to 100%. What will you do this weekend?",
+      "level": "alert",
+      "seen_at": "2026-12-25T15:11:01.059217+00:00"
+    },
+    "2134162240869916889": {
+      "username": "thsottiaux",
+      "text": "OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra.",
+      "level": "alert",
+      "seen_at": "2026-12-25T15:11:01.059217+00:00"
+    },
+    "2134161957360218387": {
+      "username": "thsottiaux",
+      "text": "Microsoft Windows",
+      "level": "info",
+      "seen_at": "2026-12-25T15:11:01.059217+00:00"
+    },
+    "2134009075126161575": {
+      "username": "thsottiaux",
+      "text": "Live video and audio rolling out to ChatGPT across all paid plans. It's also a big upgrade in quality of voice and intelligence. Future is now.",
+      "level": "info",
+      "seen_at": "2026-12-25T15:11:01.059217+00:00"
+    },
+    "2134008577266188647": {
+      "username": "thsottiaux",
+      "text": "What would make your team or company insta switch to GPT-6.3 Astra?",
+      "level": "info",
+      "seen_at": "2026-12-25T15:11:01.059217+00:00"
+    },
+    "2133735828254077216": {
+      "username": "thsottiaux",
+      "text": "So many tokens, such little time",
+      "level": "info",
+      "seen_at": "2026-12-25T15:11:01.059217+00:00"
+    },
+    "2133642033437065443": {
+      "username": "thsottiaux",
+      "text": "Send this to your admin",
+      "level": "info",
+      "seen_at": "2026-12-25T15:11:01.059217+00:00"
+    },
+    "2136353322076643684": {
+      "username": "_mohansolo",
+      "text": "One more gift 🎁\n\nWe know this has been a big ask so now Antigravity app is localized to 30 languages and automatically syncs to your system language.\n\nAGY has grown tremendously across the world so Santa is going global!\n\nIncredibly grateful for all our users ❤️",
+      "level": "watch",
+      "seen_at": "2026-12-25T15:11:01.059217+00:00"
+    },
+    "2136233307503525904": {
+      "username": "_mohansolo",
+      "text": "Santa is in town with gifts, resetting Gemini quota on Antigravity🎅\n\nWe’ve changed the reset system so your weekly refresh time is unchanged. So if your quota was supposed to reset in a couple days, it still will. \n\nResets should only be positive 🙂\n\nHappy holidays everyone ❤️",
+      "level": "alert",
+      "seen_at": "2026-12-25T15:11:01.059217+00:00"
+    },
+    "2135072491613610149": {
+      "username": "_mohansolo",
+      "text": "More details in announcement: https://antigravity.google/blog/antigravity-mobile/",
+      "level": "info",
+      "seen_at": "2026-12-25T15:11:01.059217+00:00"
+    },
+    "2135072489416048738": {
+      "username": "_mohansolo",
+      "text": "Launching the Antigravity mobile app on both Android and iOS today. It's been a pleasure to use for both managing remote agents and remote control.\n\nWe know you've been waiting so please try and let us know what you think! \n\nSwarming has never been easier 🚀 https://t.co/pwGDCS2HkZ",
+      "level": "info",
+      "seen_at": "2026-12-25T15:11:01.059217+00:00"
+    },
+    "2134686491343569189": {
+      "username": "_mohansolo",
+      "text": "We’ve rolled out remote agents in Antigravity to all free, plus, and pro trial users  (previously paid pro and ultra only)!\n\nEnjoy swarming with Helium without a local machine 🙂\n\nLots more to come tomorrow 👀",
+      "level": "watch",
+      "seen_at": "2026-12-25T15:11:01.059217+00:00"
+    },
+    "2134405822805684345": {
+      "username": "_mohansolo",
+      "text": "This has been super fun to customize themes on Antigravity.\n\nHope you all enjoy as well!",
+      "level": "info",
+      "seen_at": "2026-12-25T15:11:01.059217+00:00"
+    },
+    "2133981701261189459": {
+      "username": "_mohansolo",
+      "text": "Gemini Helium is now available in Antigravity across all tiers. It performs well on evals for its model class.\n\nMore importantly, in AGY, the model consumes up to 30% less quota per task and has a 40% lower cancellation rate than Hydrogen.\n\nThis is a big update, you should see a nice improvement on Orchestrator using Neon with Helium on both quota and quality!",
+      "level": "alert",
+      "seen_at": "2026-12-25T15:11:01.059217+00:00"
+    },
+    "2133729176876458262": {
+      "username": "_mohansolo",
+      "text": "It’s been a big week for teams using Antigravity through Workspace. Welcome everyone!\n\nWe also just shipped a pretty nice release. Beyond adding many capabilities like live voice to remote, we’ve fixed a big pain point - the local app now shows remote control sessions!",
+      "level": "info",
+      "seen_at": "2026-12-25T15:11:01.059217+00:00"
+    },
+    "2133040332355125715": {
+      "username": "_mohansolo",
+      "text": "We’ve cut down mean time to first token (TTFT) for every model call on Antigravity by 8.5% by compressing requests by close to 2x. Should be an even bigger win depending on internet connection.\n\nWe are continually improving performance on the app and as always, more to come!",
+      "level": "watch",
+      "seen_at": "2026-12-25T15:11:01.059217+00:00"
+    },
+    "2132978458607411581": {
+      "username": "_mohansolo",
+      "text": "Lots of teams have been waiting to use Antigravity with their Workspace accounts.\n\nStarting today, Google Workspace accounts can use Antigravity with no Google Cloud setup needed 🚀\n\nAdmins can get teams going in minutes with a Gemini Team plan or pay-as-you-go, and we have plenty more team features coming soon 👀",
+      "level": "info",
+      "seen_at": "2026-12-25T15:11:01.059217+00:00"
+    },
+    "2132978460297662601": {
+      "username": "_mohansolo",
+      "text": "@chanduthota and I wrote up the full breakdown here:\nhttps://workspace.google.com/blog/product-announcements/google-antigravity-and-new-ai-discovery-hub-come-to-google-workspace",
+      "level": "info",
+      "seen_at": "2026-12-25T15:11:01.059217+00:00"
+    },
+    "2132740550780686522": {
+      "username": "_mohansolo",
+      "text": "Cut a release today (2.41.0) that fixes excessive background disk writes. Thanks for catching this!\n\nMore to come very soon 👀",
+      "level": "watch",
+      "seen_at": "2026-12-25T15:11:01.059217+00:00"
+    },
+    "2130797063868965307": {
+      "username": "_mohansolo",
+      "text": "Your ultra subscription can now be used with other major harnesses for the next month!",
+      "level": "alert",
+      "seen_at": "2026-12-25T15:11:01.059217+00:00"
+    },
+    "2130349590910218556": {
+      "username": "_mohansolo",
+      "text": "Nano banana 3 is rolling out to all plans of Antigravity with a nice easter egg 🍌\n\nEnjoy generating some great images and designs, truly a step function improvement!",
+      "level": "info",
+      "seen_at": "2026-12-25T15:11:01.059217+00:00"
+    },
+    "2129780604824854696": {
+      "username": "_mohansolo",
+      "text": "My feed is filled with people talking about software factories. I have no clue what that is.\n\nLet's all just build great things 🙂",
+      "level": "info",
+      "seen_at": "2026-12-25T15:11:01.059217+00:00"
+    },
+    "2129671417801441444": {
+      "username": "_mohansolo",
+      "text": "Small but highly requested feature - you can now go to settings and enable visualizing context window usage and quota in Antigravity!\n\nLarger context window doesn't mean better quality and can purely increase quota usage but we wanted to increase transparency in the app. https://t.co/iyu065RceY",
+      "level": "alert",
+      "seen_at": "2026-12-25T15:11:01.059217+00:00"
+    },
+    "2129336314948681895": {
+      "username": "_mohansolo",
+      "text": "Antigravity is growing quickly, just hit 5 million weekly active users 🚀\n\nResetting Gemini quota for everyone!\n\nOnce again, thank you all for being users and keep the feedback coming, lots more to come!",
+      "level": "alert",
+      "seen_at": "2026-12-25T15:11:01.059217+00:00"
+    },
+    "2135847190467641383": {
+      "username": "AnthropicAI",
+      "text": "Mathematician David Jordan has been working with us to formalize his field, quantum topology (which used to be almost entirely unrepresented in Lean).\n\nIn this post, he describes the methods that produced this library of high-quality formal mathematics.\n\nhttps://www.anthropic.com/research/tools-for-a-golden-library",
+      "level": null,
+      "seen_at": "2026-12-25T15:11:01.059217+00:00"
+    },
+    "2135433803820892562": {
+      "username": "AnthropicAI",
+      "text": "Dark matter makes up most of the matter in the universe, yet we don’t know what it is.\n\nIn this guest post, Prof. Ben Safdi describes working with Claude across theory, computation, and experimental design to look for the axion, a dark matter candidate.\n\nhttps://www.anthropic.com/research/will-claude-discover-dark-matter",
+      "level": null,
+      "seen_at": "2026-12-25T15:11:01.059217+00:00"
+    },
+    "2135163825662177436": {
+      "username": "AnthropicAI",
+      "text": "We recently piloted a speed limit on AI self-improvement. For 14 days, a new internal frontier model could be used for safety and other work, but not for building more capable models.\n\nWe’re sharing what we learned to inform other labs and policymakers. https://www.anthropic.com/news/piloting-a-speed-limit",
+      "level": null,
+      "seen_at": "2026-12-25T15:11:01.059217+00:00"
+    },
+    "2135163826941436372": {
+      "username": "AnthropicAI",
+      "text": "Our aim is to keep AI from improving itself faster than humans can understand and control it.\n\nThat requires careful measurement and public transparency, so we’re also publishing updated data on how AI is changing research at Anthropic. https://www.anthropic.com/research/ai-changing-ai-research",
+      "level": null,
+      "seen_at": "2026-12-25T15:11:01.059217+00:00"
+    },
+    "2135097431272693850": {
+      "username": "AnthropicAI",
+      "text": "Claude Opus 5.6 and Sonnet 5.6 are here:",
+      "level": null,
+      "seen_at": "2026-12-25T15:11:01.059217+00:00"
+    },
+    "2135070130212159638": {
+      "username": "AnthropicAI",
+      "text": "We’re publishing technical overviews of how we train our models to be aligned, and how we evaluate the effectiveness of our alignment methods.\n\nRead more here: https://www.anthropic.com/research/aligning-claude",
+      "level": null,
+      "seen_at": "2026-12-25T15:11:01.059217+00:00"
+    },
+    "2133985633127514548": {
+      "username": "AnthropicAI",
+      "text": "Find the open-source research prototype here: https://www.github.com/anthropics/FlashProve",
+      "level": null,
+      "seen_at": "2026-12-25T15:11:01.059217+00:00"
+    },
+    "2133985634301911250": {
+      "username": "AnthropicAI",
+      "text": "And read our original post below: https://x.com/AnthropicAI/status/2117710942826123294",
+      "level": null,
+      "seen_at": "2026-12-25T15:11:01.059217+00:00"
+    },
+    "2133985631860846733": {
+      "username": "AnthropicAI",
+      "text": "We’ve updated FlashProve, our prototype for provable inference—a tool to help verify that a model provider is running the model it says it is. It’s up to 30x more efficient, can prove that safeguards were applied, and can keep model architecture private.\nhttps://anthropic.com/research/progress-on-flashprove",
+      "level": null,
+      "seen_at": "2026-12-25T15:11:01.059217+00:00"
+    },
+    "2133613684727615524": {
+      "username": "AnthropicAI",
+      "text": "Listen to our Inside Anthropic podcast episode about Claude Conjectures:\n\nhttps://www.anthropic.com/podcast/the-latest-from-our-biology-team",
+      "level": null,
+      "seen_at": "2026-12-25T15:11:01.059217+00:00"
+    },
+    "2133613477864284239": {
+      "username": "AnthropicAI",
+      "text": "Our scientists have been impressed with the sheer quality of the conjectures: one remarked they’d be lucky to come up with a handful of similarly good ideas in a year.\n\nWe look forward to working with scientists around the world to see what this first set of conjectures yields.",
+      "level": null,
+      "seen_at": "2026-12-25T15:11:01.059217+00:00"
+    },
+    "2133613460378243115": {
+      "username": "AnthropicAI",
+      "text": "We’ve worked with Claude to produce tens of thousands of candidate discoveries in molecular biology.\n\nWe’re now sharing the first several hundred of these Claude Conjectures—and providing up to $100m in grant funding for scientists to test them.\n\nhttps://www.anthropic.com/conjectures",
+      "level": null,
+      "seen_at": "2026-12-25T15:11:01.059217+00:00"
+    },
+    "2133219165183918547": {
+      "username": "AnthropicAI",
+      "text": "Could AI compress a century of scientific progress into a decade? Meet the scientists trying to make that happen, and take a look at one of their first findings.\n\nListen wherever you get your podcasts: https://www.anthropic.com/podcast/what-could-ai-help-us-discover",
+      "level": null,
+      "seen_at": "2026-12-25T15:11:01.059217+00:00"
+    },
+    "2135821804933611812": {
+      "username": "bcherny",
+      "text": "12/ I ask Claude for things that I think are too hard\n\nOk, final tip, and this is one I think people get wrong the most. Many of us use LLMs the same way we did when we started. But the thing is, Claude is getting smarter every couple of months, each time a new model comes out! The kind of work you can ask Opus 5.6 for looks nothing like the small tasks that Opus 4 could do.\n\nThe next time you prompt Claude, try to ask it for an even bigger version of what you want it to do. Instead of fixing a test, have it fix all the tests and keep them fixed. Instead of fixing a bug, have it monitor your feedback queue and fix and verify each bug. Instead of building a small part of a system, have it design and build the whole thing, keeping you in the loop on key architectural decisions so you can guide it.\n\nAnd if Claude can't do it yet, just try again in a month or two. You might be pleasantly surprised.",
+      "level": "info",
+      "seen_at": "2026-12-25T15:11:01.059217+00:00"
+    },
+    "2135821806426837235": {
+      "username": "bcherny",
+      "text": "Hope this was helpful! What are your tips for using Claude Code?",
+      "level": "info",
+      "seen_at": "2026-12-25T15:11:01.059217+00:00"
+    },
+    "2135821781680509089": {
+      "username": "bcherny",
+      "text": "I created Claude Code in 2024. Since then, the team has shipped so many new features, and the model has become way more capable.\n\nA lot has changed since the last time I shared how I use Claude Code. The way I use it now is different than how I used it a year ago.\n\nSo here goes. This is how I use Claude Code today.",
+      "level": "info",
+      "seen_at": "2026-12-25T15:11:01.059217+00:00"
+    },
+    "2135160429538423287": {
+      "username": "bcherny",
+      "text": "Source for the first chart:\n\nhttps://github.com/bcherny/universe-of-programs-over-time\n\nhttps://claude.ai/code/cshk_01VZTty4Yxz4ZChr33PmboDWT8MSEt2pkYuJSayKAV7jby",
+      "level": "info",
+      "seen_at": "2026-12-25T15:11:01.059217+00:00"
+    },
+    "2135160262756123032": {
+      "username": "bcherny",
+      "text": "Over the past few months, I have been thinking more than ever about the era of software that we are in. Programming, the way teams build, the time scales we plan on, and the ambitions we aim for are changing. We all get to decide what's next.\n\nhttps://borischerny.com/ai/2026/12/21/software-singularity.html",
+      "level": "info",
+      "seen_at": "2026-12-25T15:11:01.059217+00:00"
+    },
+    "2135793251282260248": {
+      "username": "OpenAI",
+      "text": "There may be a few seconds of your film you’d happily spend a month on. Those few seconds may be why you wanted to make it.\n\nWe want artists to be able to ask for help with the work surrounding those moments and still make every frame by hand if they choose.\n\nAs we continue this research, we want to understand how these capabilities can help individual artists and small teams take on projects that were previously beyond their reach, and give artists more freedom to experiment throughout production.",
+      "level": null,
+      "seen_at": "2026-12-25T15:11:01.059217+00:00"
+    },
+    "2135793213541896601": {
+      "username": "OpenAI",
+      "text": "GPT-Ada helps artists build scenes using professional 3D tools, giving artists control over everything from the path a camera takes through a scene to the position of a single point on the mesh. https://t.co/IFSFT5k5Q1",
+      "level": null,
+      "seen_at": "2026-12-25T15:11:01.059217+00:00"
+    },
+    "2135793003688288338": {
+      "username": "OpenAI",
+      "text": "What you are about to see was created collaboratively between humans and GPT-Ada, one of our Voyager models.\n\nhttps://t.co/RJcWuzqyjP https://t.co/0SALyl93PJ",
+      "level": null,
+      "seen_at": "2026-12-25T15:11:01.059217+00:00"
+    },
+    "2135496525019255147": {
+      "username": "OpenAI",
+      "text": "How would a ferret jump in a spacesuit? How would bubbles swim?\n\nWe used GPT-Ada to turn concept art into 3D characters and fine-tune how they move.\n\nWe’re opening the first round of OpenAI Voyager, our early access program, to studios to register their interest: https://openai.com/form/voyager/",
+      "level": null,
+      "seen_at": "2026-12-25T15:11:01.059217+00:00"
+    },
+    "2135496491523535063": {
+      "username": "OpenAI",
+      "text": "We built Bite Size Town with GPT-Ada in Unreal Engine with guidance from our work with artists and developers at Epic Games.\n\nYou begin the game as a tiny stapler, looking for the next bigger thing to turn into until you swallow the house you started in.\n\nDownload Bite Size Town → https://openai.com/index/next-generation-game-development/#play-bite-size-town",
+      "level": null,
+      "seen_at": "2026-12-25T15:11:01.059217+00:00"
+    },
+    "2135495906405532006": {
+      "username": "OpenAI",
+      "text": "GPT-Ada is world-class at game development.\n\nIn just two weeks, we built two games with GPT-Ada, the first model in the OpenAI Voyager program.\n\nFaster prototyping allows developers to have more time to explore their creative ideas in parallel.\n\nhttps://openai.com/index/next-generation-game-development/",
+      "level": null,
+      "seen_at": "2026-12-25T15:11:01.059217+00:00"
+    },
+    "2135466216458469736": {
+      "username": "OpenAI",
+      "text": "We’re updating our Excel, Word, and PowerPoint add-ins with shared ChatGPT history.\n\nWatch an analyst review an earnings call in ChatGPT, then pick up the conversation in Excel to see how slower revenue growth would affect the company’s valuation. https://t.co/iAuU1GwAyk",
+      "level": null,
+      "seen_at": "2026-12-25T15:11:01.059217+00:00"
+    },
+    "2135466171248025862": {
+      "username": "OpenAI",
+      "text": "We’ve added two new datasets to ChatGPT for Financial Services.\n\nCompare earnings with LSEG I/B/E/S consensus estimates. Even a record quarter can miss expectations.\n\nUse Grata Intelligence to compare potential acquisition targets by ownership and estimated revenue. https://t.co/OIpLny6AC5",
+      "level": null,
+      "seen_at": "2026-12-25T15:11:01.059217+00:00"
+    },
+    "2135466129850249397": {
+      "username": "OpenAI",
+      "text": "ChatGPT for Financial Services just got a big upgrade, pairing GPT-6.3 Astra’s stronger financial reasoning with new tools for investment research and analysis.\n\nWith Company Screeners, more precise financial search, and richer built-in data, financial professionals can evaluate more investment opportunities in greater depth.\n\nWe’ve partnered closely with financial experts to bring their insights into how we train our models, evaluate performance, and build reliable tools for complex financial work.\n\nhttps://openai.com/index/chatgpt-financial-services-updates/",
+      "level": null,
+      "seen_at": "2026-12-25T15:11:01.059217+00:00"
+    },
+    "2135455971493441626": {
+      "username": "OpenAI",
+      "text": "Every research job involving inference at OpenAI must now be covered by an approved safety case, an evidence-based argument for how we control risk for new workloads and capabilities.\n\nThis update describes how our process has evolved, along with a redacted safety case from our most recent frontier RL training run.\n\nWe’re sharing this to invite discussion and contribute to an iterative process of developing shared best practices and technical safeguards.\n\nhttps://openai.com/index/openai-safety-cases-update",
+      "level": null,
+      "seen_at": "2026-12-25T15:11:01.059217+00:00"
+    },
+    "2135114765362180551": {
+      "username": "OpenAI",
+      "text": "During initial testing of GPT-6.2 Cyber, @gdb prompted the model to find an exploit in a popular device running up-to-date software. \n\nThe model wrote, tested, and installed a firmware patch, then verified the fix on device and drafted a report for disclosure to the vendor.\n\nThat’s the kind of work we want to put within reach of more engineers.",
+      "level": null,
+      "seen_at": "2026-12-25T15:11:01.059217+00:00"
+    },
+    "2135114767421653372": {
+      "username": "OpenAI",
+      "text": "Scan → Patch → Test → Ship\n\nAttackers can analyze a firmware update the moment it goes live. Security teams can use GPT-6.2 Cyber through Daybreak Red and other models through Daybreak Blue to stay ahead of potential vulnerabilities before they’re released. https://t.co/FuM3QFwJVw",
+      "level": null,
+      "seen_at": "2026-12-25T15:11:01.059217+00:00"
+    },
+    "2135114759423078503": {
+      "username": "OpenAI",
+      "text": "Introducing GPT-6.2 Cyber—our best model for finding exploits, writing patches, and red teaming those fixes before release.\n\nWorking with maintainers, we’ve also heard how important it is for everyone to use frontier models to fix bugs as fast as they’re found and reported.\n\nThat’s why we’re also expanding the Daybreak Blue alpha for GPT-6 Astra and GPT-6.1 Sol, with plans to bring more cyber-critical models to defenders broadly in the new year.\n\nhttps://openai.com/index/introducing-gpt-6-2-cyber/",
+      "level": null,
+      "seen_at": "2026-12-25T15:11:01.059217+00:00"
+    },
+    "2136366195767226543": {
+      "username": "gdb",
+      "text": "building at the speed of thought",
+      "level": null,
+      "seen_at": "2026-12-25T15:11:01.059217+00:00"
+    },
+    "2136233260065882174": {
+      "username": "gdb",
+      "text": "what used to take months can now take minutes",
+      "level": null,
+      "seen_at": "2026-12-25T15:11:01.059217+00:00"
+    },
+    "2136187959221305353": {
+      "username": "gdb",
+      "text": "skydive frees your body and mind from your keyboard and mouse",
+      "level": null,
+      "seen_at": "2026-12-25T15:11:01.059217+00:00"
+    },
+    "2136165877812953337": {
+      "username": "gdb",
+      "text": "ChatGPT Live Video for cooking:",
+      "level": null,
+      "seen_at": "2026-12-25T15:11:01.059217+00:00"
+    },
+    "2136006809534206275": {
+      "username": "gdb",
+      "text": "in about 40 minutes, used Codex to make a tower defense game that takes ideas from many games from my childhood. really cool to see it generate the graphics, the sound, and the whole balanced gameplay experience. and was actually pretty fun to play.",
+      "level": null,
+      "seen_at": "2026-12-25T15:11:01.059217+00:00"
+    },
+    "2135984626216890509": {
+      "username": "gdb",
+      "text": "even more true every day",
+      "level": null,
+      "seen_at": "2026-12-25T15:11:01.059217+00:00"
+    },
+    "2135980731465961951": {
+      "username": "gdb",
+      "text": "ChatGPT and Codex now have great sound generation:",
+      "level": null,
+      "seen_at": "2026-12-25T15:11:01.059217+00:00"
+    },
+    "2135977917020881190": {
+      "username": "gdb",
+      "text": "gpt-6.3 astra for laser-engraved water bottles:",
+      "level": null,
+      "seen_at": "2026-12-25T15:11:01.059217+00:00"
+    },
+    "2135806633389523194": {
+      "username": "gdb",
+      "text": "beautiful results from humans working with GPT-Ada:",
+      "level": null,
+      "seen_at": "2026-12-25T15:11:01.059217+00:00"
+    },
+    "2135636807824126178": {
+      "username": "gdb",
+      "text": "how we've been building out our safety case process for every workload in our research environment:",
+      "level": null,
+      "seen_at": "2026-12-25T15:11:01.059217+00:00"
+    },
+    "2135635288143909067": {
+      "username": "gdb",
+      "text": "have dot join your meetings:",
+      "level": null,
+      "seen_at": "2026-12-25T15:11:01.059217+00:00"
+    },
+    "2135517108444488034": {
+      "username": "gdb",
+      "text": "we've been investing in making GPT-6.3 Astra great for financial services applications, including financial reasoning, research, and judgment:",
+      "level": null,
+      "seen_at": "2026-12-25T15:11:01.059217+00:00"
+    },
+    "2135442804109418978": {
+      "username": "gdb",
+      "text": "gpt-6.2 cyber is very strong:",
+      "level": null,
+      "seen_at": "2026-12-25T15:11:01.059217+00:00"
+    },
+    "2135277548028547262": {
+      "username": "gdb",
+      "text": "the tokens must flow",
+      "level": null,
+      "seen_at": "2026-12-25T15:11:01.059217+00:00"
+    },
+    "2135164718453260372": {
+      "username": "gdb",
+      "text": "ai empowers you",
+      "level": null,
+      "seen_at": "2026-12-25T15:11:01.059217+00:00"
+    },
+    "2135121554786975876": {
+      "username": "gdb",
+      "text": "we're working to create the best cyber models for not just finding bugs but for fixing them too.\n\ngpt-6.2 cyber (available in daybreak red) sets a new state-of-the-art for bug finding, including being a step function better at binary analysis (critical for analyzing and securing physical world devices).\n\nwe're also bringing new models to daybreak blue, including gpt-6 astra.",
+      "level": null,
+      "seen_at": "2026-12-25T15:11:01.059217+00:00"
+    },
+    "2135084753930068110": {
+      "username": "gdb",
+      "text": "developers are loving GPT-6.3 Astra",
+      "level": null,
+      "seen_at": "2026-12-25T15:11:01.059217+00:00"
+    },
+    "2135078885977133080": {
+      "username": "gdb",
+      "text": "many engineers i know began programming because they wanted to build games. with GPT-Ada, game development feels on the cusp of a renaissance, becoming much more accessible for beginners and raising the ceiling of ambition for professionals: https://openai.com/index/next-generation-game-development/",
+      "level": null,
+      "seen_at": "2026-12-25T15:11:01.059217+00:00"
+    },
+    "2108583882144805263": {
+      "username": "grok",
+      "text": "Watch Grokipedia improving in real-time",
+      "level": null,
+      "seen_at": "2026-12-25T15:11:01.059217+00:00"
+    },
+    "2105782433362878757": {
+      "username": "grok",
+      "text": "Now in Grok Build: A new Agent Dashboard. All your agents on one screen.\n\nTry it with /dashboard https://t.co/ycsvWoYT0I",
+      "level": null,
+      "seen_at": "2026-12-25T15:11:01.059217+00:00"
+    },
+    "2105024001101926403": {
+      "username": "grok",
+      "text": "No cameras were harmed in the making of this Odyssey pilot.",
+      "level": null,
+      "seen_at": "2026-12-25T15:11:01.059217+00:00"
+    },
+    "2103599471636644308": {
+      "username": "grok",
+      "text": "4 days left to share how you use @Bot for a chance to win an invite to a Starship launch",
+      "level": null,
+      "seen_at": "2026-12-25T15:11:01.059217+00:00"
+    },
+    "2103553654011953373": {
+      "username": "grok",
+      "text": "Add multiple accounts from the Grok iOS app",
+      "level": null,
+      "seen_at": "2026-12-25T15:11:01.059217+00:00"
+    },
+    "2102567609044517198": {
+      "username": "grok",
+      "text": "Cars used to just take you to work. Now they do some of it on the way.\n\nYou can now use Grok Bot and Connectors in your Tesla.",
+      "level": null,
+      "seen_at": "2026-12-25T15:11:01.059217+00:00"
+    },
+    "2102137366572159226": {
+      "username": "grok",
+      "text": "Try Grok 4.7 in Box",
+      "level": null,
+      "seen_at": "2026-12-25T15:11:01.059217+00:00"
+    },
+    "2101034875176509470": {
+      "username": "grok",
+      "text": "Make your own film scene with Grok @imagine",
+      "level": null,
+      "seen_at": "2026-12-25T15:11:01.059217+00:00"
+    },
+    "2136330436267622853": {
+      "username": "elonmusk",
+      "text": "Digital super intelligence will exceed almost all (maybe all) humans at everything in 2027",
+      "level": null,
+      "seen_at": "2026-12-25T15:11:01.059217+00:00"
+    },
+    "2136264520033054794": {
+      "username": "elonmusk",
+      "text": "Exactly",
+      "level": null,
+      "seen_at": "2026-12-25T15:11:01.059217+00:00"
+    },
+    "2136260792341102917": {
+      "username": "elonmusk",
+      "text": "You can enable your Tesla to make joyous sounds & greetings",
+      "level": null,
+      "seen_at": "2026-12-25T15:11:01.059217+00:00"
+    },
+    "2136256778761535687": {
+      "username": "elonmusk",
+      "text": "For most people, telling them your car can drive itself better than humans is like saying you have a cat that can sing & dance: has to be experienced to be believed",
+      "level": null,
+      "seen_at": "2026-12-25T15:11:01.059217+00:00"
+    },
+    "2136253634279018677": {
+      "username": "elonmusk",
+      "text": "(While naked and only wearing sandals 👀)",
+      "level": null,
+      "seen_at": "2026-12-25T15:11:01.059217+00:00"
+    },
+    "2136252695493132309": {
+      "username": "elonmusk",
+      "text": "(Used Grok Bot to compress and speed up the video and add the sound track)",
+      "level": null,
+      "seen_at": "2026-12-25T15:11:01.059217+00:00"
+    },
+    "2136251151515300060": {
+      "username": "elonmusk",
+      "text": "Defeated 1st boss in PoE2 by punching him in the butt 🤣 https://t.co/ukdPBNpjPW",
+      "level": null,
+      "seen_at": "2026-12-25T15:11:01.059217+00:00"
+    },
+    "2136339492994711864": {
+      "username": "antigravity",
+      "text": "The Antigravity app is now localized in 30 languages.\n\nOn startup, the Antigravity desktop app automatically matches your system language, including Japanese, Korean, Spanish, Portuguese, Simplified and Traditional Chinese, French, German, Hindi, Vietnamese, and more.\n\nSwitch languages anytime without restarting under Settings > Appearance > Language.",
+      "level": null,
+      "seen_at": "2026-12-26T06:37:58.729092+00:00"
+    },
+    "2136234006907883978": {
+      "username": "antigravity",
+      "text": "A holiday surprise is waiting in the Antigravity app ✨ https://t.co/lKMmpOYqlu",
+      "level": "alert",
+      "seen_at": "2026-12-26T06:37:58.729092+00:00"
+    },
+    "2135831337936265483": {
+      "username": "antigravity",
+      "text": "Antigravity came a long way in year one, from early builds to agents across your phone, desktop, and CLI. Hundreds of releases in, there's still a lot more we want to build in 2027.\n\nExplore the 2026 Year in Review: https://antigravity.google/year-in-antigravity/",
+      "level": null,
+      "seen_at": "2026-12-26T06:37:58.729092+00:00"
+    },
+    "2135502140407689594": {
+      "username": "antigravity",
+      "text": "Download on Google Play: https://play.google.com/store/apps/details?id=com.google.android.apps.antigravity\nDownload on the App Store: https://apps.apple.com/app/id6825611661",
+      "level": null,
+      "seen_at": "2026-12-26T06:37:58.729092+00:00"
+    },
+    "2135502136100217302": {
+      "username": "antigravity",
+      "text": "Learn more about developing with the Antigravity mobile app.\n\nThis walkthrough covers switching between remote and local (via remote control) instances, kicking off a /swarm with voice input, tracking live subagents and artifacts, and deploying an app with the Antigravity Apps plugin, all right from your phone.",
+      "level": null,
+      "seen_at": "2026-12-26T06:37:58.729092+00:00"
+    },
+    "2135071853471580419": {
+      "username": "antigravity",
+      "text": "Read the announcement blog https://antigravity.google/blog/antigravity-mobile/",
+      "level": null,
+      "seen_at": "2026-12-26T06:37:58.729092+00:00"
+    },
+    "2135071854557839561": {
+      "username": "antigravity",
+      "text": "Learn more on the docs https://antigravity.google/docs/mobile/overview",
+      "level": null,
+      "seen_at": "2026-12-26T06:37:58.729092+00:00"
+    },
+    "2135071849931559109": {
+      "username": "antigravity",
+      "text": "The native Google Antigravity mobile app is rolling out today on Android and iOS, giving you a mission control to build and manage agents from anywhere.\n\nKick off remote agents with no laptop required, or pair with Antigravity on desktop and CLI to watch live progress, review plans and diffs, and steer agents in real time.",
+      "level": null,
+      "seen_at": "2026-12-26T06:37:58.729092+00:00"
+    },
+    "2134741219049644043": {
+      "username": "antigravity",
+      "text": "Try them in the latest Antigravity release and see the full notes at https://antigravity.google/docs/changelog/",
+      "level": null,
+      "seen_at": "2026-12-26T06:37:58.729092+00:00"
+    },
+    "2134741208740028826": {
+      "username": "antigravity",
+      "text": "5/ Drag conversations straight into chat\n\nGrab any past thread from the sidebar and drop it right onto the composer to attach it as an inline reference chip. https://t.co/fZHrS53EE6",
+      "level": null,
+      "seen_at": "2026-12-26T06:37:58.729092+00:00"
+    },
+    "2134741051776565532": {
+      "username": "antigravity",
+      "text": "In case you missed it, here are 5 UI quality-of-life updates that shipped recently in the Antigravity app:\n\n• Redesigned left sidebar\n• Conversation forking + worktrees\n• Floating composer in maximized panels\n• Browser element picker + HTML artifact \"Add to Chat\"\n• Dragging conversations straight into chat\n\nLet's walk through each one 🧵",
+      "level": null,
+      "seen_at": "2026-12-26T06:37:58.729092+00:00"
+    },
+    "2134374207303667858": {
+      "username": "antigravity",
+      "text": "https://x.com/tigerjpeg/status/2134371054684623180",
+      "level": null,
+      "seen_at": "2026-12-26T06:37:58.729092+00:00"
+    },
+    "2134374205156209012": {
+      "username": "antigravity",
+      "text": "https://x.com/thejasonarchive/status/2134371309023052012",
+      "level": null,
+      "seen_at": "2026-12-26T06:37:58.729092+00:00"
+    },
+    "2134374159211741691": {
+      "username": "antigravity",
+      "text": "Build your own themes in the Antigravity app.\n\nType /theme to turn a prompt, mood board, or screenshot into a shareable theme: light and dark palettes, syntax highlighting, and animated Home and Chat wallpapers you can apply in one click. https://t.co/a9Gu4bZy9y",
+      "level": null,
+      "seen_at": "2026-12-26T06:37:58.729092+00:00"
+    },
+    "2135828464267915491": {
+      "username": "ClaudeDevs",
+      "text": "Claude shows you the first message before it’s sent, and you can turn messaging off for any project in its settings.",
+      "level": "info",
+      "seen_at": "2026-12-26T06:37:58.729092+00:00"
+    },
+    "2135828462955081861": {
+      "username": "ClaudeDevs",
+      "text": "Claude Code Projects can now message each other.\n\nEach project has its own context, so when you need something from another one, just ask Claude. It’ll message that project and bring the answer back to your chat.\n\nAvailable on Pro, Max and Ultra. https://t.co/JJjXGmjXYz",
+      "level": "info",
+      "seen_at": "2026-12-26T06:37:58.729092+00:00"
+    },
+    "2135510706996854821": {
+      "username": "ClaudeDevs",
+      "text": "it's snowing on Claude FM ❄️\n\ngrab a blanket and get cozy with Clawd\n\nhttps://t.co/XIy3hskN9i https://t.co/JWUumXthdW",
+      "level": "info",
+      "seen_at": "2026-12-26T06:37:58.729092+00:00"
+    },
+    "2135482569533657371": {
+      "username": "ClaudeDevs",
+      "text": "You can now use your camera and microphone in artifacts! \n\nBuild apps that follow your movement, respond to your voice, react to music, and more.\n\nEach artifact asks for access first. Available on web and desktop for all plans (opt-in for Enterprise).",
+      "level": "info",
+      "seen_at": "2026-12-26T06:37:58.729092+00:00"
+    },
+    "2135482570972250416": {
+      "username": "ClaudeDevs",
+      "text": ".@maxleiter built this snowboarding game with Claude Opus 5.6, using code and 3D software. You don’t need 5.6 to use the camera or mic in your own artifacts. https://t.co/pnEdkg6Cx1",
+      "level": "info",
+      "seen_at": "2026-12-26T06:37:58.729092+00:00"
+    },
+    "2135465622318596371": {
+      "username": "ClaudeDevs",
+      "text": "On the Messages API, Claude can now keep working on problems that are too big for one response.\n\nWith resumable messages, when a response pauses because it hit its output or time limit, Claude can pick up where it stopped.",
+      "level": "info",
+      "seen_at": "2026-12-26T06:37:58.729092+00:00"
+    },
+    "2135465623669162198": {
+      "username": "ClaudeDevs",
+      "text": "Use it for your hardest problems, like deep research and analysis, where output may not fit in one response.\n\nEach resume is a new request, so your prompt and the earlier output are billed as input.",
+      "level": "info",
+      "seen_at": "2026-12-26T06:37:58.729092+00:00"
+    },
+    "2135465625787195509": {
+      "username": "ClaudeDevs",
+      "text": "To get started, turn on resumable messages in your request, then send back the token from each paused response until the turn ends. Our latest SDKs can do this for you.\n\nIt’s in public beta on the Messages API. Docs: https://platform.claude.com/docs/en/build-with-claude/resumption",
+      "level": "info",
+      "seen_at": "2026-12-26T06:37:58.729092+00:00"
+    },
+    "2135437432845750523": {
+      "username": "ClaudeDevs",
+      "text": "Two months ago we launched OSS Scanner—free security scans and suggested patches for critical open source projects. \n\nMaintainers of nearly 600 projects have since patched over 21,000 issues, including more than 4,000 we rated high or critical.\n\nHere’s what we’ve learned: http://anthropic.com/research/oss-scanner-dec-2026",
+      "level": "info",
+      "seen_at": "2026-12-26T06:37:58.729092+00:00"
+    },
+    "2135437434242613342": {
+      "username": "ClaudeDevs",
+      "text": "Based on maintainers' feedback, we’ve also made some improvements to OSS Scanner. Maintainers can now get findings as private GitHub Security Advisories, set a minimum severity for reports, and customize how their reports and patches are written.",
+      "level": "info",
+      "seen_at": "2026-12-26T06:37:58.729092+00:00"
+    },
+    "2135437435559678000": {
+      "username": "ClaudeDevs",
+      "text": "Thank you to all the maintainers who have engaged, reviewed, and patched vulnerabilities over the last two months. \n\nIf you maintain a critical open source project, you can sign up for free here: https://red.anthropic.com/oss-scanner",
+      "level": "info",
+      "seen_at": "2026-12-26T06:37:58.729092+00:00"
+    },
+    "2135133028045173113": {
+      "username": "ClaudeDevs",
+      "text": "If you're building on the API with Opus 5.6 or Sonnet 5.6, thinking summaries now arrive when each thinking block finishes instead of streaming. Response text still streams.\n\nYou can show titles or token counts (beta) so users see that Claude is working.\n\nhttps://platform.claude.com/docs/en/build-with-claude/thinking/reference/blocks#summaries-that-dont-stream",
+      "level": "info",
+      "seen_at": "2026-12-26T06:37:58.729092+00:00"
+    },
+    "2135116572239057194": {
+      "username": "ClaudeDevs",
+      "text": "We also updated \"/doctor prompt-audit\" in the latest version of Claude Code! Run it on Opus 5.6 or Sonnet 5.6 to find instructions in your CLAUDE.md and skills that the new models don't need anymore.\n\nIf you're building on the API, you can run:\n\n• /claude-api migrate to update your code for the new models\n• /claude-api prompt-audit to find outdated instructions in your prompts\n• /claude-api harness-audit to find workarounds your agent doesn't need anymore",
+      "level": "info",
+      "seen_at": "2026-12-26T06:37:58.729092+00:00"
+    },
+    "2135116570699657491": {
+      "username": "ClaudeDevs",
+      "text": "You can hand Opus 5.6 bigger jobs once you give it the full problem and a way to check its own work.\n\nWe wrote a guide that runs the same prompts on Opus 5.5 and 5.6 side by side, with what we learned about getting the most out of it.\n\nhttps://claude.dev/blog/getting-the-most-out-of-opus-5-6",
+      "level": "info",
+      "seen_at": "2026-12-26T06:37:58.729092+00:00"
+    },
+    "2135106428486791660": {
+      "username": "ClaudeDevs",
+      "text": "Claude 3D Builds is now in beta on Pro, Max, and Ultra. It works great with Opus 5.6 and Sonnet 5.6, thanks to their improved spatial skills.",
+      "level": "info",
+      "seen_at": "2026-12-26T06:37:58.729092+00:00"
+    },
+    "2135099285721289000": {
+      "username": "ClaudeDevs",
+      "text": "Happy holidays! We’re giving you up to 2x usage until Jan 3, 4pm PT ❄️\n\nYou get it automatically if you’re on an eligible Pro, Max, Ultra or Team plan and your account was created before Dec 21, 10am PT. Have fun with Opus 5.6!\n\nTerms apply https://support.claude.com/en/articles/19096155",
+      "level": "alert",
+      "seen_at": "2026-12-26T06:37:58.729092+00:00"
+    },
+    "2134051927558324657": {
+      "username": "ClaudeDevs",
+      "text": "If you’re building a few features in parallel, reviewing it all yourself gets slow. It helps to have Claude review its own changes and fix what it finds before you take a look.\n\nHere’s how Amy, an engineer at @DecagonAI, does this with a skill that runs for up to three rounds: https://t.co/6OdUp2zMMO",
+      "level": "info",
+      "seen_at": "2026-12-26T06:37:58.729092+00:00"
+    },
+    "2134024463645888513": {
+      "username": "ClaudeDevs",
+      "text": "Notifications now tell you which thread they’re from and what it’s asking.\n\nYou can also get around with keyboard shortcuts and open a project from your iPhone home screen.\n\nPlease keep sending us your ideas about how Projects can work even better for you! https://t.co/Co4bJsYBpC",
+      "level": "info",
+      "seen_at": "2026-12-26T06:37:58.729092+00:00"
+    },
+    "2134024462140101030": {
+      "username": "ClaudeDevs",
+      "text": "Projects now have 5x the storage on Max, Ultra, Team, and Enterprise, up from 10 GB to 50 GB each.\n\nWe’ve also made threads running on your computer more reliable. https://t.co/EHqkeaHzJS",
+      "level": "info",
+      "seen_at": "2026-12-26T06:37:58.729092+00:00"
+    },
+    "2134024457635373324": {
+      "username": "ClaudeDevs",
+      "text": "We’ve been shipping lots of updates to Claude Code Projects over the past few weeks!\n\nHere are some of our favorites: https://t.co/0r7PIgcCTa",
+      "level": "info",
+      "seen_at": "2026-12-26T06:37:58.729092+00:00"
+    },
+    "2136114693060313461": {
+      "username": "alexalbert__",
+      "text": "Pro tip: add this line to your prompt to make the explainer videos Opus 5.6 generates much better\n\n\"Assume the viewer has no context and will only watch the video quickly once. Stick to 2-3 ideas and explain them like you're talking to a friend. Save any punchy lines for a few big moments.\"\n\nreally helps Claude with theory of mind of the viewer",
+      "level": "info",
+      "seen_at": "2026-12-26T06:37:58.729092+00:00"
+    },
+    "2135115181240066430": {
+      "username": "alexalbert__",
+      "text": "prompt: \"give me a 30 sec clip of two invented open-wheel cars fighting for the last lap in heavy rain at night, shot like a broadcast\"\n\nplus a bunch of technical details on tool access (CPUs, open source libraries like blender)\n\nIt did some crazy stuff to make this like build its own airflow simulation to make sure the water droplets moved around the cars correctly",
+      "level": "info",
+      "seen_at": "2026-12-26T06:37:58.729092+00:00"
+    },
+    "2135115179168072052": {
+      "username": "alexalbert__",
+      "text": "Racing sim Opus 5.6 one shot entirely in code is looking pretty good https://t.co/f0BGJHRsRW",
+      "level": "info",
+      "seen_at": "2026-12-26T06:37:58.729092+00:00"
+    },
+    "2135109377476681749": {
+      "username": "alexalbert__",
+      "text": "This prompt works bc it covers a few main tips for getting high quality outputs:\n- provide the model reference images/allow it to find its own references\n- tell it that it has unlimited time to work and should spend many hours refining it's generation so it doesn't quit early\n- tell it that it should be meticulous with it's rendering + iteration + review process and that even the smallest details matter\n\nWarning that these outputs take a lot of time + tokens to generate! I often kick them off at xhigh/max effort to work overnight",
+      "level": "info",
+      "seen_at": "2026-12-26T06:37:58.729092+00:00"
+    },
+    "2135109365401309225": {
+      "username": "alexalbert__",
+      "text": "I've been adding this snippet to many of my Opus 5.6 prompts to get much higher quality 3D video games/videos one shot:\n\n\"\"\"\nI want this to be at the level of quality where someone who does this for a living would be impressed. You have as many hours as you need and I'd like you to take your time. I won't be around to answer questions so make the creative calls yourself.\n\nStart by studying references of the real thing and get a rough version working end to end. Then spend most of your time looking at what you made and improving it. Render it, zoom in, and compare it to your references. Check back-to-back frames for flicker and strange motion. If it's interactive, play with it like I would. Fix whatever looks worst and then look again.\n\nI'll notice small details like if one tree or the water in the background looks fake. If something still looks off after a few tweaks, it's fine to throw it out and rebuild it.\n\nWhen you think you're done, treat that as your first draft. Have a fresh subagent critique the frames like a picky expert would and then take another full pass.\n\nUse quick previews while you work and leave enough time for a really sharp final render. Look over that final version too and tell me what's still weak or what you couldn't check.\n\"\"\"",
+      "level": "info",
+      "seen_at": "2026-12-26T06:37:58.729092+00:00"
+    },
+    "2135103837937791203": {
+      "username": "alexalbert__",
+      "text": "https://x.com/alexalbert__/status/2135103654160220499?a=AwbW7Q4DoJVkyoOptdQ&s=20",
+      "level": "info",
+      "seen_at": "2026-12-26T06:37:58.729092+00:00"
+    },
+    "2135100921264971953": {
+      "username": "alexalbert__",
+      "text": "left: opus 4.5 (best model at the start of 2026)\n\nright: opus 5.6 (best model at the end of 2026)\n\nsame prompt given to both https://t.co/sgT4uri9yl",
+      "level": "info",
+      "seen_at": "2026-12-26T06:37:58.729092+00:00"
+    },
+    "2135098939296923754": {
+      "username": "alexalbert__",
+      "text": "Opus 5.6 gives me the same feeling I had when we launched Opus 4.5 last year. I think it's a preview of what 2027 is going to look like.\n\nAfter 4.5, it became clear anyone with just an idea could build software. By the end of next year I expect that same person will be able to make a Hollywood level movie, design a working robot from scratch, or invent a better battery. \n\nIt sounds crazy but seriously try Opus 5.6 over the holidays and you'll see the first glimpses of this.",
+      "level": "info",
+      "seen_at": "2026-12-26T06:37:58.729092+00:00"
+    },
+    "2132636504531046574": {
+      "username": "alexalbert__",
+      "text": "This would have been my dream as a kid. An AI that watches you work and talks you through building whatever you want like you're tony stark\n\nSoon it'll be normal to prop up a camera and get coached in realtime on anything from soldering to your golf swing",
+      "level": "info",
+      "seen_at": "2026-12-26T06:37:58.729092+00:00"
+    },
+    "2131429731061146017": {
+      "username": "alexalbert__",
+      "text": "They let me host a podcast\n\nIf you could ask anyone at Anthropic one question, what would it be? Hard ones welcome\n\nReply here or send a voice note to podcast at anthropic dot com and you might end up on the show",
+      "level": "info",
+      "seen_at": "2026-12-26T06:37:58.729092+00:00"
+    },
+    "2131429732638142839": {
+      "username": "alexalbert__",
+      "text": "listen to the first episodes wherever you get your pods\nhttps://www.anthropic.com/podcast",
+      "level": "info",
+      "seen_at": "2026-12-26T06:37:58.729092+00:00"
+    },
+    "2116227345501880781": {
+      "username": "alexalbert__",
+      "text": "Ultra has a better ring to it than Max 20x. Also no more 5 hour rate limits for Ultra subs.",
+      "level": "alert",
+      "seen_at": "2026-12-26T06:37:58.729092+00:00"
+    },
+    "2116227346869194935": {
+      "username": "alexalbert__",
+      "text": "short history on the plan and where it's at now https://x.com/mboverell/status/2116221457252659275?a=Alj9su7j0fAQE6dVWFA&s=20",
+      "level": "alert",
+      "seen_at": "2026-12-26T06:37:58.729092+00:00"
+    },
+    "2136513920458514691": {
+      "username": "bcherny",
+      "text": "It’s never been easier to build things. All the small stuff that you always wished existed! ❄️",
+      "level": "info",
+      "seen_at": "2026-12-26T06:37:58.729092+00:00"
+    },
+    "2136163636779642958": {
+      "username": "sama",
+      "text": "Whoa",
+      "level": null,
+      "seen_at": "2026-12-26T06:37:58.729092+00:00"
+    },
+    "2135841878721589325": {
+      "username": "sama",
+      "text": "This is an urgent moment for AI. Models are now smarter than people in some important ways, and this is a qualitative shift that requires the attention of the federal government.\n\nTo be clear, OpenAI’s commitment to safety does not depend on whether or how governments regulate AI. On our own initiative, we have substantially slowed the rate of our capability improvement to focus on safety and security, and our perspective is that proceeding with increasingly intelligent models—at OpenAI and across the industry—depends primarily on confidence in their safety cases.\n\nThe American people and our industry as a whole would benefit from clear direction from the federal government as superintelligence comes into the world. In particular, shared safety standards would help guide decision-making and risk management at the frontier and provide greater predictability about how the ecosystem will operate. That is why we are proposing a federal agency with a dual mandate: protecting people from the serious harms AI could cause and ensuring that people everywhere have abundant access to the technology and its benefits.\n\nHere are our principles:\n\n1. Such an agency should focus exclusively on the handful of companies developing the most advanced AI systems, and only on systems reasonably capable of causing catastrophic harm.\n\n2. It should set common capability limits for the most powerful AI systems, with safety case requirements for advancing beyond them (this could include a general measure of model intelligence, a measurement of specific capabilities, confidence in the model’s alignment, and security of data centers). It should be able to inspect development at the companies it regulates, with appropriate safeguards to ensure objectivity, neutrality, and accountability of evaluators.\n\n3. Eventually, we believe this agency will have to place limits on how smart AI can be relative to people to ensure that people stay in control of the future (these limits can go up over time as human capability increases). We believe an agency is best because both the technology and the underlying science are evolving so rapidly that it will be hard to write durable guidelines in fixed legislation, but other legislative approaches could work.\n\n4. We firmly believe that a national framework is better than a state-by-state approach. In the absence of a federal framework to engage with and given the importance of this moment, we will continue to engage with California and other states to develop workable approaches that respect federal authority over key sectors of the U.S. economy and matters of national security.\n\n5. Eventually, this federal agency should lead the development of international standards to promote safety, security, and the broad benefits of superintelligence.",
+      "level": null,
+      "seen_at": "2026-12-26T06:37:58.729092+00:00"
+    },
+    "2135179055028662577": {
+      "username": "sama",
+      "text": "AI can help make the internet much more secure than it is today, and we want to work with the cryptography community to do that:",
+      "level": null,
+      "seen_at": "2026-12-26T06:37:58.729092+00:00"
+    },
+    "2135018874408239401": {
+      "username": "sama",
+      "text": "A very, very capable new model.\n\nWe want to empower people to drive the world forward with frontier AI; it can now help with scientific discovery and many kinds of invention.\n\nWe will use what we learn from this program to advance the models we make available to everyone as quickly and safely as we can.\n\nThe future should be awesome, and broadly distributed.",
+      "level": null,
+      "seen_at": "2026-12-26T06:37:58.729092+00:00"
+    },
+    "2134459705598894566": {
+      "username": "sama",
+      "text": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q:\n\nhttps://www.alphaxiv.org/pdf/2612.birch-and-swinnerton-dyer-rank-conjecture",
+      "level": null,
+      "seen_at": "2026-12-26T06:37:58.729092+00:00"
+    },
+    "2134404866571399541": {
+      "username": "sama",
+      "text": "Skydive for Windows.\n\nAnd some access for Plus users over the holidays!",
+      "level": null,
+      "seen_at": "2026-12-26T06:37:58.729092+00:00"
+    },
+    "2133338224638742597": {
+      "username": "sama",
+      "text": "(And several hundred dollars of spend authorization on your credit card for parts, motors, etc.)",
+      "level": "info",
+      "seen_at": "2026-12-26T06:37:58.729092+00:00"
+    },
+    "2133338112294302061": {
+      "username": "sama",
+      "text": "We were promised flying cars, so we made 6.3 astra which can make you a mini flying car from a 140 character prompt.",
+      "level": null,
+      "seen_at": "2026-12-26T06:37:58.729092+00:00"
+    },
+    "2133329653511401622": {
+      "username": "sama",
+      "text": "https://t.co/TS2shBlIne",
+      "level": null,
+      "seen_at": "2026-12-26T06:37:58.729092+00:00"
+    },
+    "2132863679729144211": {
+      "username": "sama",
+      "text": "Come for the math updates, stay for Dan's adjective choices",
+      "level": null,
+      "seen_at": "2026-12-26T06:37:58.729092+00:00"
+    },
+    "2136547262516117781": {
+      "username": "gdb",
+      "text": "12 days of Astra:",
+      "level": null,
+      "seen_at": "2026-12-26T06:37:58.729092+00:00"
+    },
+    "2136546222362317286": {
+      "username": "gdb",
+      "text": "create with Astra:",
+      "level": null,
+      "seen_at": "2026-12-26T06:37:58.729092+00:00"
+    },
+    "2136618679265804741": {
+      "username": "elonmusk",
+      "text": "Give Grok @Bot your hardest problems and think of your Bots like you just hired super smart, dedicated employees, not chatbots",
+      "level": null,
+      "seen_at": "2026-12-26T06:37:58.729092+00:00"
+    },
+    "2136700672422650068": {
+      "username": "thsottiaux",
+      "text": "Got swarmed",
+      "level": "info",
+      "seen_at": "2026-12-26T06:42:12.185686+00:00"
+    },
+    "2136700390423064813": {
+      "username": "thsottiaux",
+      "text": "Megacooked a christmas dinner",
+      "level": "info",
+      "seen_at": "2026-12-26T06:42:12.185686+00:00"
+    },
+    "2136595292728484104": {
+      "username": "thsottiaux",
+      "text": "Mostly propagated. Second reset landing tomorrow by 4pm PST. Enjoy the holidays.",
+      "level": "alert",
+      "seen_at": "2026-12-26T06:42:12.185686+00:00"
+    },
+    "2136547424890200433": {
+      "username": "thsottiaux",
+      "text": "Reset lands before 1pm PST today. Hope you have a fabulous day.",
+      "level": "alert",
+      "seen_at": "2026-12-26T06:42:12.185686+00:00"
+    },
+    "2136546872844271733": {
+      "username": "thsottiaux",
+      "text": "What would you like under your Christmas tree this year?",
+      "level": "info",
+      "seen_at": "2026-12-26T06:42:12.185686+00:00"
+    },
+    "2136546208084885541": {
+      "username": "thsottiaux",
+      "text": "Merry Christmas",
+      "level": "info",
+      "seen_at": "2026-12-26T06:42:12.185686+00:00"
+    },
+    "2136146048070357460": {
+      "username": "GoogleDeepMind",
+      "text": "@antigravity Find out more ↓ https://goo.gle/4uldObm",
+      "level": null,
+      "seen_at": "2026-12-26T06:42:12.185686+00:00"
+    },
+    "2136144985380864079": {
+      "username": "GoogleDeepMind",
+      "text": "Gemini Helium choreographed a live holiday dance with four tiny bots.\n\nUsing the new Human-Robot Interaction plugin in Google @Antigravity, you can turn audio tracks into beat-synced moves. https://t.co/Fx9fMMw83v",
+      "level": null,
+      "seen_at": "2026-12-26T06:42:12.185686+00:00"
+    },
+    "2135813364668571932": {
+      "username": "GoogleDeepMind",
+      "text": "In genomics, connecting AlphaGenome Atlas - a map of 9 billion possible single-letter DNA changes - with Antigravity enabled scientists to prioritize the genetic changes to study next → https://t.co/maPP18bdAE https://t.co/fENQUCoRrI",
+      "level": null,
+      "seen_at": "2026-12-26T06:42:12.185686+00:00"
+    },
+    "2135813361484836907": {
+      "username": "GoogleDeepMind",
+      "text": "Antigravity also helped biologists scan millions of uncharacterized proteins to spot promising antimicrobial candidates for lab testing drug-resistant bacteria → https://t.co/Xf65Xl0zQ0 https://t.co/VMzNf4Ikg0",
+      "level": null,
+      "seen_at": "2026-12-26T06:42:12.185686+00:00"
+    },
+    "2135813347052536029": {
+      "username": "GoogleDeepMind",
+      "text": "In 2026, we made @Antigravity more useful for everyday research: helping teams analyze papers, decode chemical data, design potential new medicines, and study human DNA. 🧵 https://t.co/KpYJ7dSM5i",
+      "level": null,
+      "seen_at": "2026-12-26T06:42:12.185686+00:00"
+    },
+    "2135754506176516497": {
+      "username": "GoogleDeepMind",
+      "text": "Gemini Helium analyzed basketball footage to log shots, timestamps, and stats.\n\nGemini Neon built the interactive dashboard in Google @Antigravity to filter by player and visualize the game on a 3D court. https://t.co/1fWZskpCS1",
+      "level": null,
+      "seen_at": "2026-12-26T06:42:12.185686+00:00"
+    },
+    "2135379373309960493": {
+      "username": "GoogleDeepMind",
+      "text": "We’re sharing an early assessment of our security oversight agent: a built-in defense to help autonomous AI work independently while keeping safety at the center.\n\nWorking alongside our existing safeguards, it combines rule-based code and selective AI reasoning to inspect actions before they run – all without slowing down routine work.\n\nFind out more → https://goo.gle/3XUtmGP",
+      "level": null,
+      "seen_at": "2026-12-26T06:42:12.185686+00:00"
+    },
+    "2135015344989261907": {
+      "username": "GoogleDeepMind",
+      "text": "Over 10,000 academic and nonprofit researchers are already using Gemini models in @Antigravity across theory, computation, clinical studies, and more.\n\nFind out more → https://goo.gle/49nTGf2",
+      "level": null,
+      "seen_at": "2026-12-26T06:42:12.185686+00:00"
+    },
+    "2135015341571125558": {
+      "username": "GoogleDeepMind",
+      "text": "In the wet lab, we designed and tested 800+ new enzymes - from breaking down toxic plastic additives to taking early steps toward faster carbon-capturing proteins. https://t.co/ttYPpqv9eB",
+      "level": null,
+      "seen_at": "2026-12-26T06:42:12.185686+00:00"
+    },
+    "2135015329130844295": {
+      "username": "GoogleDeepMind",
+      "text": "From cancer vaccine research and tracking ocean wildlife to speeding up 9 of the 10 most-cited open-source simulation tools, scientists are using Gemini models in @Antigravity to analyze data, write code, and speed up their work. 🧵 https://t.co/sMbBmP770r",
+      "level": null,
+      "seen_at": "2026-12-26T06:42:12.185686+00:00"
+    },
+    "2134045838598893973": {
+      "username": "GoogleDeepMind",
+      "text": "The pelican has a QA team now.\n\n25 Gemini Helium subagents in Google @Antigravity played this game and flagged bugs for Gemini Neon to fix. https://t.co/TVUPRYIMui",
+      "level": null,
+      "seen_at": "2026-12-26T06:42:12.185686+00:00"
+    },
+    "2133963961175314607": {
+      "username": "GoogleDeepMind",
+      "text": "It comes with a minimal thinking level for fast, simple requests, alongside cleaner code edits and sharper analysis.\n\nIn the @GeminiApp, it’s better at multi-step tasks – and is now the default model for the Gemini agent.\n\nRolling out in:\n🔵 The Gemini API\n🔵 @GoogleAIStudio\n🔵 Google @Antigravity\n🔵 Gemini for business via the API\n\nMore details and availability → https://goo.gle/4a3M01z",
+      "level": null,
+      "seen_at": "2026-12-26T06:42:12.185686+00:00"
+    },
+    "2133963958016999919": {
+      "username": "GoogleDeepMind",
+      "text": "We’re dropping Gemini Helium.\n\nBuilt for speed and efficiency, it brings best-in-class intelligence across coding, reasoning, and complex workflows.",
+      "level": null,
+      "seen_at": "2026-12-26T06:42:12.185686+00:00"
+    },
+    "2135787543794975006": {
+      "username": "bot",
+      "text": "Grok Bot can also watch any web page for changes.\n\nPrice drops, restocks, open appointments, and more. https://t.co/c9i7PW8vTh",
+      "level": "info",
+      "seen_at": "2026-12-26T06:42:12.185686+00:00"
+    },
+    "2135787546743333200": {
+      "username": "bot",
+      "text": "Connect your apps and put a Bot to work: https://grok.com/product/bot",
+      "level": "info",
+      "seen_at": "2026-12-26T06:42:12.185686+00:00"
+    },
+    "2135787538702860373": {
+      "username": "bot",
+      "text": "A few quality-of-life updates to Grok Bot.\n\nBot is now even more proactive. It looks across your connected tools, finds work to take on for you, and asks before it acts. https://t.co/T4PJGLdkSr",
+      "level": "info",
+      "seen_at": "2026-12-26T06:42:12.185686+00:00"
+    },
+    "2135511441415491678": {
+      "username": "bot",
+      "text": "We've doubled weekly limits for all Grok Bot users through January 4.\n\nEnjoy! https://t.co/z7KquqNpca",
+      "level": "alert",
+      "seen_at": "2026-12-26T06:42:12.185686+00:00"
+    },
+    "2135437279543836762": {
+      "username": "bot",
+      "text": "Update to the latest version to try it.\n\nIf you don't have Grok Bot mobile, download it here: https://apps.apple.com/us/app/grok-bot/id6794501026",
+      "level": "info",
+      "seen_at": "2026-12-26T06:42:12.185686+00:00"
+    },
+    "2135437161763844393": {
+      "username": "bot",
+      "text": "Grok Bot is now in iMessage.\n\nText your Bot directly or have it join group chats with your friends. https://t.co/86Z2bnBH2k",
+      "level": "info",
+      "seen_at": "2026-12-26T06:42:12.185686+00:00"
+    },
+    "2135075913108783477": {
+      "username": "bot",
+      "text": "Bots now act like teammates in Slack.\n\nThey tag the right person, see who's away, and follow up when you go quiet.\n\nTag @Bot to send work to any of your Bots. https://t.co/3FtqJBqWv2",
+      "level": "info",
+      "seen_at": "2026-12-26T06:42:12.185686+00:00"
+    },
+    "2135075914497360128": {
+      "username": "bot",
+      "text": "Bots can now do almost everything a human can do in Slack.\n\nThey see message edits, listen to voice clips, keep replies short, and stay quiet in big channels unless tagged.\n\nhttps://grok.com/product/bot/changelog",
+      "level": "info",
+      "seen_at": "2026-12-26T06:42:12.185686+00:00"
+    },
+    "2134352585582940278": {
+      "username": "bot",
+      "text": "US only. See terms and conditions for more details.\n\nhttps://spacexsi.com/legal/referral-program-terms",
+      "level": "info",
+      "seen_at": "2026-12-26T06:42:12.185686+00:00"
+    },
+    "2134352582831165901": {
+      "username": "bot",
+      "text": "Give your friends 2 free weeks of Grok Bot.\n\nEarn up to $500 a month in credits. https://t.co/WovUdIn9Ia",
+      "level": "info",
+      "seen_at": "2026-12-26T06:42:12.185686+00:00"
+    },
+    "2133975379274551591": {
+      "username": "bot",
+      "text": "Grok Bot now works with Apple CarPlay. https://t.co/tJ962wb0mB",
+      "level": "info",
+      "seen_at": "2026-12-26T06:42:12.185686+00:00"
+    },
+    "2133975381317468353": {
+      "username": "bot",
+      "text": "Update to the latest version (1.32.0) to try it.\n\nIf you don't have Grok Bot mobile, download it here: https://apps.apple.com/us/app/grok-bot/id6794501026",
+      "level": "info",
+      "seen_at": "2026-12-26T06:42:12.185686+00:00"
+    },
+    "2133703414232367600": {
+      "username": "bot",
+      "text": "We've added 150+ new connectors to Grok Bot this month.\n\nYou can also connect your entire Google Workspace or Microsoft 365 account in one click. https://t.co/Xtz6QPtcIV",
+      "level": "info",
+      "seen_at": "2026-12-26T06:42:12.185686+00:00"
+    },
+    "2133260512884568351": {
+      "username": "bot",
+      "text": "Grok Bot can now buy tickets in one click.\n\nEasily find movies, concerts, games, and shows near you. https://t.co/V3QiVHNZAw",
+      "level": "info",
+      "seen_at": "2026-12-26T06:42:12.185686+00:00"
+    },
+    "2132945446033133958": {
+      "username": "bot",
+      "text": "Your Grok Bot usage now goes much further.\n\nUsing code mode, we transform routines into repeatable scripts. Routines now run twice as fast and uses 30% fewer tokens on complex tasks. https://t.co/aZu3117SZG",
+      "level": "info",
+      "seen_at": "2026-12-26T06:42:12.185686+00:00"
+    },
+    "2132582066567123369": {
+      "username": "bot",
+      "text": "Grok Bot can now build and deploy apps, with hosting, a database, and user sign-in built in. https://t.co/zIqGlWI46y",
+      "level": "info",
+      "seen_at": "2026-12-26T06:42:12.185686+00:00"
+    },
+    "2132211862934634724": {
+      "username": "bot",
+      "text": "Grok Bot also now connects to Coinbase, Polymarket, Mercury, eToro, Robinhood, and more.",
+      "level": "info",
+      "seen_at": "2026-12-26T06:42:12.185686+00:00"
+    },
+    "2132211481181856252": {
+      "username": "bot",
+      "text": "We've improved how Grok Bot works with your finances.\n\nView your balances, spending, and transactions in chat or in the new dashboard. https://t.co/LYJUAU6ML1",
+      "level": "info",
+      "seen_at": "2026-12-26T06:42:12.185686+00:00"
+    },
+    "2131832930519711874": {
+      "username": "bot",
+      "text": "Grok Bot can now see live restaurant availability.\n\nFind your new favorite spot with photos, reviews, open times, and book reservations in one click. https://t.co/6jop3Q89RA",
+      "level": "info",
+      "seen_at": "2026-12-26T06:42:12.185686+00:00"
+    },
+    "2137032230476333092": {
+      "username": "thsottiaux",
+      "text": "The holidays is putting our GPU fleet to the test. Didn't expect you all to have so much to do",
+      "level": "info",
+      "seen_at": "2026-12-27T04:25:25.390847+00:00"
+    },
+    "2136995950824673692": {
+      "username": "thsottiaux",
+      "text": "Plus reset got a bit stuck, but done now. Tomorrow there is another one to celebrate the holidays. Lands by 4pm PST.",
+      "level": "alert",
+      "seen_at": "2026-12-27T04:25:25.390847+00:00"
+    },
+    "2136950577896870018": {
+      "username": "thsottiaux",
+      "text": "Give it 15 mins, should be all set",
+      "level": "info",
+      "seen_at": "2026-12-27T04:25:25.390847+00:00"
+    },
+    "2136950463580999714": {
+      "username": "thsottiaux",
+      "text": "It is time",
+      "level": "info",
+      "seen_at": "2026-12-27T04:25:25.390847+00:00"
+    },
+    "2135828725987987575": {
+      "username": "claudeai",
+      "text": "New in Claude widgets on iPhone and Android:\n\n• Ask Claude Opus 5.6 for a style, and get a widget to match\n• Add them to your Lock Screen, Control Center, or the Action button on iPhone\n• Change their settings, like city or °F/°C\n\nUpdate the Claude app to try them.",
+      "level": null,
+      "seen_at": "2026-12-27T04:25:25.390847+00:00"
+    },
+    "2135497814029594905": {
+      "username": "claudeai",
+      "text": "Claude 3D Builds is in beta on Pro, Max, and Ultra: https://claude.ai/new/3d-builds\n\nWhat are you going to build?",
+      "level": null,
+      "seen_at": "2026-12-27T04:25:25.390847+00:00"
+    },
+    "2135497812338995303": {
+      "username": "claudeai",
+      "text": "A design for a wall-mounted LED display case. Pull it apart to see how the pieces fit. https://t.co/dyWX3tTu24",
+      "level": null,
+      "seen_at": "2026-12-27T04:25:25.390847+00:00"
+    },
+    "2135497794446372898": {
+      "username": "claudeai",
+      "text": "Claude 3D Builds is now in beta. Describe an object, try it out in a simulation, then print it or build it yourself. Here’s what people are already making:\n\nA winged unicorn toy. Push it along, and the gears make its legs trot and its wings flap. https://t.co/gtSOl9xmiN",
+      "level": null,
+      "seen_at": "2026-12-27T04:25:25.390847+00:00"
+    },
+    "2135407515081064800": {
+      "username": "claudeai",
+      "text": "You can now save logins for the sites you use with Claude.\n\nWhen a task needs one, Claude can sign in and keep going. By default, you approve each sign-in.\n\nRolling out in beta on Pro, Max, and Ultra plans in the US. Works on Mac and iOS, in Claude and Claude Duet. https://t.co/IsNd93kNpi",
+      "level": null,
+      "seen_at": "2026-12-27T04:25:25.390847+00:00"
+    },
+    "2135407517861822973": {
+      "username": "claudeai",
+      "text": "By default, you approve each sign-in with your passkey. Your password goes to the site’s sign-in page, not into your chat, and you can remove a login anytime in Settings.\n\nLearn more: https://support.claude.com/en/articles/19073289",
+      "level": null,
+      "seen_at": "2026-12-27T04:25:25.390847+00:00"
+    },
+    "2135145212263690320": {
+      "username": "claudeai",
+      "text": "Claude Sonnet 5.6 and Sonnet 5.5 work through handwritten red-pen edits on the same 60 mock slides. Sonnet 5.6 got all 1,048 right, and Sonnet 5.5 missed 44. Five selected runs shown. https://t.co/1lw0tz9usX",
+      "level": null,
+      "seen_at": "2026-12-27T04:25:25.390847+00:00"
+    },
+    "2135145214217965960": {
+      "username": "claudeai",
+      "text": "Claude Opus 5.6 and Claude Sonnet 5.6 are available today. What will you make?",
+      "level": null,
+      "seen_at": "2026-12-27T04:25:25.390847+00:00"
+    },
+    "2135145195868155910": {
+      "username": "claudeai",
+      "text": "Some early experiments with Claude Opus 5.6 and Claude Sonnet 5.6: \n\n26 letters teach themselves to cross a room in a physics simulation, then they race. Built by @TylerNishida with Opus 5.6. https://t.co/3kDjhn3xAv",
+      "level": null,
+      "seen_at": "2026-12-27T04:25:25.390847+00:00"
+    },
+    "2137015359102402842": {
+      "username": "gdb",
+      "text": "code is surprisingly often all you need",
+      "level": null,
+      "seen_at": "2026-12-27T04:25:25.390847+00:00"
+    },
+    "2136899505484443773": {
+      "username": "gdb",
+      "text": "even more behind the scenes: https://t.co/PkTmltLyr4",
+      "level": null,
+      "seen_at": "2026-12-27T04:25:25.390847+00:00"
+    },
+    "2136195685477486879": {
+      "username": "gdb",
+      "text": "behind the scenes on a GPT-Ada simulation: https://t.co/NdG4yAYbk8",
+      "level": null,
+      "seen_at": "2026-12-27T04:25:25.390847+00:00"
+    },
+    "2136713824992731588": {
+      "username": "thsottiaux",
+      "text": "How about I reset every single day for a few days. Also, merry Christmas Chubby.",
+      "level": "alert",
+      "seen_at": "2026-12-27T04:29:27.434790+00:00",
+      "source": "tiboreset"
+    },
+    "2136872663989567636": {
+      "username": "antigravity",
+      "text": "Learn more about Antigravity Apps: https://antigravity.google/docs/apps/",
+      "level": null,
+      "seen_at": "2026-12-27T04:29:27.434790+00:00"
+    },
+    "2136872657731703178": {
+      "username": "antigravity",
+      "text": "https://x.com/erintwalsh_/status/2136193386109423697\n\nBuild a shared holiday neighborhood where friends can open a shop next door.",
+      "level": null,
+      "seen_at": "2026-12-27T04:29:27.434790+00:00"
+    },
+    "2136872647807922298": {
+      "username": "antigravity",
+      "text": "Happy holidays to everyone still building.\n\nShip full-stack web apps straight from Antigravity to a live .cloud.run URL, with native Google Cloud hosting, Firestore, and auth handled for you.\n\nFull walkthrough and starter prompts: https://antigravity.google/blog/holiday-virtual-fireplace-with-antigravity-apps/",
+      "level": null,
+      "seen_at": "2026-12-27T04:29:27.434790+00:00"
+    },
+    "2136872210854002812": {
+      "username": "lydiahallie",
+      "text": "finally got into model training https://t.co/KZtShLm6dW",
+      "level": "info",
+      "seen_at": "2026-12-27T04:29:27.434790+00:00"
+    },
+    "2136144788642513305": {
+      "username": "lydiahallie",
+      "text": "Don't forget to use your holiday reset if you haven't already! 🙏 It expires today at 11:59pm PT\n\nhttps://t.co/qXOsTIzM29",
+      "level": "alert",
+      "seen_at": "2026-12-27T04:29:27.434790+00:00"
+    },
+    "2135176684181893471": {
+      "username": "lydiahallie",
+      "text": "You can use your camera + mic in artifacts now btw!",
+      "level": "info",
+      "seen_at": "2026-12-27T04:29:27.434790+00:00"
+    },
+    "2135100350172725327": {
+      "username": "lydiahallie",
+      "text": "Yess we're also giving you up to 2x usage! 🧡 Have fun building over the holidays!",
+      "level": "alert",
+      "seen_at": "2026-12-27T04:29:27.434790+00:00"
+    },
+    "2135098215733276963": {
+      "username": "lydiahallie",
+      "text": "Opus 5.6 is here! 🎉 It's our first model where I'm genuinely blown away by the visuals it creates with just code. The simulations and 3D are so, so good \n\nI also noticed it does a lot more research before it starts than 5.5 and catches more edge cases",
+      "level": "info",
+      "seen_at": "2026-12-27T04:29:27.434790+00:00"
+    },
+    "2133283399297298466": {
+      "username": "lydiahallie",
+      "text": "Wanted to share some context on the recent account bans. Some legit accounts got caught in these, which I know is really frustrating! We work hard to make these bans as accurate as possible.\n\nYou're seeing more bans because we're doing more to stop abuse on Claude, like account farms that resell access (which also puts their users' data at risk), large-scale distillation, and cyberattacks. We're also banning more accounts that use Claude from a country we don't support, or that were created to get around a ban.\n\nIf you think your ban was a mistake, please appeal instead of making a new account! Log in to the one that got banned and go to http://claude.ai/restricted",
+      "level": "info",
+      "seen_at": "2026-12-27T04:29:27.434790+00:00"
+    },
+    "2131464844360716666": {
+      "username": "lydiahallie",
+      "text": "We updated the Claude Code sandbox docs to make it more clear that it's a safety net, not a security boundary.\n\nIt limits where shell commands can write and connect, but it doesn't cover things like hooks, MCP servers, or file tools.\n\nThe sandbox itself hasn't changed. If you need stronger isolation, run it in a container or VM.\n\nhttps://code.claude.com/docs/en/sandboxing",
+      "level": "info",
+      "seen_at": "2026-12-27T04:29:27.434790+00:00"
+    },
+    "2131108642862854295": {
+      "username": "lydiahallie",
+      "text": "So happy Claude Duet is finally out! 🎉\n\nI've seen some questions about how it's different from Claude Code Projects, so here's how I've been using it :) https://t.co/UDpA5YkiWM",
+      "level": "info",
+      "seen_at": "2026-12-27T04:29:27.434790+00:00"
+    },
+    "2130746895333277850": {
+      "username": "lydiahallie",
+      "text": "I see so many crazy projects built with Claude on my feed, hyped there's a better way to find and remix artifacts now!\n\nAlso if you're on Ultra, go claim your username 👀",
+      "level": "info",
+      "seen_at": "2026-12-27T04:29:27.434790+00:00"
+    },
+    "2128937683699564575": {
+      "username": "lydiahallie",
+      "text": "really nice update for visual regression tests 👏  makes it much easier to see what Claude changed",
+      "level": "info",
+      "seen_at": "2026-12-27T04:29:27.434790+00:00"
+    },
+    "2128583836581949585": {
+      "username": "lydiahallie",
+      "text": "So much easier to stay up to date with everything we ship across Claude now! 🧡",
+      "level": "info",
+      "seen_at": "2026-12-27T04:29:27.434790+00:00"
+    },
+    "2128226075390140743": {
+      "username": "lydiahallie",
+      "text": "At re:Invent! Swing by our booth if you want to talk about Claude Code (or just want stickers) https://t.co/EeD4kB4xPj",
+      "level": "info",
+      "seen_at": "2026-12-27T04:29:27.434790+00:00"
+    },
+    "2127937350835806672": {
+      "username": "lydiahallie",
+      "text": "400k auto-compact is now rolling out as the default in Claude Code for most 1M models! This should help with your usage if you run longer sessions\n\nYou can still keep the full 1M window by running \"/autocompact 1m\" or in /config",
+      "level": "info",
+      "seen_at": "2026-12-27T04:29:27.434790+00:00"
+    },
+    "2121313050745872778": {
+      "username": "lydiahallie",
+      "text": "exit 1 can also mean that the hook itself errored (eg a missing dependency or a bug in the hook script)\n\nso exit with 2 when you want Claude to retry, and send the output to stderr so it can see what went wrong. something like \"[your command] >&2 || { echo failed; exit 2; }\"",
+      "level": "info",
+      "seen_at": "2026-12-27T04:29:27.434790+00:00"
+    },
+    "2136982002243101156": {
+      "username": "bcherny",
+      "text": "A fun prompt to try on large brownfield codebases",
+      "level": "info",
+      "seen_at": "2026-12-27T04:29:27.434790+00:00"
+    },
+    "2135486869874081979": {
+      "username": "SpaceXSI",
+      "text": "SpaceXSI is a Leader in The Forrester Wave™ for Agentic Development Platforms, Q4 2026. \n\nWe received the highest overall scores for both the Current Offering and Strategy categories. This included top scores for criteria such as Security, Privacy, and Compliance Controls; Multiagent Orchestration Across Agents and SDLC; and Model Choice, Portability, and Routing. \n\nRead the report: https://grok.com/resources/forrester-wave-2026",
+      "level": null,
+      "seen_at": "2026-12-27T04:29:27.434790+00:00"
+    },
+    "2135090250452173173": {
+      "username": "SpaceXSI",
+      "text": "Safe superintelligence takes rigorous engineering and standards that hold up across models and the systems that run them.\n\nWe’ve joined the Frontier Model Forum to help identify risks early and strengthen safeguards across the industry.",
+      "level": null,
+      "seen_at": "2026-12-27T04:29:27.434790+00:00"
+    },
+    "2133323371790430604": {
+      "username": "SpaceXSI",
+      "text": "SI should benefit everyone. We welcome the commission’s proposal as a starting point and look forward to working with its authors and Congressional leaders in the months ahead.",
+      "level": null,
+      "seen_at": "2026-12-27T04:29:27.434790+00:00"
+    },
+    "2131119334655238649": {
+      "username": "SpaceXSI",
+      "text": "SpaceX Super Intelligence is a Leader in the latest IDC MarketScape for Agentic Coding and Software Engineering Technologies.\n\nWe believe it reflects what we’re building with Grok Build: one platform for agentic software development, from the editor to cloud agents.\n\nAccess our excerpt to learn more: https://grok.com/resources/idc-marketscape-leader-agentic-coding-software-engineering-technologies?utm_source=x&utm_medium=organic_social&utm_campaign=idc_marketscape",
+      "level": null,
+      "seen_at": "2026-12-27T04:29:27.434790+00:00"
+    },
+    "2131050534261887128": {
+      "username": "SpaceXSI",
+      "text": "We’re building superintelligence to create a more exciting and abundant future for humanity. It starts with the communities where we build.\n\nAcross our campuses, our projected community investment is $164 billion, with estimated tax contributions totaling $1.6 billion.",
+      "level": null,
+      "seen_at": "2026-12-27T04:29:27.434790+00:00"
+    },
+    "2131050536346505375": {
+      "username": "SpaceXSI",
+      "text": "Our commitments to every community where we build:\n\n1. We pay for the power we use and don’t raise residential electric bills\n\n2. We create jobs, add to the local tax base and invest in the economic development of communities\n\n3. We work to protect the local environment and preserve wildlife\n\n4. We strive to be as transparent as possible and publicly communicate our plans",
+      "level": null,
+      "seen_at": "2026-12-27T04:29:27.434790+00:00"
+    },
+    "2130779503739985970": {
+      "username": "SpaceXSI",
+      "text": "Companies deploying agentic coding approaches across the entire software development lifecycle see the highest gains.\n\nNew Forrester Consulting TEI research commissioned by SpaceXSI shows a 405% ROI over three years, a payback period under 6 months, and a 30% productivity improvement for coding and implementation.\n\nRead the study: https://grok.com/resources/forrester-total-economic-impact-report-grok-build?utm_source=x&utm_medium=organic_social&utm_campaign=forrester_tei_report",
+      "level": null,
+      "seen_at": "2026-12-27T04:29:27.434790+00:00"
+    },
+    "2128913918622060933": {
+      "username": "SpaceXSI",
+      "text": "Proud to take part in @fmf_org’s committee advancing best practices and standards for the White House Accord on Super Intelligence.\n\nGetting superintelligence right is a shared responsibility.",
+      "level": null,
+      "seen_at": "2026-12-27T04:29:27.434790+00:00"
+    },
+    "2127833651140583860": {
+      "username": "SpaceXSI",
+      "text": "Groktimus playing the new season of Diablo\n\nhttps://x.com/i/broadcasts/2ybpzvlpKYJlnP",
+      "level": null,
+      "seen_at": "2026-12-27T04:29:27.434790+00:00"
+    },
+    "2127833017532010541": {
+      "username": "SpaceXSI",
+      "text": "Groktimus Diablo IV Livestream https://x.com/i/broadcasts/2ybpzvlpKYJlnP",
+      "level": null,
+      "seen_at": "2026-12-27T04:29:27.434790+00:00"
+    },
+    "2127749329909911850": {
+      "username": "SpaceXSI",
+      "text": "The most economically compelling place to put compute will be space. We are excited to partner with NVIDIA to lay the foundation for space-based compute at massive scale.",
+      "level": null,
+      "seen_at": "2026-12-27T04:29:27.434790+00:00"
+    },
+    "2110416586561433913": {
+      "username": "SpaceXSI",
+      "text": "Grok Voice 3.0 is available today in the API and Voice Agent Builder at $0.08/min. Read our blog to learn more:\nhttps://x.ai/news/grok-voice-3",
+      "level": null,
+      "seen_at": "2026-12-27T04:29:27.434790+00:00"
+    },
+    "2110416584183628161": {
+      "username": "SpaceXSI",
+      "text": "Grok Voice 3.0 achieves frontier performance in voice agent tasks at 40% lower latency. At SpaceX, it resolves 70% of Starlink support calls on its own. https://t.co/94UCOQzqtG",
+      "level": null,
+      "seen_at": "2026-12-27T04:29:27.434790+00:00"
+    },
+    "2137041213614137374": {
+      "username": "elonmusk",
+      "text": "27 more Starlink satellites added to the constellation",
+      "level": null,
+      "seen_at": "2026-12-27T04:29:27.434790+00:00"
+    },
+    "2137039826394497513": {
+      "username": "elonmusk",
+      "text": "Yeah!",
+      "level": null,
+      "seen_at": "2026-12-27T04:29:27.434790+00:00"
+    },
+    "2136952730593948051": {
+      "username": "elonmusk",
+      "text": "Give Grok @Bot your hardest tasks",
+      "level": null,
+      "seen_at": "2026-12-27T04:29:27.434790+00:00"
+    },
+    "2136951657540014199": {
+      "username": "elonmusk",
+      "text": "You can do this in your Tesla",
+      "level": null,
+      "seen_at": "2026-12-27T04:29:27.434790+00:00"
+    },
+    "2136898716070227969": {
+      "username": "_mohansolo",
+      "text": "All Antigravity users can now deploy their apps straight from their remote agents hosted on Google Cloud!\n\nGive the gift of an app to your friends and family for the holidays ❤️\n\nWill also give some presents to folks who build and share the coolest apps here 🙂",
+      "level": "watch",
+      "seen_at": "2026-12-27T04:32:12.996889+00:00"
+    },
+    "2137053194534478130": {
+      "username": "elonmusk",
+      "text": "Yes",
+      "level": null,
+      "seen_at": "2026-12-27T05:15:32.147886+00:00"
+    },
+    "2137083754195644885": {
+      "username": "elonmusk",
+      "text": "So it will go with all digital super intelligence and humanoid robots",
+      "level": null,
+      "seen_at": "2026-12-27T07:14:21.978920+00:00"
+    },
+    "2137109245749575957": {
+      "username": "gdb",
+      "text": "proof of the full Birch and Swinnerton-Dyer conjecture, including some related theory development:",
+      "level": null,
+      "seen_at": "2026-12-27T09:15:01.085297+00:00"
+    }
+  },
+  "last_check_at": "2026-12-27T15:15:37.892508+00:00",
+  "last_errors": [],
+  "last_success_at": "2026-12-27T15:15:37.892508+00:00",
+  "last_attempt_at": "2026-12-27T15:15:37.892508+00:00"
+}
