@@ -46,23 +46,30 @@ USER_AGENT = (
     "(KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36"
 )
 HISTORY_RETENTION_DAYS = 90
-TOP_LIMIT = 30
-PRIOR_LIMIT = 60
+TOP_LIMIT = 80
+PRIOR_LIMIT = 100
 
 CATEGORIES = (
     {
         "id": "overall",
-        "config": "text",
+        "config": "text_style_control",
         "category": "overall",
         "label": "综合总榜",
         "label_en": "Overall",
     },
     {
         "id": "coding",
-        "config": "text",
+        "config": "text_style_control",
         "category": "coding",
         "label": "编程代码",
         "label_en": "Coding",
+    },
+    {
+        "id": "agent",
+        "config": "agent",
+        "category": "overall",
+        "label": "Agent 智能体",
+        "label_en": "Agent",
     },
     {
         "id": "webdev",
@@ -73,14 +80,14 @@ CATEGORIES = (
     },
     {
         "id": "hard_prompts",
-        "config": "text",
+        "config": "text_style_control",
         "category": "hard_prompts",
         "label": "复杂推理",
         "label_en": "Hard Prompts",
     },
     {
         "id": "vision",
-        "config": "vision",
+        "config": "vision_style_control",
         "category": "overall",
         "label": "视觉多模态",
         "label_en": "Vision",
@@ -306,17 +313,31 @@ def parse_hf_rows(raw_rows: list[dict]) -> tuple[list[dict], str | None]:
         if not raw_name or raw_name in seen_models:
             continue
         rating = _safe_float(row.get("rating"), 1)
+        ci_lower = _safe_float(row.get("rating_lower"), 1)
+        ci_upper = _safe_float(row.get("rating_upper"), 1)
+        if rating is None and row.get("score") is not None:
+            raw_score = _safe_float(row.get("score"), 4)
+            if raw_score is not None:
+                scale = 100.0 if 0.0 <= raw_score <= 1.5 else 1.0
+                rating = round(raw_score * scale, 1)
+                raw_lo = _safe_float(row.get("score_ci_lower"), 4)
+                raw_hi = _safe_float(row.get("score_ci_upper"), 4)
+                ci_lower = round(raw_lo * scale, 1) if raw_lo is not None else None
+                ci_upper = round(raw_hi * scale, 1) if raw_hi is not None else None
         if rating is None:
             continue
         seen_models.add(raw_name)
         display_name = clean_model_display_name(raw_name) or raw_name
-        ci_lower = _safe_float(row.get("rating_lower"), 1)
-        ci_upper = _safe_float(row.get("rating_upper"), 1)
         ci_margin = None
         if ci_lower is not None and ci_upper is not None:
             ci_margin = round(max(rating - ci_lower, ci_upper - rating), 1)
         rank = _safe_int(row.get("rank")) or idx
-        votes = _safe_int(row.get("vote_count")) or 0
+        votes = (
+            _safe_int(row.get("vote_count"))
+            or _safe_int(row.get("session_count"))
+            or _safe_int(row.get("observation_count"))
+            or 0
+        )
         org_id, org_name = normalize_org(row.get("organization"))
         lic = str(row.get("license") or "Proprietary").strip()
         pub = str(row.get("leaderboard_publish_date") or "").strip()

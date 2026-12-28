@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-12-27T22:20:56.967276+00:00",
-  "last_success_at": "2026-12-27T22:20:56.967276+00:00",
-  "attempted_at": "2026-12-27T22:20:56.967276+00:00",
+  "checked_at": "2026-12-28T03:21:54.078577+00:00",
+  "last_success_at": "2026-12-28T03:21:54.078577+00:00",
+  "attempted_at": "2026-12-28T03:21:54.078577+00:00",
   "all_failed": false,
   "errors": [
     {
@@ -10,7 +10,7 @@
     },
     {
       "username": "antigravity",
-      "error": "FxTwitter HTTP 500 for @antigravity; HTML fallback failed: profile HTML had no timeline (title=X)"
+      "error": "FxTwitter HTTP 404 for @antigravity; HTML fallback failed: profile HTML had no timeline (title=X)"
     },
     {
       "username": "GoogleDeepMind",
@@ -19,6 +19,10 @@
     {
       "username": "ClaudeDevs",
       "error": "FxTwitter HTTP 500 for @ClaudeDevs; HTML fallback failed: profile HTML had no timeline (title=X)"
+    },
+    {
+      "username": "claudeai",
+      "error": "FxTwitter HTTP 404 for @claudeai; HTML fallback failed: profile HTML had no timeline (title=X)"
     },
     {
       "username": "AnthropicAI",
@@ -30,44 +34,28 @@
     },
     {
       "username": "alexalbert__",
-      "error": "FxTwitter HTTP 500 for @alexalbert__; HTML fallback failed: profile HTML had no timeline (title=X)"
+      "error": "FxTwitter HTTP 404 for @alexalbert__; HTML fallback failed: profile HTML had no timeline (title=X)"
     },
     {
       "username": "bcherny",
       "error": "FxTwitter HTTP 500 for @bcherny; HTML fallback failed: profile HTML had no timeline (title=X)"
     },
     {
-      "username": "OpenAI",
-      "error": "FxTwitter HTTP 500 for @OpenAI; HTML fallback failed: profile HTML had no timeline (title=X)"
-    },
-    {
-      "username": "sama",
-      "error": "FxTwitter HTTP 500 for @sama; HTML fallback failed: profile HTML had no timeline (title=X)"
-    },
-    {
       "username": "gdb",
-      "error": "FxTwitter HTTP 404 for @gdb; HTML fallback failed: profile HTML had no timeline (title=X)"
-    },
-    {
-      "username": "SpaceXSI",
-      "error": "FxTwitter HTTP 404 for @SpaceXSI; HTML fallback failed: profile HTML had no timeline (title=X)"
+      "error": "FxTwitter HTTP 500 for @gdb; HTML fallback failed: profile HTML had no timeline (title=X)"
     },
     {
       "username": "grok",
-      "error": "FxTwitter HTTP 500 for @grok; HTML fallback failed: profile HTML had no timeline (title=X)"
-    },
-    {
-      "username": "elonmusk",
-      "error": "FxTwitter HTTP 404 for @elonmusk; HTML fallback failed: profile HTML had no timeline (title=X)"
-    },
-    {
-      "username": "bot",
-      "error": "FxTwitter HTTP 404 for @bot; HTML fallback failed: profile HTML had no timeline (title=X)"
+      "error": "FxTwitter HTTP 404 for @grok; HTML fallback failed: profile HTML had no timeline (title=X)"
     }
   ],
   "counts": {
     "thsottiaux": 2,
-    "claudeai": 9
+    "OpenAI": 13,
+    "sama": 10,
+    "SpaceXSI": 19,
+    "elonmusk": 6,
+    "bot": 19
   },
   "offers": [
     {
@@ -1400,7 +1388,7 @@
       "avatar": "avatars/alexalbert__.jpg"
     }
   ],
-  "info_count": 146,
+  "info_count": 147,
   "accounts": [
     {
       "username": "thsottiaux",
@@ -1584,10 +1572,10 @@
   ],
   "arena": {
     "publish_date": "2026-12-24",
-    "fetched_at": "2026-12-27T22:22:16.270465+00:00",
+    "fetched_at": "2026-12-28T01:45:10.763947+00:00",
     "stale": false,
     "source_url": "https://lmarena.ai/leaderboard",
-    "categories": 5,
+    "categories": 6,
     "highlights": {
       "overall_top": {
         "category": "overall",
@@ -1597,8 +1585,8 @@
         "org_id": "openai",
         "org_name": "OpenAI",
         "icon": "avatars/OpenAI.jpg",
-        "rating": 1547.5,
-        "ci_margin": 9.9,
+        "rating": 1551.6,
+        "ci_margin": 10.0,
         "open_weight": false,
         "license": "Proprietary",
         "rank_delta": 0,
@@ -1612,14 +1600,14 @@
         "org_id": "google",
         "org_name": "Google",
         "icon": "avatars/GoogleDeepMind.jpg",
-        "rating": 1539.1,
-        "ci_margin": 6.4,
+        "rating": 1528.6,
+        "ci_margin": 6.3,
         "open_weight": false,
         "license": "Proprietary",
         "rank_delta": 0,
         "is_new": false,
         "role": "runner_up",
-        "gap_to_top": -8.4
+        "gap_to_top": -23.0
       },
       "coding_top": {
         "category": "coding",
@@ -1629,7 +1617,7 @@
         "org_id": "openai",
         "org_name": "OpenAI",
         "icon": "avatars/OpenAI.jpg",
-        "rating": 1569.1,
+        "rating": 1583.8,
         "ci_margin": 22.0,
         "open_weight": false,
         "license": "Proprietary",
@@ -1653,32 +1641,32 @@
       },
       "open_weight_top": {
         "category": "overall",
-        "rank": 15,
-        "model_name": "MiMo-V2.6-Pro",
-        "raw_model_name": "MiMo-V2.6-Pro",
-        "org_id": "xiaomi",
-        "org_name": "Xiaomi",
-        "icon": "avatars/Xiaomi.jpg",
-        "rating": 1492.4,
-        "ci_margin": 9.5,
+        "rank": 26,
+        "model_name": "Kimi K3 (Max)",
+        "raw_model_name": "Kimi K3 (Max)",
+        "org_id": "moonshot",
+        "org_name": "Moonshot",
+        "icon": "avatars/Kimi_Moonshot.jpg",
+        "rating": 1487.8,
+        "ci_margin": 4.0,
         "open_weight": true,
-        "license": "MIT",
-        "rank_delta": 1,
+        "license": "Kimi K3 license",
+        "rank_delta": 5,
         "is_new": false
       },
       "mover_top": {
         "category": "overall",
-        "rank": 7,
-        "model_name": "Muse Wonder (Max)",
-        "raw_model_name": "Muse Wonder (Max)",
-        "org_id": "meta",
-        "org_name": "Meta",
-        "icon": "avatars/AIatMeta.png",
-        "rating": 1506.7,
-        "ci_margin": 5.1,
+        "rank": 29,
+        "model_name": "GPT-5.6 Sol (xHigh)",
+        "raw_model_name": "GPT-5.6 Sol (xHigh)",
+        "org_id": "openai",
+        "org_name": "OpenAI",
+        "icon": "avatars/OpenAI.jpg",
+        "rating": 1485.4,
+        "ci_margin": 4.3,
         "open_weight": false,
         "license": "Proprietary",
-        "rank_delta": 2,
+        "rank_delta": 20,
         "is_new": false,
         "role": "top_climber"
       },
@@ -1690,8 +1678,8 @@
         "org_id": "openai",
         "org_name": "OpenAI",
         "icon": "avatars/OpenAI.jpg",
-        "rating": 1379.8,
-        "ci_margin": 20.5,
+        "rating": 1364.1,
+        "ci_margin": 20.7,
         "open_weight": false,
         "license": "Proprietary",
         "rank_delta": null,

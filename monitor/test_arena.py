@@ -60,6 +60,30 @@ class ArenaRefreshTests(unittest.TestCase):
         self.assertEqual(entries[2]["org_name"], "Qwen")
         self.assertAlmostEqual(entries[0]["ci_margin"], 8.4, places=1)
 
+    def test_parse_agent_score_rows(self):
+        agent_rows = [
+            {
+                "row": {
+                    "rank": 4,
+                    "model_name": "Claude Opus 5.6 (High)",
+                    "organization": "anthropic",
+                    "license": "Proprietary",
+                    "score": 0.265004,
+                    "score_ci_lower": 0.241,
+                    "score_ci_upper": 0.289,
+                    "session_count": 14200,
+                    "category": "overall",
+                    "leaderboard_publish_date": "2026-12-23",
+                }
+            }
+        ]
+        entries, pub = arena.parse_hf_rows(agent_rows)
+        self.assertEqual(pub, "2026-12-23")
+        self.assertEqual(entries[0]["model_name"], "Claude Opus 5.6 (High)")
+        self.assertEqual(entries[0]["rating"], 26.5)
+        self.assertEqual(entries[0]["ci_margin"], 2.4)
+        self.assertEqual(entries[0]["votes"], 14200)
+
     def test_clean_model_display_name_and_org_display(self):
         self.assertEqual(arena.clean_model_display_name("DeepSeek-V4.1-Flash-20261214 (Max)"), "DeepSeek-V4.1-Flash (Max)")
         self.assertEqual(arena.clean_model_display_name("Claude Opus 4.5 (High, 32K, 20251101)"), "Claude Opus 4.5 (High, 32K)")
