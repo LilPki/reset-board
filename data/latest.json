@@ -1,39 +1,70 @@
 {
-  "checked_at": "2026-12-29T03:43:24.358993+00:00",
+  "checked_at": "2026-12-29T15:05:15.206808+00:00",
   "new_alerts": [
     {
-      "id": "2137685978311720999",
-      "username": "thsottiaux",
-      "name": "Tibo（Thibault Sottiaux）",
-      "org": "OpenAI",
+      "id": "2137657618319728735",
+      "username": "_mohansolo",
+      "name": "Varun Mohan",
+      "org": "Google DeepMind",
       "role": "operator",
       "topics": [
-        "Codex",
-        "ChatGPT"
+        "Antigravity",
+        "Gemini"
       ],
       "level": "alert",
-      "reason": "reset",
-      "text": "We thought about shipping some spyware, but instead we're going to stick to the script and ship a reset by 4pm PST. Enjoy.",
-      "created_at": "2026-12-28T23:32:02+00:00",
-      "created_at_pt": "2026-12-28 15:32 PST",
-      "created_at_cn": "2026-12-29 07:32 CST",
-      "age_hours": 4.2,
-      "url": "https://x.com/thsottiaux/status/2137685978311720999",
+      "reason": "Resetting",
+      "text": "Resetting Gemini quota again for all Antigravity users without changing weekly refresh time!\n\nWant to give you all one final push with Neon and Helium for the end of the year!\n\nOnce again, very thankful to all our users for building with us and trusting us 🙂",
+      "created_at": "2026-12-28T21:11:06+00:00",
+      "created_at_pt": "2026-12-28 13:11 PST",
+      "created_at_cn": "2026-12-29 05:11 CST",
+      "age_hours": 17.9,
+      "url": "https://x.com/_mohansolo/status/2137657618319728735",
       "quoted": null,
       "metrics": {
-        "replies": null,
-        "reposts": null,
-        "likes": null,
-        "quotes": null
+        "replies": 1911,
+        "reposts": 806,
+        "likes": 18118,
+        "quotes": 830
       },
-      "edited": false,
-      "source": "tiboreset",
-      "title": "[Reset] We thought about shipping some spyware, but instead we're going to stick to the script and ship a reset by…"
+      "edited": false
+    },
+    {
+      "id": "2137659072765911178",
+      "username": "antigravity",
+      "name": "Antigravity",
+      "org": "Google",
+      "role": "official",
+      "topics": [
+        "Antigravity"
+      ],
+      "level": "alert",
+      "reason": "Resetting Gemini quota again for all",
+      "text": "Share what you are building below!",
+      "created_at": "2026-12-28T21:16:53+00:00",
+      "created_at_pt": "2026-12-28 13:16 PST",
+      "created_at_cn": "2026-12-29 05:16 CST",
+      "age_hours": 17.8,
+      "url": "https://x.com/antigravity/status/2137659072765911178",
+      "quoted": {
+        "id": "2137657618319728735",
+        "username": "_mohansolo",
+        "name": "Varun Mohan",
+        "text": "Resetting Gemini quota again for all Antigravity users without changing weekly refresh time!\n\nWant to give you all one final push with Neon and Helium for the end of the year!\n\nOnce again, very thankful to all our users for building with us and trusting us 🙂",
+        "url": "https://x.com/_mohansolo/status/2137657618319728735"
+      },
+      "metrics": {
+        "replies": 672,
+        "reposts": 77,
+        "likes": 3347,
+        "quotes": 31
+      },
+      "edited": false
     }
   ],
-  "new_watches": [
+  "new_watches": [],
+  "new_info": [
     {
-      "id": "2137714741552595054",
+      "id": "2137338978378641753",
       "username": "thsottiaux",
       "name": "Tibo（Thibault Sottiaux）",
       "org": "OpenAI",
@@ -42,55 +73,59 @@
         "Codex",
         "ChatGPT"
       ],
-      "level": "watch",
-      "reason": "Tibo Reset feed label",
-      "text": "We will reset again tomorrow",
-      "created_at": "2026-12-29T00:58:05+00:00",
-      "created_at_pt": "2026-12-28 16:58 PST",
-      "created_at_cn": "2026-12-29 08:58 CST",
-      "age_hours": 2.8,
-      "url": "https://x.com/thsottiaux/status/2137714741552595054",
+      "level": "info",
+      "reason": "operator post",
+      "text": "At 4pm PST today, something was pressed. It takes 10-15 minutes for the world to notice.",
+      "created_at": "2026-12-28T00:04:56+00:00",
+      "created_at_pt": "2026-12-27 16:04 PST",
+      "created_at_cn": "2026-12-28 08:04 CST",
+      "age_hours": 39.0,
+      "url": "https://x.com/thsottiaux/status/2137338978378641753",
       "quoted": null,
       "metrics": {
-        "replies": null,
-        "reposts": null,
-        "likes": null,
-        "quotes": null
+        "replies": 6377,
+        "reposts": 921,
+        "likes": 30691,
+        "quotes": 1169
       },
-      "edited": false,
-      "source": "tiboreset",
-      "title": "[Reset talk] We will reset again tomorrow"
+      "edited": false
+    },
+    {
+      "id": "2137301538158874675",
+      "username": "_mohansolo",
+      "name": "Varun Mohan",
+      "org": "Google DeepMind",
+      "role": "operator",
+      "topics": [
+        "Antigravity",
+        "Gemini"
+      ],
+      "level": "info",
+      "reason": "operator post",
+      "text": "Honest question for folks working at large F500 companies. \n\nWhat are all the enterprise AI agent products you are buying for software and how are they better than using a CLI like AGY CLI inside a VM and asking it to work on the task with a swarm of agents?",
+      "created_at": "2026-12-27T21:36:10+00:00",
+      "created_at_pt": "2026-12-27 13:36 PST",
+      "created_at_cn": "2026-12-28 05:36 CST",
+      "age_hours": 41.5,
+      "url": "https://x.com/_mohansolo/status/2137301538158874675",
+      "quoted": null,
+      "metrics": {
+        "replies": 301,
+        "reposts": 33,
+        "likes": 1478,
+        "quotes": 20
+      },
+      "edited": false
     }
   ],
-  "new_info": [],
   "errors": [
-    {
-      "username": "_mohansolo",
-      "error": "FxTwitter HTTP 404 for @_mohansolo; HTML fallback failed: HTTP 403 for @_mohansolo"
-    },
-    {
-      "username": "antigravity",
-      "error": "FxTwitter HTTP 404 for @antigravity; HTML fallback failed: HTTP 403 for @antigravity"
-    },
-    {
-      "username": "GoogleDeepMind",
-      "error": "FxTwitter HTTP 404 for @GoogleDeepMind; HTML fallback failed: HTTP 403 for @GoogleDeepMind"
-    },
     {
       "username": "ClaudeDevs",
       "error": "FxTwitter HTTP 404 for @ClaudeDevs; HTML fallback failed: HTTP 403 for @ClaudeDevs"
     },
     {
-      "username": "claudeai",
-      "error": "FxTwitter HTTP 404 for @claudeai; HTML fallback failed: HTTP 403 for @claudeai"
-    },
-    {
       "username": "AnthropicAI",
-      "error": "FxTwitter HTTP 404 for @AnthropicAI; HTML fallback failed: HTTP 403 for @AnthropicAI"
-    },
-    {
-      "username": "lydiahallie",
-      "error": "FxTwitter HTTP 404 for @lydiahallie; HTML fallback failed: HTTP 403 for @lydiahallie"
+      "error": "FxTwitter HTTP 500 for @AnthropicAI; HTML fallback failed: HTTP 403 for @AnthropicAI"
     },
     {
       "username": "alexalbert__",
@@ -98,15 +133,11 @@
     },
     {
       "username": "bcherny",
-      "error": "FxTwitter HTTP 404 for @bcherny; HTML fallback failed: HTTP 403 for @bcherny"
+      "error": "FxTwitter HTTP 500 for @bcherny; HTML fallback failed: HTTP 403 for @bcherny"
     },
     {
       "username": "OpenAI",
-      "error": "FxTwitter HTTP 404 for @OpenAI; HTML fallback failed: HTTP 403 for @OpenAI"
-    },
-    {
-      "username": "sama",
-      "error": "FxTwitter HTTP 500 for @sama; HTML fallback failed: HTTP 403 for @sama"
+      "error": "FxTwitter HTTP 500 for @OpenAI; HTML fallback failed: HTTP 403 for @OpenAI"
     },
     {
       "username": "gdb",
@@ -115,24 +146,21 @@
     {
       "username": "SpaceXSI",
       "error": "FxTwitter HTTP 500 for @SpaceXSI; HTML fallback failed: HTTP 403 for @SpaceXSI"
-    },
-    {
-      "username": "grok",
-      "error": "FxTwitter HTTP 500 for @grok; HTML fallback failed: HTTP 403 for @grok"
-    },
-    {
-      "username": "elonmusk",
-      "error": "FxTwitter HTTP 500 for @elonmusk; HTML fallback failed: HTTP 403 for @elonmusk"
-    },
-    {
-      "username": "bot",
-      "error": "FxTwitter HTTP 404 for @bot; HTML fallback failed: HTTP 403 for @bot"
     }
   ],
   "counts": {
-    "thsottiaux": 3
+    "thsottiaux": 19,
+    "_mohansolo": 17,
+    "antigravity": 17,
+    "GoogleDeepMind": 13,
+    "claudeai": 9,
+    "lydiahallie": 17,
+    "sama": 10,
+    "grok": 13,
+    "elonmusk": 3,
+    "bot": 19
   },
-  "attempted_at": "2026-12-29T03:43:24.358993+00:00",
+  "attempted_at": "2026-12-29T15:05:15.206808+00:00",
   "all_failed": false,
-  "last_success_at": "2026-12-29T03:43:24.358993+00:00"
+  "last_success_at": "2026-12-29T15:05:15.206808+00:00"
 }

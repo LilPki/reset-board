@@ -2600,37 +2600,71 @@
       "level": "alert",
       "seen_at": "2026-12-29T03:43:24.358993+00:00",
       "source": "tiboreset"
+    },
+    "2137338978378641753": {
+      "username": "thsottiaux",
+      "text": "At 4pm PST today, something was pressed. It takes 10-15 minutes for the world to notice.",
+      "level": "info",
+      "seen_at": "2026-12-29T15:05:15.206808+00:00"
+    },
+    "2137657618319728735": {
+      "username": "_mohansolo",
+      "text": "Resetting Gemini quota again for all Antigravity users without changing weekly refresh time!\n\nWant to give you all one final push with Neon and Helium for the end of the year!\n\nOnce again, very thankful to all our users for building with us and trusting us 🙂",
+      "level": "alert",
+      "seen_at": "2026-12-29T15:05:15.206808+00:00"
+    },
+    "2137301538158874675": {
+      "username": "_mohansolo",
+      "text": "Honest question for folks working at large F500 companies. \n\nWhat are all the enterprise AI agent products you are buying for software and how are they better than using a CLI like AGY CLI inside a VM and asking it to work on the task with a swarm of agents?",
+      "level": "info",
+      "seen_at": "2026-12-29T15:05:15.206808+00:00"
+    },
+    "2137659072765911178": {
+      "username": "antigravity",
+      "text": "Share what you are building below!",
+      "level": "alert",
+      "seen_at": "2026-12-29T15:05:15.206808+00:00"
+    },
+    "2137356593087877282": {
+      "username": "antigravity",
+      "text": "Download on Google Play: https://play.google.com/store/apps/details?id=com.google.android.apps.antigravity\nDownload on the App Store: https://apps.apple.com/app/id6825611661",
+      "level": null,
+      "seen_at": "2026-12-29T15:05:15.206808+00:00"
+    },
+    "2137356588222460088": {
+      "username": "antigravity",
+      "text": "Go behind the scenes on how we designed the Google Antigravity mobile app for Android and iOS.\n\nWhen agents take on longer tasks, you shouldn't have to stay tied to your desk just to unblock a run or review progress. This video walks through how we built a quiet Home view with a Needs You filter, one switcher for paired machines and remote environments, one-handed approvals above the composer, inline plan comments and code diffs, and adaptive side-by-side layouts for foldables and tablets.",
+      "level": null,
+      "seen_at": "2026-12-29T15:05:15.206808+00:00"
+    },
+    "2137927938163269646": {
+      "username": "elonmusk",
+      "text": "𝕏 is growing super fast!",
+      "level": null,
+      "seen_at": "2026-12-29T15:05:15.206808+00:00"
+    },
+    "2137802452158263564": {
+      "username": "elonmusk",
+      "text": "True",
+      "level": null,
+      "seen_at": "2026-12-29T15:05:15.206808+00:00"
+    },
+    "2137772820138786909": {
+      "username": "elonmusk",
+      "text": "Best year ever",
+      "level": null,
+      "seen_at": "2026-12-29T15:05:15.206808+00:00"
     }
   },
-  "last_check_at": "2026-12-29T03:43:24.358993+00:00",
+  "last_check_at": "2026-12-29T15:05:15.206808+00:00",
   "last_errors": [
-    {
-      "username": "_mohansolo",
-      "error": "FxTwitter HTTP 404 for @_mohansolo; HTML fallback failed: HTTP 403 for @_mohansolo"
-    },
-    {
-      "username": "antigravity",
-      "error": "FxTwitter HTTP 404 for @antigravity; HTML fallback failed: HTTP 403 for @antigravity"
-    },
-    {
-      "username": "GoogleDeepMind",
-      "error": "FxTwitter HTTP 404 for @GoogleDeepMind; HTML fallback failed: HTTP 403 for @GoogleDeepMind"
-    },
     {
       "username": "ClaudeDevs",
       "error": "FxTwitter HTTP 404 for @ClaudeDevs; HTML fallback failed: HTTP 403 for @ClaudeDevs"
     },
     {
-      "username": "claudeai",
-      "error": "FxTwitter HTTP 404 for @claudeai; HTML fallback failed: HTTP 403 for @claudeai"
-    },
-    {
       "username": "AnthropicAI",
-      "error": "FxTwitter HTTP 404 for @AnthropicAI; HTML fallback failed: HTTP 403 for @AnthropicAI"
-    },
-    {
-      "username": "lydiahallie",
-      "error": "FxTwitter HTTP 404 for @lydiahallie; HTML fallback failed: HTTP 403 for @lydiahallie"
+      "error": "FxTwitter HTTP 500 for @AnthropicAI; HTML fallback failed: HTTP 403 for @AnthropicAI"
     },
     {
       "username": "alexalbert__",
@@ -2638,15 +2672,11 @@
     },
     {
       "username": "bcherny",
-      "error": "FxTwitter HTTP 404 for @bcherny; HTML fallback failed: HTTP 403 for @bcherny"
+      "error": "FxTwitter HTTP 500 for @bcherny; HTML fallback failed: HTTP 403 for @bcherny"
     },
     {
       "username": "OpenAI",
-      "error": "FxTwitter HTTP 404 for @OpenAI; HTML fallback failed: HTTP 403 for @OpenAI"
-    },
-    {
-      "username": "sama",
-      "error": "FxTwitter HTTP 500 for @sama; HTML fallback failed: HTTP 403 for @sama"
+      "error": "FxTwitter HTTP 500 for @OpenAI; HTML fallback failed: HTTP 403 for @OpenAI"
     },
     {
       "username": "gdb",
@@ -2655,20 +2685,8 @@
     {
       "username": "SpaceXSI",
       "error": "FxTwitter HTTP 500 for @SpaceXSI; HTML fallback failed: HTTP 403 for @SpaceXSI"
-    },
-    {
-      "username": "grok",
-      "error": "FxTwitter HTTP 500 for @grok; HTML fallback failed: HTTP 403 for @grok"
-    },
-    {
-      "username": "elonmusk",
-      "error": "FxTwitter HTTP 500 for @elonmusk; HTML fallback failed: HTTP 403 for @elonmusk"
-    },
-    {
-      "username": "bot",
-      "error": "FxTwitter HTTP 404 for @bot; HTML fallback failed: HTTP 403 for @bot"
     }
   ],
-  "last_success_at": "2026-12-29T03:43:24.358993+00:00",
-  "last_attempt_at": "2026-12-29T03:43:24.358993+00:00"
+  "last_success_at": "2026-12-29T15:05:15.206808+00:00",
+  "last_attempt_at": "2026-12-29T15:05:15.206808+00:00"
 }
