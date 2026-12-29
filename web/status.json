@@ -1,12 +1,12 @@
 {
-  "checked_at": "2026-12-28T20:03:49.821221+00:00",
-  "last_success_at": "2026-12-28T20:03:49.821221+00:00",
-  "attempted_at": "2026-12-28T20:03:49.821221+00:00",
+  "checked_at": "2026-12-29T03:43:24.358993+00:00",
+  "last_success_at": "2026-12-29T03:43:24.358993+00:00",
+  "attempted_at": "2026-12-29T03:43:24.358993+00:00",
   "all_failed": false,
   "errors": [
     {
       "username": "_mohansolo",
-      "error": "FxTwitter HTTP 500 for @_mohansolo; HTML fallback failed: HTTP 403 for @_mohansolo"
+      "error": "FxTwitter HTTP 404 for @_mohansolo; HTML fallback failed: HTTP 403 for @_mohansolo"
     },
     {
       "username": "antigravity",
@@ -18,15 +18,15 @@
     },
     {
       "username": "ClaudeDevs",
-      "error": "FxTwitter HTTP 500 for @ClaudeDevs; HTML fallback failed: HTTP 403 for @ClaudeDevs"
+      "error": "FxTwitter HTTP 404 for @ClaudeDevs; HTML fallback failed: HTTP 403 for @ClaudeDevs"
     },
     {
       "username": "claudeai",
-      "error": "FxTwitter HTTP 500 for @claudeai; HTML fallback failed: HTTP 403 for @claudeai"
+      "error": "FxTwitter HTTP 404 for @claudeai; HTML fallback failed: HTTP 403 for @claudeai"
     },
     {
       "username": "AnthropicAI",
-      "error": "FxTwitter HTTP 500 for @AnthropicAI; HTML fallback failed: HTTP 403 for @AnthropicAI"
+      "error": "FxTwitter HTTP 404 for @AnthropicAI; HTML fallback failed: HTTP 403 for @AnthropicAI"
     },
     {
       "username": "lydiahallie",
@@ -34,11 +34,11 @@
     },
     {
       "username": "alexalbert__",
-      "error": "FxTwitter HTTP 404 for @alexalbert__; HTML fallback failed: HTTP 403 for @alexalbert__"
+      "error": "FxTwitter HTTP 500 for @alexalbert__; HTML fallback failed: HTTP 403 for @alexalbert__"
     },
     {
       "username": "bcherny",
-      "error": "FxTwitter HTTP 500 for @bcherny; HTML fallback failed: HTTP 403 for @bcherny"
+      "error": "FxTwitter HTTP 404 for @bcherny; HTML fallback failed: HTTP 403 for @bcherny"
     },
     {
       "username": "OpenAI",
@@ -50,19 +50,19 @@
     },
     {
       "username": "gdb",
-      "error": "FxTwitter HTTP 404 for @gdb; HTML fallback failed: HTTP 403 for @gdb"
+      "error": "FxTwitter HTTP 500 for @gdb; HTML fallback failed: HTTP 403 for @gdb"
     },
     {
       "username": "SpaceXSI",
-      "error": "FxTwitter HTTP 404 for @SpaceXSI; HTML fallback failed: HTTP 403 for @SpaceXSI"
+      "error": "FxTwitter HTTP 500 for @SpaceXSI; HTML fallback failed: HTTP 403 for @SpaceXSI"
     },
     {
       "username": "grok",
-      "error": "FxTwitter HTTP 404 for @grok; HTML fallback failed: HTTP 403 for @grok"
+      "error": "FxTwitter HTTP 500 for @grok; HTML fallback failed: HTTP 403 for @grok"
     },
     {
       "username": "elonmusk",
-      "error": "FxTwitter HTTP 404 for @elonmusk; HTML fallback failed: HTTP 403 for @elonmusk"
+      "error": "FxTwitter HTTP 500 for @elonmusk; HTML fallback failed: HTTP 403 for @elonmusk"
     },
     {
       "username": "bot",
@@ -70,7 +70,7 @@
     }
   ],
   "counts": {
-    "thsottiaux": 1
+    "thsottiaux": 3
   },
   "offers": [
     {
@@ -178,6 +178,68 @@
     }
   ],
   "signals": [
+    {
+      "id": "2137714741552595054",
+      "username": "thsottiaux",
+      "name": "Tibo（Thibault Sottiaux）",
+      "org": "OpenAI",
+      "role": "operator",
+      "topics": [
+        "Codex",
+        "ChatGPT"
+      ],
+      "level": "watch",
+      "reason": "Tibo Reset feed label",
+      "text": "We will reset again tomorrow",
+      "created_at": "2026-12-29T00:58:05+00:00",
+      "created_at_pt": "2026-12-28 16:58 PST",
+      "created_at_cn": "2026-12-29 08:58 CST",
+      "age_hours": 2.8,
+      "url": "https://x.com/thsottiaux/status/2137714741552595054",
+      "quoted": null,
+      "metrics": {
+        "replies": null,
+        "reposts": null,
+        "likes": null,
+        "quotes": null
+      },
+      "edited": false,
+      "source": "tiboreset",
+      "title": "[Reset talk] We will reset again tomorrow",
+      "model": "codex",
+      "avatar": "avatars/thsottiaux.jpg"
+    },
+    {
+      "id": "2137685978311720999",
+      "username": "thsottiaux",
+      "name": "Tibo（Thibault Sottiaux）",
+      "org": "OpenAI",
+      "role": "operator",
+      "topics": [
+        "Codex",
+        "ChatGPT"
+      ],
+      "level": "alert",
+      "reason": "reset",
+      "text": "We thought about shipping some spyware, but instead we're going to stick to the script and ship a reset by 4pm PST. Enjoy.",
+      "created_at": "2026-12-28T23:32:02+00:00",
+      "created_at_pt": "2026-12-28 15:32 PST",
+      "created_at_cn": "2026-12-29 07:32 CST",
+      "age_hours": 4.2,
+      "url": "https://x.com/thsottiaux/status/2137685978311720999",
+      "quoted": null,
+      "metrics": {
+        "replies": null,
+        "reposts": null,
+        "likes": null,
+        "quotes": null
+      },
+      "edited": false,
+      "source": "tiboreset",
+      "title": "[Reset] We thought about shipping some spyware, but instead we're going to stick to the script and ship a reset by…",
+      "model": "codex",
+      "avatar": "avatars/thsottiaux.jpg"
+    },
     {
       "id": "2136995950824673692",
       "username": "thsottiaux",

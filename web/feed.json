@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "meta": {
     "appName": "重置雷达",
-    "updatedAt": "2026-12-28T20:03:49.821221+00:00",
-    "updatedLabel": "2026-12-29 04:03",
+    "updatedAt": "2026-12-29T03:43:24.358993+00:00",
+    "updatedLabel": "2026-12-29 11:43",
     "historyFrom": "2026-08-24",
     "historyTo": "2026-12-27",
     "arenaPublishDate": "2026-12-24",
@@ -118,6 +118,28 @@
     }
   ],
   "signals": [
+    {
+      "id": "2137714741552595054",
+      "org": "OpenAI",
+      "model": "codex",
+      "level": "watch",
+      "levelLabel": "预告关注",
+      "reason": "Tibo Reset feed label",
+      "summary": "We will reset again tomorrow",
+      "timeLabel": "2026-12-29 08:58 CST",
+      "copyText": "【OpenAI · 预告关注】(2026-12-29 08:58 CST)\nWe will reset again tomorrow\n（来自 Reset-Board 重置雷达）"
+    },
+    {
+      "id": "2137685978311720999",
+      "org": "OpenAI",
+      "model": "codex",
+      "level": "alert",
+      "levelLabel": "额度动态",
+      "reason": "reset",
+      "summary": "We thought about shipping some spyware, but instead we're going to stick to the script and ship a reset by 4pm PST. Enjoy.",
+      "timeLabel": "2026-12-29 07:32 CST",
+      "copyText": "【OpenAI · 额度动态】(2026-12-29 07:32 CST)\nWe thought about shipping some spyware, but instead we're going to stick to the script and ship a reset by 4pm PST. Enjoy.\n（来自 Reset-Board 重置雷达）"
+    },
     {
       "id": "2136995950824673692",
       "org": "OpenAI",
@@ -293,28 +315,6 @@
       "summary": "Back to 100%. What will you do this weekend?",
       "timeLabel": "2026-12-20 06:21 CST",
       "copyText": "【OpenAI · 额度动态】(2026-12-20 06:21 CST)\nBack to 100%. What will you do this weekend?\n（来自 Reset-Board 重置雷达）"
-    },
-    {
-      "id": "2134162240869916889",
-      "org": "OpenAI",
-      "model": "codex",
-      "level": "alert",
-      "levelLabel": "额度动态",
-      "reason": "Reset",
-      "summary": "OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra.",
-      "timeLabel": "2026-12-19 13:41 CST",
-      "copyText": "【OpenAI · 额度动态】(2026-12-19 13:41 CST)\nOK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra.\n（来自 Reset-Board 重置雷达）"
-    },
-    {
-      "id": "2133981701261189459",
-      "org": "Google DeepMind",
-      "model": "antigravity",
-      "level": "alert",
-      "levelLabel": "额度动态",
-      "reason": "quota",
-      "summary": "Gemini Helium is now available in Antigravity across all tiers. It performs well on evals for its model class.\n\nMore importantly, in AGY, the model consumes up to 30% less quota p…",
-      "timeLabel": "2026-12-19 01:44 CST",
-      "copyText": "【Google DeepMind · 额度动态】(2026-12-19 01:44 CST)\nGemini Helium is now available in Antigravity across all tiers. It performs well on evals for its model class.\n\nMore importantly, in AGY, the model consumes up to 30% less quota p…\n（来自 Reset-Board 重置雷达）"
     }
   ],
   "arena": {
