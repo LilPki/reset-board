@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "meta": {
     "appName": "重置雷达",
-    "updatedAt": "2026-12-30T06:36:24.110429+00:00",
-    "updatedLabel": "2026-12-30 14:36",
+    "updatedAt": "2026-12-30T17:03:20.938796+00:00",
+    "updatedLabel": "2026-12-31 01:03",
     "historyFrom": "2026-08-24",
     "historyTo": "2026-12-27",
     "arenaPublishDate": "2026-12-29",
@@ -21,7 +21,7 @@
       "window": "00:00–23:00",
       "lastReset": "2026-12-26",
       "nextHint": "2026-12-29",
-      "overdue": false
+      "overdue": true
     },
     {
       "id": "claude",
@@ -47,7 +47,7 @@
       "window": "07:00–23:00",
       "lastReset": "2026-12-24",
       "nextHint": "2026-12-29",
-      "overdue": false
+      "overdue": true
     },
     {
       "id": "grok",
