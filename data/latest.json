@@ -1,29 +1,37 @@
 {
-  "checked_at": "2026-12-30T17:03:20.938796+00:00",
+  "checked_at": "2026-12-30T23:39:46.657729+00:00",
   "new_alerts": [],
   "new_watches": [],
-  "new_info": [],
-  "errors": [
+  "new_info": [
     {
+      "id": "2138408635751706986",
       "username": "_mohansolo",
-      "error": "FxTwitter HTTP 500 for @_mohansolo; HTML fallback failed: HTTP 403 for @_mohansolo"
-    },
-    {
-      "username": "antigravity",
-      "error": "FxTwitter HTTP 500 for @antigravity; HTML fallback failed: HTTP 403 for @antigravity"
-    },
-    {
-      "username": "GoogleDeepMind",
-      "error": "FxTwitter HTTP 500 for @GoogleDeepMind; HTML fallback failed: HTTP 403 for @GoogleDeepMind"
-    },
-    {
-      "username": "ClaudeDevs",
-      "error": "FxTwitter HTTP 500 for @ClaudeDevs; HTML fallback failed: HTTP 403 for @ClaudeDevs"
-    },
-    {
-      "username": "claudeai",
-      "error": "FxTwitter HTTP 500 for @claudeai; HTML fallback failed: HTTP 403 for @claudeai"
-    },
+      "name": "Varun Mohan",
+      "org": "Google DeepMind",
+      "role": "operator",
+      "topics": [
+        "Antigravity",
+        "Gemini"
+      ],
+      "level": "info",
+      "reason": "operator post",
+      "text": "It's been just about a week since launch and mobile usage is growing very quickly on Antigravity. We already cleared a million installs on Android 🚀\n\nWe've rapidly improved the remote and mobile experience and expect a ton more improvements very soon!",
+      "created_at": "2026-12-30T22:55:23+00:00",
+      "created_at_pt": "2026-12-30 14:55 PST",
+      "created_at_cn": "2026-12-31 06:55 CST",
+      "age_hours": 0.7,
+      "url": "https://x.com/_mohansolo/status/2138408635751706986",
+      "quoted": null,
+      "metrics": {
+        "replies": 165,
+        "reposts": 19,
+        "likes": 750,
+        "quotes": 10
+      },
+      "edited": false
+    }
+  ],
+  "errors": [
     {
       "username": "AnthropicAI",
       "error": "FxTwitter HTTP 500 for @AnthropicAI; HTML fallback failed: HTTP 403 for @AnthropicAI"
@@ -34,11 +42,7 @@
     },
     {
       "username": "alexalbert__",
-      "error": "FxTwitter HTTP 500 for @alexalbert__; HTML fallback failed: HTTP 403 for @alexalbert__"
-    },
-    {
-      "username": "bcherny",
-      "error": "FxTwitter HTTP 404 for @bcherny; HTML fallback failed: HTTP 403 for @bcherny"
+      "error": "FxTwitter HTTP 404 for @alexalbert__; HTML fallback failed: HTTP 403 for @alexalbert__"
     },
     {
       "username": "OpenAI",
@@ -57,22 +61,25 @@
       "error": "FxTwitter HTTP 500 for @SpaceXSI; HTML fallback failed: HTTP 403 for @SpaceXSI"
     },
     {
-      "username": "grok",
-      "error": "FxTwitter HTTP 500 for @grok; HTML fallback failed: HTTP 403 for @grok"
-    },
-    {
       "username": "elonmusk",
       "error": "FxTwitter HTTP 500 for @elonmusk; HTML fallback failed: HTTP 403 for @elonmusk"
     },
     {
       "username": "bot",
-      "error": "FxTwitter HTTP 500 for @bot; HTML fallback failed: HTTP 403 for @bot"
+      "error": "FxTwitter HTTP 404 for @bot; HTML fallback failed: HTTP 403 for @bot"
     }
   ],
   "counts": {
-    "thsottiaux": 1
+    "thsottiaux": 1,
+    "_mohansolo": 17,
+    "antigravity": 17,
+    "GoogleDeepMind": 13,
+    "ClaudeDevs": 20,
+    "claudeai": 9,
+    "bcherny": 5,
+    "grok": 13
   },
-  "attempted_at": "2026-12-30T17:03:20.938796+00:00",
+  "attempted_at": "2026-12-30T23:39:46.657729+00:00",
   "all_failed": false,
-  "last_success_at": "2026-12-30T17:03:20.938796+00:00"
+  "last_success_at": "2026-12-30T23:39:46.657729+00:00"
 }

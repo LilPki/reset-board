@@ -11,8 +11,8 @@
   },
   "fetched_at": "2026-12-30T06:37:02.541633+00:00",
   "publish_date": "2026-12-29",
-  "stale": false,
-  "error": null,
+  "stale": true,
+  "error": "network/parse error fetching https://datasets-server.huggingface.co/filter?dataset=lmarena-ai%2Fleaderboard-dataset&config=text_style_control&split=latest&where=%22category%22%3D%27overall%27&orderby=%22rank%22+ASC&offset=0&length=80: The read operation timed out",
   "categories": [
     {
       "id": "overall",

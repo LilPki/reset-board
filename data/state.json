@@ -2679,30 +2679,34 @@
       "text": "Important to have Internet & GPS for the Moon civilization!",
       "level": null,
       "seen_at": "2026-12-30T06:36:24.110429+00:00"
+    },
+    "2138408635751706986": {
+      "username": "_mohansolo",
+      "text": "It's been just about a week since launch and mobile usage is growing very quickly on Antigravity. We already cleared a million installs on Android 🚀\n\nWe've rapidly improved the remote and mobile experience and expect a ton more improvements very soon!",
+      "level": "info",
+      "seen_at": "2026-12-30T23:39:46.657729+00:00"
+    },
+    "2138005743492038664": {
+      "username": "antigravity",
+      "text": "Learn more: https://antigravity.google/docs",
+      "level": null,
+      "seen_at": "2026-12-30T23:39:46.657729+00:00"
+    },
+    "2138005739515846728": {
+      "username": "antigravity",
+      "text": "4/ Synced plugins across desktop and web.\n\nInstall and sign in to a Marketplace plugin once, and it stays synced across the Antigravity app and remote agents on the web. Synced plugins with hooks pause for local review before activating on desktop.\n\nhttps://antigravity.google/docs/plugins",
+      "level": null,
+      "seen_at": "2026-12-30T23:39:46.657729+00:00"
+    },
+    "2138005673271075090": {
+      "username": "antigravity",
+      "text": "Four new updates are live across web and desktop in Antigravity. It is easier to inspect files, test ideas in parallel, and keep your tools synced:\n\n- Enhanced File Viewer from remote agents, now in the Antigravity app\n- Remote conversation forking on the web\n- Interactive MCP Apps in remote web chats\n- Synced plugins across desktop and web\n\nAvailable now for personal Google Accounts on the web and in the latest Antigravity app. Enhanced File Viewer is also live for Workspace and Enterprise plans in the Antigravity app.\n\nQuick look at what is live 🧵",
+      "level": null,
+      "seen_at": "2026-12-30T23:39:46.657729+00:00"
     }
   },
-  "last_check_at": "2026-12-30T17:03:20.938796+00:00",
+  "last_check_at": "2026-12-30T23:39:46.657729+00:00",
   "last_errors": [
-    {
-      "username": "_mohansolo",
-      "error": "FxTwitter HTTP 500 for @_mohansolo; HTML fallback failed: HTTP 403 for @_mohansolo"
-    },
-    {
-      "username": "antigravity",
-      "error": "FxTwitter HTTP 500 for @antigravity; HTML fallback failed: HTTP 403 for @antigravity"
-    },
-    {
-      "username": "GoogleDeepMind",
-      "error": "FxTwitter HTTP 500 for @GoogleDeepMind; HTML fallback failed: HTTP 403 for @GoogleDeepMind"
-    },
-    {
-      "username": "ClaudeDevs",
-      "error": "FxTwitter HTTP 500 for @ClaudeDevs; HTML fallback failed: HTTP 403 for @ClaudeDevs"
-    },
-    {
-      "username": "claudeai",
-      "error": "FxTwitter HTTP 500 for @claudeai; HTML fallback failed: HTTP 403 for @claudeai"
-    },
     {
       "username": "AnthropicAI",
       "error": "FxTwitter HTTP 500 for @AnthropicAI; HTML fallback failed: HTTP 403 for @AnthropicAI"
@@ -2713,11 +2717,7 @@
     },
     {
       "username": "alexalbert__",
-      "error": "FxTwitter HTTP 500 for @alexalbert__; HTML fallback failed: HTTP 403 for @alexalbert__"
-    },
-    {
-      "username": "bcherny",
-      "error": "FxTwitter HTTP 404 for @bcherny; HTML fallback failed: HTTP 403 for @bcherny"
+      "error": "FxTwitter HTTP 404 for @alexalbert__; HTML fallback failed: HTTP 403 for @alexalbert__"
     },
     {
       "username": "OpenAI",
@@ -2736,18 +2736,14 @@
       "error": "FxTwitter HTTP 500 for @SpaceXSI; HTML fallback failed: HTTP 403 for @SpaceXSI"
     },
     {
-      "username": "grok",
-      "error": "FxTwitter HTTP 500 for @grok; HTML fallback failed: HTTP 403 for @grok"
-    },
-    {
       "username": "elonmusk",
       "error": "FxTwitter HTTP 500 for @elonmusk; HTML fallback failed: HTTP 403 for @elonmusk"
     },
     {
       "username": "bot",
-      "error": "FxTwitter HTTP 500 for @bot; HTML fallback failed: HTTP 403 for @bot"
+      "error": "FxTwitter HTTP 404 for @bot; HTML fallback failed: HTTP 403 for @bot"
     }
   ],
-  "last_success_at": "2026-12-30T17:03:20.938796+00:00",
-  "last_attempt_at": "2026-12-30T17:03:20.938796+00:00"
+  "last_success_at": "2026-12-30T23:39:46.657729+00:00",
+  "last_attempt_at": "2026-12-30T23:39:46.657729+00:00"
 }

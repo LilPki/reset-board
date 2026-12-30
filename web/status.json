@@ -1,29 +1,9 @@
 {
-  "checked_at": "2026-12-30T17:03:20.938796+00:00",
-  "last_success_at": "2026-12-30T17:03:20.938796+00:00",
-  "attempted_at": "2026-12-30T17:03:20.938796+00:00",
+  "checked_at": "2026-12-30T23:39:46.657729+00:00",
+  "last_success_at": "2026-12-30T23:39:46.657729+00:00",
+  "attempted_at": "2026-12-30T23:39:46.657729+00:00",
   "all_failed": false,
   "errors": [
-    {
-      "username": "_mohansolo",
-      "error": "FxTwitter HTTP 500 for @_mohansolo; HTML fallback failed: HTTP 403 for @_mohansolo"
-    },
-    {
-      "username": "antigravity",
-      "error": "FxTwitter HTTP 500 for @antigravity; HTML fallback failed: HTTP 403 for @antigravity"
-    },
-    {
-      "username": "GoogleDeepMind",
-      "error": "FxTwitter HTTP 500 for @GoogleDeepMind; HTML fallback failed: HTTP 403 for @GoogleDeepMind"
-    },
-    {
-      "username": "ClaudeDevs",
-      "error": "FxTwitter HTTP 500 for @ClaudeDevs; HTML fallback failed: HTTP 403 for @ClaudeDevs"
-    },
-    {
-      "username": "claudeai",
-      "error": "FxTwitter HTTP 500 for @claudeai; HTML fallback failed: HTTP 403 for @claudeai"
-    },
     {
       "username": "AnthropicAI",
       "error": "FxTwitter HTTP 500 for @AnthropicAI; HTML fallback failed: HTTP 403 for @AnthropicAI"
@@ -34,11 +14,7 @@
     },
     {
       "username": "alexalbert__",
-      "error": "FxTwitter HTTP 500 for @alexalbert__; HTML fallback failed: HTTP 403 for @alexalbert__"
-    },
-    {
-      "username": "bcherny",
-      "error": "FxTwitter HTTP 404 for @bcherny; HTML fallback failed: HTTP 403 for @bcherny"
+      "error": "FxTwitter HTTP 404 for @alexalbert__; HTML fallback failed: HTTP 403 for @alexalbert__"
     },
     {
       "username": "OpenAI",
@@ -57,20 +33,23 @@
       "error": "FxTwitter HTTP 500 for @SpaceXSI; HTML fallback failed: HTTP 403 for @SpaceXSI"
     },
     {
-      "username": "grok",
-      "error": "FxTwitter HTTP 500 for @grok; HTML fallback failed: HTTP 403 for @grok"
-    },
-    {
       "username": "elonmusk",
       "error": "FxTwitter HTTP 500 for @elonmusk; HTML fallback failed: HTTP 403 for @elonmusk"
     },
     {
       "username": "bot",
-      "error": "FxTwitter HTTP 500 for @bot; HTML fallback failed: HTTP 403 for @bot"
+      "error": "FxTwitter HTTP 404 for @bot; HTML fallback failed: HTTP 403 for @bot"
     }
   ],
   "counts": {
-    "thsottiaux": 1
+    "thsottiaux": 1,
+    "_mohansolo": 17,
+    "antigravity": 17,
+    "GoogleDeepMind": 13,
+    "ClaudeDevs": 20,
+    "claudeai": 9,
+    "bcherny": 5,
+    "grok": 13
   },
   "offers": [
     {
@@ -1560,7 +1539,7 @@
       "avatar": "avatars/alexalbert__.jpg"
     }
   ],
-  "info_count": 149,
+  "info_count": 150,
   "accounts": [
     {
       "username": "thsottiaux",
@@ -1745,7 +1724,7 @@
   "arena": {
     "publish_date": "2026-12-29",
     "fetched_at": "2026-12-30T06:37:02.541633+00:00",
-    "stale": false,
+    "stale": true,
     "source_url": "https://lmarena.ai/leaderboard",
     "categories": 6,
     "highlights": {
