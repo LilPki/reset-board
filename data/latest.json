@@ -1,120 +1,54 @@
 {
-  "checked_at": "2026-12-31T17:15:23.062299+00:00",
+  "checked_at": "2026-12-31T23:39:16.996081+00:00",
   "new_alerts": [],
   "new_watches": [],
-  "new_info": [
+  "new_info": [],
+  "errors": [
     {
-      "id": "2138674067456798826",
-      "username": "alexalbert__",
-      "name": "Alex Albert",
-      "org": "Anthropic",
-      "role": "operator",
-      "topics": [
-        "Claude"
-      ],
-      "level": "info",
-      "reason": "operator post",
-      "text": "2025 thread",
-      "created_at": "2026-12-31T16:30:06+00:00",
-      "created_at_pt": "2026-12-31 08:30 PST",
-      "created_at_cn": "2027-01-01 00:30 CST",
-      "age_hours": 0.8,
-      "url": "https://x.com/alexalbert__/status/2138674067456798826",
-      "quoted": {
-        "id": "1874181451949965758",
-        "username": "alexalbert__",
-        "name": "Alex Albert",
-        "text": "What are your predictions for AI in 2025?\n\nCould be benchmark scores, models, industry dynamics, etc - I want to hear it all",
-        "url": "https://x.com/alexalbert__/status/1874181451949965758"
-      },
-      "metrics": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 4,
-        "quotes": 0
-      },
-      "edited": false
+      "username": "_mohansolo",
+      "error": "FxTwitter HTTP 500 for @_mohansolo; HTML fallback failed: HTTP 403 for @_mohansolo"
     },
     {
-      "id": "2138674055733813387",
-      "username": "alexalbert__",
-      "name": "Alex Albert",
-      "org": "Anthropic",
-      "role": "operator",
-      "topics": [
-        "Claude"
-      ],
-      "level": "info",
-      "reason": "operator post",
-      "text": "2026 thread",
-      "created_at": "2026-12-31T16:30:04+00:00",
-      "created_at_pt": "2026-12-31 08:30 PST",
-      "created_at_cn": "2027-01-01 00:30 CST",
-      "age_hours": 0.8,
-      "url": "https://x.com/alexalbert__/status/2138674055733813387",
-      "quoted": {
-        "id": "2006391152652783654",
-        "username": "alexalbert__",
-        "name": "Alex Albert",
-        "text": "What are your predictions for AI in 2026?",
-        "url": "https://x.com/alexalbert__/status/2006391152652783654"
-      },
-      "metrics": {
-        "replies": 1,
-        "reposts": 0,
-        "likes": 2,
-        "quotes": 0
-      },
-      "edited": false
+      "username": "antigravity",
+      "error": "FxTwitter HTTP 500 for @antigravity; HTML fallback failed: HTTP 403 for @antigravity"
     },
     {
-      "id": "2138674043381583896",
-      "username": "alexalbert__",
-      "name": "Alex Albert",
-      "org": "Anthropic",
-      "role": "operator",
-      "topics": [
-        "Claude"
-      ],
-      "level": "info",
-      "reason": "operator post",
-      "text": "What are your predictions for AI in 2027?",
-      "created_at": "2026-12-31T16:30:01+00:00",
-      "created_at_pt": "2026-12-31 08:30 PST",
-      "created_at_cn": "2027-01-01 00:30 CST",
-      "age_hours": 0.8,
-      "url": "https://x.com/alexalbert__/status/2138674043381583896",
-      "quoted": null,
-      "metrics": {
-        "replies": 64,
-        "reposts": 0,
-        "likes": 26,
-        "quotes": 3
-      },
-      "edited": false
+      "username": "ClaudeDevs",
+      "error": "FxTwitter HTTP 500 for @ClaudeDevs; HTML fallback failed: HTTP 403 for @ClaudeDevs"
+    },
+    {
+      "username": "OpenAI",
+      "error": "FxTwitter HTTP 404 for @OpenAI; HTML fallback failed: HTTP 403 for @OpenAI"
+    },
+    {
+      "username": "gdb",
+      "error": "FxTwitter HTTP 404 for @gdb; HTML fallback failed: HTTP 403 for @gdb"
+    },
+    {
+      "username": "SpaceXSI",
+      "error": "FxTwitter HTTP 404 for @SpaceXSI; HTML fallback failed: HTTP 403 for @SpaceXSI"
+    },
+    {
+      "username": "grok",
+      "error": "FxTwitter HTTP 500 for @grok; HTML fallback failed: HTTP 403 for @grok"
+    },
+    {
+      "username": "bot",
+      "error": "FxTwitter HTTP 404 for @bot; HTML fallback failed: HTTP 403 for @bot"
     }
   ],
-  "errors": [],
   "counts": {
     "thsottiaux": 2,
-    "_mohansolo": 17,
-    "antigravity": 17,
     "GoogleDeepMind": 13,
-    "ClaudeDevs": 20,
     "claudeai": 9,
     "AnthropicAI": 13,
     "lydiahallie": 17,
     "alexalbert__": 18,
     "bcherny": 5,
-    "OpenAI": 13,
     "sama": 10,
-    "gdb": 19,
-    "SpaceXSI": 19,
-    "grok": 13,
-    "elonmusk": 2,
-    "bot": 19
+    "elonmusk": 1
   },
-  "attempted_at": "2026-12-31T17:15:23.062299+00:00",
+  "attempted_at": "2026-12-31T23:39:16.996081+00:00",
   "all_failed": false,
-  "last_success_at": "2026-12-31T17:15:23.062299+00:00"
+  "last_success_at": "2026-12-31T23:39:16.996081+00:00"
 }

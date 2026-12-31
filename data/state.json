@@ -2801,10 +2801,49 @@
       "text": "It’s that good",
       "level": null,
       "seen_at": "2026-12-31T17:15:23.062299+00:00"
+    },
+    "2138774005779755413": {
+      "username": "elonmusk",
+      "text": "Grok 5 only started training on Dec 12",
+      "level": null,
+      "seen_at": "2026-12-31T23:39:16.996081+00:00"
     }
   },
-  "last_check_at": "2026-12-31T17:15:23.062299+00:00",
-  "last_errors": [],
-  "last_success_at": "2026-12-31T17:15:23.062299+00:00",
-  "last_attempt_at": "2026-12-31T17:15:23.062299+00:00"
+  "last_check_at": "2026-12-31T23:39:16.996081+00:00",
+  "last_errors": [
+    {
+      "username": "_mohansolo",
+      "error": "FxTwitter HTTP 500 for @_mohansolo; HTML fallback failed: HTTP 403 for @_mohansolo"
+    },
+    {
+      "username": "antigravity",
+      "error": "FxTwitter HTTP 500 for @antigravity; HTML fallback failed: HTTP 403 for @antigravity"
+    },
+    {
+      "username": "ClaudeDevs",
+      "error": "FxTwitter HTTP 500 for @ClaudeDevs; HTML fallback failed: HTTP 403 for @ClaudeDevs"
+    },
+    {
+      "username": "OpenAI",
+      "error": "FxTwitter HTTP 404 for @OpenAI; HTML fallback failed: HTTP 403 for @OpenAI"
+    },
+    {
+      "username": "gdb",
+      "error": "FxTwitter HTTP 404 for @gdb; HTML fallback failed: HTTP 403 for @gdb"
+    },
+    {
+      "username": "SpaceXSI",
+      "error": "FxTwitter HTTP 404 for @SpaceXSI; HTML fallback failed: HTTP 403 for @SpaceXSI"
+    },
+    {
+      "username": "grok",
+      "error": "FxTwitter HTTP 500 for @grok; HTML fallback failed: HTTP 403 for @grok"
+    },
+    {
+      "username": "bot",
+      "error": "FxTwitter HTTP 404 for @bot; HTML fallback failed: HTTP 403 for @bot"
+    }
+  ],
+  "last_success_at": "2026-12-31T23:39:16.996081+00:00",
+  "last_attempt_at": "2026-12-31T23:39:16.996081+00:00"
 }
