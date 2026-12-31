@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "meta": {
     "appName": "重置雷达",
-    "updatedAt": "2026-12-30T23:39:46.657729+00:00",
-    "updatedLabel": "2026-12-31 07:39",
+    "updatedAt": "2026-12-31T06:29:59.688957+00:00",
+    "updatedLabel": "2026-12-31 14:29",
     "historyFrom": "2026-08-24",
     "historyTo": "2026-12-27",
     "arenaPublishDate": "2026-12-29",
@@ -118,6 +118,28 @@
     }
   ],
   "signals": [
+    {
+      "id": "2138509895813218755",
+      "org": "OpenAI",
+      "model": "codex",
+      "level": "watch",
+      "levelLabel": "预告关注",
+      "reason": "Tibo Reset feed label",
+      "summary": "Also, used to love watching your stream. Thanks for all the great hours of fun.",
+      "timeLabel": "2026-12-31 13:37 CST",
+      "copyText": "【OpenAI · 预告关注】(2026-12-31 13:37 CST)\nAlso, used to love watching your stream. Thanks for all the great hours of fun.\n（来自 Reset-Board 重置雷达）"
+    },
+    {
+      "id": "2138488687654748540",
+      "org": "OpenAI",
+      "model": "codex",
+      "level": "watch",
+      "levelLabel": "预告关注",
+      "reason": "Tibo Reset feed label",
+      "summary": "I want to say that we’re sorry.\n\nThe amount of stuff we shipped in December is something we should have been way more transparent about. Shipping GPT-6.3 Astra, native audio and vi",
+      "timeLabel": "2026-12-31 12:13 CST",
+      "copyText": "【OpenAI · 预告关注】(2026-12-31 12:13 CST)\nI want to say that we’re sorry.\n\nThe amount of stuff we shipped in December is something we should have been way more transparent about. Shipping GPT-6.3 Astra, native audio and vi\n（来自 Reset-Board 重置雷达）"
+    },
     {
       "id": "2138086935554113935",
       "org": "OpenAI",
@@ -293,28 +315,6 @@
       "summary": "We've doubled weekly limits for all Grok Bot users through January 4.\n\nEnjoy!",
       "timeLabel": "2026-12-23 07:02 CST",
       "copyText": "【xAI · 额度动态】(2026-12-23 07:02 CST)\nWe've doubled weekly limits for all Grok Bot users through January 4.\n\nEnjoy!\n（来自 Reset-Board 重置雷达）"
-    },
-    {
-      "id": "2135116346262430156",
-      "org": "OpenAI",
-      "model": "codex",
-      "level": "watch",
-      "levelLabel": "预告关注",
-      "reason": "Big day",
-      "summary": "Big day for cyber defenders. We're bringing new frontier capabilities to Daybreak Blue & Red.",
-      "timeLabel": "2026-12-22 04:53 CST",
-      "copyText": "【OpenAI · 预告关注】(2026-12-22 04:53 CST)\nBig day for cyber defenders. We're bringing new frontier capabilities to Daybreak Blue & Red.\n（来自 Reset-Board 重置雷达）"
-    },
-    {
-      "id": "2135100350172725327",
-      "org": "Anthropic",
-      "model": "claude",
-      "level": "alert",
-      "levelLabel": "额度动态",
-      "reason": "2x usage",
-      "summary": "Yess we're also giving you up to 2x usage! 🧡 Have fun building over the holidays!",
-      "timeLabel": "2026-12-22 03:49 CST",
-      "copyText": "【Anthropic · 额度动态】(2026-12-22 03:49 CST)\nYess we're also giving you up to 2x usage! 🧡 Have fun building over the holidays!\n（来自 Reset-Board 重置雷达）"
     }
   ],
   "arena": {
