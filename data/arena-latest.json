@@ -6,13 +6,13 @@
     "url": "https://lmarena.ai/leaderboard",
     "dataset_url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
     "dataset_id": "lmarena-ai/leaderboard-dataset",
-    "dataset_last_modified": "2026-12-30T04:02:08.000Z",
-    "dataset_sha": "06b2517e9ca5d40fc07e5f32dff4d9dd450e6c61"
+    "dataset_last_modified": "2026-12-31T04:01:56.000Z",
+    "dataset_sha": "8226a72a031d8136aab7123fcb36842d9796a4ca"
   },
-  "fetched_at": "2026-12-30T06:37:02.541633+00:00",
+  "fetched_at": "2026-12-31T17:15:50.898749+00:00",
   "publish_date": "2026-12-29",
-  "stale": true,
-  "error": "network/parse error fetching https://datasets-server.huggingface.co/filter?dataset=lmarena-ai%2Fleaderboard-dataset&config=webdev&split=latest&where=%22category%22%3D%27overall%27&orderby=%22rank%22+ASC&offset=0&length=80: The read operation timed out",
+  "stale": false,
+  "error": null,
   "categories": [
     {
       "id": "overall",

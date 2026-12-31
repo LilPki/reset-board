@@ -1,44 +1,19 @@
 {
-  "checked_at": "2026-12-31T06:29:59.688957+00:00",
-  "last_success_at": "2026-12-31T06:29:59.688957+00:00",
-  "attempted_at": "2026-12-31T06:29:59.688957+00:00",
+  "checked_at": "2026-12-31T17:15:23.062299+00:00",
+  "last_success_at": "2026-12-31T17:15:23.062299+00:00",
+  "attempted_at": "2026-12-31T17:15:23.062299+00:00",
   "all_failed": false,
-  "errors": [
-    {
-      "username": "_mohansolo",
-      "error": "FxTwitter HTTP 404 for @_mohansolo; HTML fallback failed: profile HTML had no timeline (title=X)"
-    },
-    {
-      "username": "antigravity",
-      "error": "FxTwitter HTTP 500 for @antigravity; HTML fallback failed: profile HTML had no timeline (title=X)"
-    },
-    {
-      "username": "GoogleDeepMind",
-      "error": "FxTwitter HTTP 404 for @GoogleDeepMind; HTML fallback failed: profile HTML had no timeline (title=X)"
-    },
-    {
-      "username": "ClaudeDevs",
-      "error": "FxTwitter HTTP 404 for @ClaudeDevs; HTML fallback failed: profile HTML had no timeline (title=X)"
-    },
-    {
-      "username": "claudeai",
-      "error": "FxTwitter HTTP 404 for @claudeai; HTML fallback failed: profile HTML had no timeline (title=X)"
-    },
-    {
-      "username": "AnthropicAI",
-      "error": "FxTwitter HTTP 404 for @AnthropicAI; HTML fallback failed: profile HTML had no timeline (title=X)"
-    },
-    {
-      "username": "lydiahallie",
-      "error": "FxTwitter HTTP 404 for @lydiahallie; HTML fallback failed: profile HTML had no timeline (title=X)"
-    },
-    {
-      "username": "alexalbert__",
-      "error": "FxTwitter HTTP 404 for @alexalbert__; HTML fallback failed: profile HTML had no timeline (title=X)"
-    }
-  ],
+  "errors": [],
   "counts": {
-    "thsottiaux": 3,
+    "thsottiaux": 2,
+    "_mohansolo": 17,
+    "antigravity": 17,
+    "GoogleDeepMind": 13,
+    "ClaudeDevs": 20,
+    "claudeai": 9,
+    "AnthropicAI": 13,
+    "lydiahallie": 17,
+    "alexalbert__": 18,
     "bcherny": 5,
     "OpenAI": 13,
     "sama": 10,
@@ -1598,7 +1573,7 @@
       "avatar": "avatars/alexalbert__.jpg"
     }
   ],
-  "info_count": 151,
+  "info_count": 154,
   "accounts": [
     {
       "username": "thsottiaux",
@@ -1782,8 +1757,8 @@
   ],
   "arena": {
     "publish_date": "2026-12-29",
-    "fetched_at": "2026-12-30T06:37:02.541633+00:00",
-    "stale": true,
+    "fetched_at": "2026-12-31T17:15:50.898749+00:00",
+    "stale": false,
     "source_url": "https://lmarena.ai/leaderboard",
     "categories": 6,
     "highlights": {
