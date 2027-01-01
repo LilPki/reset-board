@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "meta": {
     "appName": "重置雷达",
-    "updatedAt": "2026-12-31T23:39:16.996081+00:00",
-    "updatedLabel": "2027-01-01 07:39",
+    "updatedAt": "2027-01-01T07:00:04.352402+00:00",
+    "updatedLabel": "2027-01-01 15:00",
     "historyFrom": "2026-08-24",
     "historyTo": "2026-12-27",
     "arenaPublishDate": "2026-12-29",
@@ -118,6 +118,17 @@
     }
   ],
   "signals": [
+    {
+      "id": "2138805081932001443",
+      "org": "OpenAI",
+      "model": "codex",
+      "level": "alert",
+      "levelLabel": "额度动态",
+      "reason": "reset",
+      "summary": "Happy new year to everyone in Europe and Asia. And soon to the rest of the world. Here is to an amazing 2027 ahead of us. Enjoy a full usage reset to start the year in style. https",
+      "timeLabel": "2027-01-01 09:10 CST",
+      "copyText": "【OpenAI · 额度动态】(2027-01-01 09:10 CST)\nHappy new year to everyone in Europe and Asia. And soon to the rest of the world. Here is to an amazing 2027 ahead of us. Enjoy a full usage reset to start the year in style. https\n（来自 Reset-Board 重置雷达）"
+    },
     {
       "id": "2138509895813218755",
       "org": "OpenAI",
@@ -304,17 +315,6 @@
       "summary": "Sound on. You can now generate sound for all your animation work, game dev, podcasts, videos, ... or just for fun (generating one for my reset button right now). Things were weird…",
       "timeLabel": "2026-12-24 08:24 CST",
       "copyText": "【OpenAI · 额度动态】(2026-12-24 08:24 CST)\nSound on. You can now generate sound for all your animation work, game dev, podcasts, videos, ... or just for fun (generating one for my reset button right now). Things were weird…\n（来自 Reset-Board 重置雷达）"
-    },
-    {
-      "id": "2135511441415491678",
-      "org": "xAI",
-      "model": "grok",
-      "level": "alert",
-      "levelLabel": "额度动态",
-      "reason": "doubled weekly limits",
-      "summary": "We've doubled weekly limits for all Grok Bot users through January 4.\n\nEnjoy!",
-      "timeLabel": "2026-12-23 07:02 CST",
-      "copyText": "【xAI · 额度动态】(2026-12-23 07:02 CST)\nWe've doubled weekly limits for all Grok Bot users through January 4.\n\nEnjoy!\n（来自 Reset-Board 重置雷达）"
     }
   ],
   "arena": {

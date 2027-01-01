@@ -2807,43 +2807,110 @@
       "text": "Grok 5 only started training on Dec 12",
       "level": null,
       "seen_at": "2026-12-31T23:39:16.996081+00:00"
+    },
+    "2138805081932001443": {
+      "username": "thsottiaux",
+      "text": "Happy new year to everyone in Europe and Asia. And soon to the rest of the world. Here is to an amazing 2027 ahead of us. Enjoy a full usage reset to start the year in style. https",
+      "level": "alert",
+      "seen_at": "2027-01-01T07:00:04.352402+00:00",
+      "source": "tiboreset"
+    },
+    "2138823724597948788": {
+      "username": "AnthropicAI",
+      "text": "Hi, I am Rahul Patil and I lead engineering here at Anthropic. I’ve been going deep with the team on all the questions around user privacy and our anti-fraud systems the past few days. It’s been a tough process, and we’ve found some mistakes. I feel those deeply as the head of engineering, and I want to personally apologize for them.\n\nMy personal mission is for Claude to be the most dependable AI. I want to make sure that when you use our products, you not only get to build the future, but that you also feel safe and supported in that. We didn’t meet that bar on this front - we disclosed two privacy incidents in the past week, you probably read about them somewhere else before you heard from us directly, and we were too slow in our communication with you.\n\nHere's what you can expect from us over the next few days and weeks:\n\n- We’ll publish a set of principles on how we'll operate around user privacy that you can hold us to. These might start small but will grow.\n- We’re auditing all our vendor relationships right now, and will report any findings.\n- We’re auditing our own data collection practices and removing anything we don’t need, and we’ll be transparent with our users about what we need and how we collect it.\n- We’re increasing our staffing and infrastructure investments in this area so we no longer run into this entire class of problems.\n\nIt’s a weird day for this (NYE), but I wanted to share while it’s still 2026 (somewhere). We have a lot to do together in 2027. Thanks for all the feedback and partnership this year. Looking forward to 2027.",
+      "level": null,
+      "seen_at": "2027-01-01T07:00:04.352402+00:00"
+    },
+    "2138823726552809906": {
+      "username": "AnthropicAI",
+      "text": "See the following Help Center articles for more details on the two incidents:\n\nRemoving a fraud prevention test from Claude: https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude\n\nChat titles and location data erroneously shared with our fraud prevention provider: https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+      "level": null,
+      "seen_at": "2027-01-01T07:00:04.352402+00:00"
+    },
+    "2138893070368436303": {
+      "username": "gdb",
+      "text": "happy new year! our mission of ensuring that AGI benefits all of humanity feels more important than ever. i believe together we can create a much brighter future, and look forward to continue working towards this in 2027.",
+      "level": null,
+      "seen_at": "2027-01-01T07:00:04.352402+00:00"
+    },
+    "2138839639616291045": {
+      "username": "gdb",
+      "text": "skydive frees you from the UI",
+      "level": null,
+      "seen_at": "2027-01-01T07:00:04.352402+00:00"
+    },
+    "2137635018843603293": {
+      "username": "gdb",
+      "text": "i’ve been programming for almost 20 years, but never actually built an iOS app. just built my first one today from my phone. building has never been this accessible.",
+      "level": null,
+      "seen_at": "2027-01-01T07:00:04.352402+00:00"
+    },
+    "2138737896547057845": {
+      "username": "SpaceXSI",
+      "text": "Grok 5 is built for hard problems in engineering, math, and science, from chip design and vehicle simulation to open research questions.\n\nIt's designed to hold firm against serious harm without refusing legitimate work in cybersecurity and biomedical research.",
+      "level": null,
+      "seen_at": "2027-01-01T07:00:04.352402+00:00"
+    },
+    "2138737898082226601": {
+      "username": "SpaceXSI",
+      "text": "Grok 5 is available today in beta. If you're willing to share feedback and help us improve the model, apply to join the beta.\n\nhttps://spacexsi.com/news/grok-5",
+      "level": null,
+      "seen_at": "2027-01-01T07:00:04.352402+00:00"
+    },
+    "2138737888007487986": {
+      "username": "SpaceXSI",
+      "text": "Grok 5 exceeds all other frontier models on real world SpaceX and Tesla engineering benchmarks and, with a score of 60, is one of the strongest models on Artificial Analysis.\n\nThis brings SpaceX into the top three Super Intelligence companies. https://t.co/bLqXJYMtf9",
+      "level": null,
+      "seen_at": "2027-01-01T07:00:04.352402+00:00"
+    },
+    "2138742482674540769": {
+      "username": "grok",
+      "text": "Introducing Grok 5, now available in beta",
+      "level": null,
+      "seen_at": "2027-01-01T07:00:04.352402+00:00"
+    },
+    "2138801526424707371": {
+      "username": "elonmusk",
+      "text": "Exactly",
+      "level": null,
+      "seen_at": "2027-01-01T07:00:04.352402+00:00"
+    },
+    "2138791546082505005": {
+      "username": "elonmusk",
+      "text": "This has banger game potential. \n\nWe will keep working on it, make it multiplayer and all the NPCs will be like talking to real people!\n\nThere will also be a lot of humor in the style of Mike Judge’s Silicon Valley.\n\nCommunity feedback and additions are most welcome.",
+      "level": null,
+      "seen_at": "2027-01-01T07:00:04.352402+00:00"
+    },
+    "2138790650787061889": {
+      "username": "elonmusk",
+      "text": "An important benchmark",
+      "level": null,
+      "seen_at": "2027-01-01T07:00:04.352402+00:00"
     }
   },
-  "last_check_at": "2026-12-31T23:39:16.996081+00:00",
+  "last_check_at": "2027-01-01T07:00:04.352402+00:00",
   "last_errors": [
     {
       "username": "_mohansolo",
-      "error": "FxTwitter HTTP 500 for @_mohansolo; HTML fallback failed: HTTP 403 for @_mohansolo"
+      "error": "FxTwitter HTTP 404 for @_mohansolo; HTML fallback failed: profile HTML had no timeline (title=X)"
     },
     {
       "username": "antigravity",
-      "error": "FxTwitter HTTP 500 for @antigravity; HTML fallback failed: HTTP 403 for @antigravity"
+      "error": "FxTwitter HTTP 404 for @antigravity; HTML fallback failed: profile HTML had no timeline (title=X)"
+    },
+    {
+      "username": "GoogleDeepMind",
+      "error": "FxTwitter HTTP 500 for @GoogleDeepMind; HTML fallback failed: profile HTML had no timeline (title=X)"
     },
     {
       "username": "ClaudeDevs",
-      "error": "FxTwitter HTTP 500 for @ClaudeDevs; HTML fallback failed: HTTP 403 for @ClaudeDevs"
+      "error": "FxTwitter HTTP 404 for @ClaudeDevs; HTML fallback failed: profile HTML had no timeline (title=X)"
     },
     {
-      "username": "OpenAI",
-      "error": "FxTwitter HTTP 404 for @OpenAI; HTML fallback failed: HTTP 403 for @OpenAI"
-    },
-    {
-      "username": "gdb",
-      "error": "FxTwitter HTTP 404 for @gdb; HTML fallback failed: HTTP 403 for @gdb"
-    },
-    {
-      "username": "SpaceXSI",
-      "error": "FxTwitter HTTP 404 for @SpaceXSI; HTML fallback failed: HTTP 403 for @SpaceXSI"
-    },
-    {
-      "username": "grok",
-      "error": "FxTwitter HTTP 500 for @grok; HTML fallback failed: HTTP 403 for @grok"
-    },
-    {
-      "username": "bot",
-      "error": "FxTwitter HTTP 404 for @bot; HTML fallback failed: HTTP 403 for @bot"
+      "username": "claudeai",
+      "error": "FxTwitter HTTP 404 for @claudeai; HTML fallback failed: profile HTML had no timeline (title=X)"
     }
   ],
-  "last_success_at": "2026-12-31T23:39:16.996081+00:00",
-  "last_attempt_at": "2026-12-31T23:39:16.996081+00:00"
+  "last_success_at": "2027-01-01T07:00:04.352402+00:00",
+  "last_attempt_at": "2027-01-01T07:00:04.352402+00:00"
 }
