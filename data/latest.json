@@ -1,75 +1,78 @@
 {
-  "checked_at": "2027-01-01T07:00:04.352402+00:00",
-  "new_alerts": [
-    {
-      "id": "2138805081932001443",
-      "username": "thsottiaux",
-      "name": "Tibo（Thibault Sottiaux）",
-      "org": "OpenAI",
-      "role": "operator",
-      "topics": [
-        "Codex",
-        "ChatGPT"
-      ],
-      "level": "alert",
-      "reason": "reset",
-      "text": "Happy new year to everyone in Europe and Asia. And soon to the rest of the world. Here is to an amazing 2027 ahead of us. Enjoy a full usage reset to start the year in style. https",
-      "created_at": "2027-01-01T01:10:43+00:00",
-      "created_at_pt": "2026-12-31 17:10 PST",
-      "created_at_cn": "2027-01-01 09:10 CST",
-      "age_hours": 5.8,
-      "url": "https://x.com/thsottiaux/status/2138805081932001443",
-      "quoted": null,
-      "metrics": {
-        "replies": null,
-        "reposts": null,
-        "likes": null,
-        "quotes": null
-      },
-      "edited": false,
-      "source": "tiboreset",
-      "title": "[Reset talk] Happy new year to everyone in Europe and Asia. And soon to the rest of the world. Here is to an amazing 2027…"
-    }
-  ],
+  "checked_at": "2027-01-01T17:29:02.466292+00:00",
+  "new_alerts": [],
   "new_watches": [],
   "new_info": [],
   "errors": [
     {
       "username": "_mohansolo",
-      "error": "FxTwitter HTTP 404 for @_mohansolo; HTML fallback failed: profile HTML had no timeline (title=X)"
+      "error": "FxTwitter HTTP 500 for @_mohansolo; HTML fallback failed: HTTP 403 for @_mohansolo"
     },
     {
       "username": "antigravity",
-      "error": "FxTwitter HTTP 404 for @antigravity; HTML fallback failed: profile HTML had no timeline (title=X)"
+      "error": "FxTwitter HTTP 404 for @antigravity; HTML fallback failed: HTTP 403 for @antigravity"
     },
     {
       "username": "GoogleDeepMind",
-      "error": "FxTwitter HTTP 500 for @GoogleDeepMind; HTML fallback failed: profile HTML had no timeline (title=X)"
+      "error": "FxTwitter HTTP 404 for @GoogleDeepMind; HTML fallback failed: HTTP 403 for @GoogleDeepMind"
     },
     {
       "username": "ClaudeDevs",
-      "error": "FxTwitter HTTP 404 for @ClaudeDevs; HTML fallback failed: profile HTML had no timeline (title=X)"
+      "error": "FxTwitter HTTP 500 for @ClaudeDevs; HTML fallback failed: HTTP 403 for @ClaudeDevs"
     },
     {
       "username": "claudeai",
-      "error": "FxTwitter HTTP 404 for @claudeai; HTML fallback failed: profile HTML had no timeline (title=X)"
+      "error": "FxTwitter HTTP 404 for @claudeai; HTML fallback failed: HTTP 403 for @claudeai"
+    },
+    {
+      "username": "AnthropicAI",
+      "error": "FxTwitter HTTP 500 for @AnthropicAI; HTML fallback failed: HTTP 403 for @AnthropicAI"
+    },
+    {
+      "username": "lydiahallie",
+      "error": "FxTwitter HTTP 404 for @lydiahallie; HTML fallback failed: HTTP 403 for @lydiahallie"
+    },
+    {
+      "username": "alexalbert__",
+      "error": "FxTwitter HTTP 404 for @alexalbert__; HTML fallback failed: HTTP 403 for @alexalbert__"
+    },
+    {
+      "username": "bcherny",
+      "error": "FxTwitter HTTP 404 for @bcherny; HTML fallback failed: HTTP 403 for @bcherny"
+    },
+    {
+      "username": "OpenAI",
+      "error": "FxTwitter HTTP 500 for @OpenAI; HTML fallback failed: HTTP 403 for @OpenAI"
+    },
+    {
+      "username": "sama",
+      "error": "FxTwitter HTTP 500 for @sama; HTML fallback failed: HTTP 403 for @sama"
+    },
+    {
+      "username": "gdb",
+      "error": "FxTwitter HTTP 500 for @gdb; HTML fallback failed: HTTP 403 for @gdb"
+    },
+    {
+      "username": "SpaceXSI",
+      "error": "FxTwitter HTTP 404 for @SpaceXSI; HTML fallback failed: HTTP 403 for @SpaceXSI"
+    },
+    {
+      "username": "grok",
+      "error": "FxTwitter HTTP 404 for @grok; HTML fallback failed: HTTP 403 for @grok"
+    },
+    {
+      "username": "elonmusk",
+      "error": "FxTwitter HTTP 500 for @elonmusk; HTML fallback failed: HTTP 403 for @elonmusk"
+    },
+    {
+      "username": "bot",
+      "error": "FxTwitter HTTP 404 for @bot; HTML fallback failed: HTTP 403 for @bot"
     }
   ],
   "counts": {
-    "thsottiaux": 3,
-    "AnthropicAI": 14,
-    "lydiahallie": 17,
-    "alexalbert__": 18,
-    "bcherny": 5,
-    "OpenAI": 13,
-    "sama": 10,
-    "gdb": 20,
-    "SpaceXSI": 16,
-    "grok": 14,
-    "elonmusk": 3,
-    "bot": 19
+    "thsottiaux": 3
   },
-  "attempted_at": "2027-01-01T07:00:04.352402+00:00",
+  "attempted_at": "2027-01-01T17:29:02.466292+00:00",
   "all_failed": false,
-  "last_success_at": "2027-01-01T07:00:04.352402+00:00"
+  "last_success_at": "2027-01-01T17:29:02.466292+00:00"
 }

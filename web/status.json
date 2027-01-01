@@ -1,43 +1,76 @@
 {
-  "checked_at": "2027-01-01T07:00:04.352402+00:00",
-  "last_success_at": "2027-01-01T07:00:04.352402+00:00",
-  "attempted_at": "2027-01-01T07:00:04.352402+00:00",
+  "checked_at": "2027-01-01T17:29:02.466292+00:00",
+  "last_success_at": "2027-01-01T17:29:02.466292+00:00",
+  "attempted_at": "2027-01-01T17:29:02.466292+00:00",
   "all_failed": false,
   "errors": [
     {
       "username": "_mohansolo",
-      "error": "FxTwitter HTTP 404 for @_mohansolo; HTML fallback failed: profile HTML had no timeline (title=X)"
+      "error": "FxTwitter HTTP 500 for @_mohansolo; HTML fallback failed: HTTP 403 for @_mohansolo"
     },
     {
       "username": "antigravity",
-      "error": "FxTwitter HTTP 404 for @antigravity; HTML fallback failed: profile HTML had no timeline (title=X)"
+      "error": "FxTwitter HTTP 404 for @antigravity; HTML fallback failed: HTTP 403 for @antigravity"
     },
     {
       "username": "GoogleDeepMind",
-      "error": "FxTwitter HTTP 500 for @GoogleDeepMind; HTML fallback failed: profile HTML had no timeline (title=X)"
+      "error": "FxTwitter HTTP 404 for @GoogleDeepMind; HTML fallback failed: HTTP 403 for @GoogleDeepMind"
     },
     {
       "username": "ClaudeDevs",
-      "error": "FxTwitter HTTP 404 for @ClaudeDevs; HTML fallback failed: profile HTML had no timeline (title=X)"
+      "error": "FxTwitter HTTP 500 for @ClaudeDevs; HTML fallback failed: HTTP 403 for @ClaudeDevs"
     },
     {
       "username": "claudeai",
-      "error": "FxTwitter HTTP 404 for @claudeai; HTML fallback failed: profile HTML had no timeline (title=X)"
+      "error": "FxTwitter HTTP 404 for @claudeai; HTML fallback failed: HTTP 403 for @claudeai"
+    },
+    {
+      "username": "AnthropicAI",
+      "error": "FxTwitter HTTP 500 for @AnthropicAI; HTML fallback failed: HTTP 403 for @AnthropicAI"
+    },
+    {
+      "username": "lydiahallie",
+      "error": "FxTwitter HTTP 404 for @lydiahallie; HTML fallback failed: HTTP 403 for @lydiahallie"
+    },
+    {
+      "username": "alexalbert__",
+      "error": "FxTwitter HTTP 404 for @alexalbert__; HTML fallback failed: HTTP 403 for @alexalbert__"
+    },
+    {
+      "username": "bcherny",
+      "error": "FxTwitter HTTP 404 for @bcherny; HTML fallback failed: HTTP 403 for @bcherny"
+    },
+    {
+      "username": "OpenAI",
+      "error": "FxTwitter HTTP 500 for @OpenAI; HTML fallback failed: HTTP 403 for @OpenAI"
+    },
+    {
+      "username": "sama",
+      "error": "FxTwitter HTTP 500 for @sama; HTML fallback failed: HTTP 403 for @sama"
+    },
+    {
+      "username": "gdb",
+      "error": "FxTwitter HTTP 500 for @gdb; HTML fallback failed: HTTP 403 for @gdb"
+    },
+    {
+      "username": "SpaceXSI",
+      "error": "FxTwitter HTTP 404 for @SpaceXSI; HTML fallback failed: HTTP 403 for @SpaceXSI"
+    },
+    {
+      "username": "grok",
+      "error": "FxTwitter HTTP 404 for @grok; HTML fallback failed: HTTP 403 for @grok"
+    },
+    {
+      "username": "elonmusk",
+      "error": "FxTwitter HTTP 500 for @elonmusk; HTML fallback failed: HTTP 403 for @elonmusk"
+    },
+    {
+      "username": "bot",
+      "error": "FxTwitter HTTP 404 for @bot; HTML fallback failed: HTTP 403 for @bot"
     }
   ],
   "counts": {
-    "thsottiaux": 3,
-    "AnthropicAI": 14,
-    "lydiahallie": 17,
-    "alexalbert__": 18,
-    "bcherny": 5,
-    "OpenAI": 13,
-    "sama": 10,
-    "gdb": 20,
-    "SpaceXSI": 16,
-    "grok": 14,
-    "elonmusk": 3,
-    "bot": 19
+    "thsottiaux": 3
   },
   "offers": [
     {
@@ -91,57 +124,6 @@
       "expires_label": "2027-01-04 23:59 PST（北京时间 2027年1月5日 15:59）",
       "url": "https://x.com/bot/status/2135511441415491678",
       "avatar": "avatars/bot.jpg"
-    },
-    {
-      "id": "2125299248782778588",
-      "username": "thsottiaux",
-      "org": "OpenAI",
-      "product": "ChatGPT Business",
-      "action": "生效中",
-      "action_en": "Active",
-      "due": "用到 12月31日 23:59 PT",
-      "due_en": "Through Dec 31, 11:59 PM PT",
-      "due_on": "2026-12-31",
-      "due_at": "2026-12-31T23:59:00-08:00",
-      "ends_on": "2026-12-31",
-      "ends_at": "2026-12-31T23:59:00-08:00",
-      "ends_title": "ChatGPT Business 免费 fast mode 到这天",
-      "ends_title_en": "ChatGPT Business free fast mode runs through this day",
-      "model": "codex",
-      "title": "Business 团队免费 fast mode",
-      "title_en": "Free fast mode for Business teams",
-      "text": "To all the ChatGPT Business teams out there. We have two small things for you, a banked reset and fast mode at no extra charge through Dec 31. Have fun!",
-      "detail": "ChatGPT Business 团队获赠一次 banked reset，且 fast mode 免费用到 12月31日 23:59 PT（北京时间 2027年1月1日 15:59）。",
-      "detail_en": "ChatGPT Business teams received a banked reset plus fast mode at no extra charge through Dec 31, 11:59 PM PT.",
-      "expires_at": "2027-01-01T07:59:00+00:00",
-      "expires_label": "2026-12-31 23:59 PST（北京时间 2027年1月1日 15:59）",
-      "url": "https://x.com/thsottiaux/status/2125299248782778588",
-      "avatar": "avatars/thsottiaux.jpg"
-    },
-    {
-      "id": "2124922313019953319",
-      "username": "thsottiaux",
-      "org": "OpenAI",
-      "product": "ChatGPT Business",
-      "action": "去新建",
-      "action_en": "Create",
-      "due": "11月30日前",
-      "due_en": "Create by Nov 30",
-      "due_on": "2026-11-30",
-      "due_at": "2026-11-30T23:59:00-08:00",
-      "ends_on": "2026-12-31",
-      "ends_at": "2026-12-31T23:59:00-08:00",
-      "ends_title": "ChatGPT Business 用量翻倍用到这天",
-      "ends_title_en": "ChatGPT Business doubled usage runs through this day",
-      "model": "codex",
-      "title": "新建工作区，用量翻倍到 12月31日",
-      "title_en": "New Business workspaces: 2x usage through Dec 31",
-      "detail": "11月30日前新建的 Business 工作区，所有席位类型用量翻倍持续至 12月31日 23:59 PT（申请已截止，已开通团队继续享有）。",
-      "detail_en": "Business workspaces created by Nov 30 get 2x usage across all seat types through Dec 31, 11:59 PM PT (signup closed; existing eligible workspaces remain active).",
-      "expires_at": "2027-01-01T07:59:00+00:00",
-      "expires_label": "新建截止 2026-11-30；翻倍用到 2026-12-31 23:59 PST",
-      "url": "https://x.com/thsottiaux/status/2124922313019953319",
-      "avatar": "avatars/thsottiaux.jpg"
     }
   ],
   "signals": [
@@ -1953,9 +1935,9 @@
       "id": "codex",
       "name": "Codex / ChatGPT",
       "icon_user": "OpenAI",
-      "summary": "Business 团队免费 fast mode，用到 12月31日 23:59 PT；最近全员重置 12月26日。",
-      "summary_en": "Free fast mode for Business teams · Through Dec 31, 11:59 PM PT; latest reset Dec 26.",
-      "active_perk": true,
+      "summary": "当前没有待兑换福利，最近一次记录的重置是 12月26日。",
+      "summary_en": "No open perk. Latest recorded reset was Dec 26.",
+      "active_perk": false,
       "resets": 31,
       "gap": "3 天",
       "gap_en": "3d",
@@ -1972,7 +1954,7 @@
         "skewed": false,
         "calm_days": 5,
         "calm_on": "2026-12-31",
-        "calm_overdue": false,
+        "calm_overdue": true,
         "mark_on": null
       },
       "icon": "avatars/OpenAI.jpg"
@@ -2000,7 +1982,7 @@
         "skewed": false,
         "calm_days": 7,
         "calm_on": "2026-12-31",
-        "calm_overdue": false,
+        "calm_overdue": true,
         "mark_on": null
       },
       "icon": "avatars/antigravity.png"
@@ -2886,64 +2868,6 @@
           }
         ]
       },
-      "2026-12-31": {
-        "kinds": [
-          "due"
-        ],
-        "models": [
-          "codex"
-        ],
-        "events": [
-          {
-            "model": "codex",
-            "kind": "due",
-            "cause": "due",
-            "title": "Business 团队免费 fast mode · 用到 12月31日 23:59 PT",
-            "title_en": "Through Dec 31, 11:59 PM PT",
-            "url": "https://x.com/thsottiaux/status/2125299248782778588",
-            "at": "2026-12-31T23:59:00-08:00"
-          },
-          {
-            "model": "codex",
-            "kind": "due",
-            "cause": "due",
-            "title": "ChatGPT Business 用量翻倍用到这天",
-            "title_en": "ChatGPT Business doubled usage runs through this day",
-            "url": "https://x.com/thsottiaux/status/2124922313019953319",
-            "at": "2026-12-31T23:59:00-08:00"
-          }
-        ]
-      },
-      "2026-11-30": {
-        "kinds": [
-          "due",
-          "reset"
-        ],
-        "models": [
-          "codex",
-          "antigravity"
-        ],
-        "events": [
-          {
-            "model": "codex",
-            "kind": "due",
-            "cause": "due",
-            "title": "新建工作区，用量翻倍到 12月31日 · 11月30日前",
-            "title_en": "Create by Nov 30",
-            "url": "https://x.com/thsottiaux/status/2124922313019953319",
-            "at": "2026-11-30T23:59:00-08:00"
-          },
-          {
-            "model": "antigravity",
-            "kind": "reset",
-            "cause": "launch",
-            "title": "Gemini 3.8 Flash 与 Argon 退出 AGY，重置全体 Gemini 额度",
-            "title_en": "Gemini quotas reset as 3.8 Flash and Argon left AGY to consolidate around Neon",
-            "url": "https://x.com/_mohansolo/status/2127648858826223888",
-            "at": ""
-          }
-        ]
-      },
       "2026-09-16": {
         "kinds": [
           "reset"
@@ -3054,6 +2978,25 @@
             "title": "Neon 缓存命中太低、额度烧得快，修好后重置全体 Gemini 额度，同样额度能多做约 22%",
             "title_en": "Gemini quota reset after a Neon cache fix; the same quota now goes about 22% further",
             "url": "https://www.agyresets.com/",
+            "at": ""
+          }
+        ]
+      },
+      "2026-11-30": {
+        "kinds": [
+          "reset"
+        ],
+        "models": [
+          "antigravity"
+        ],
+        "events": [
+          {
+            "model": "antigravity",
+            "kind": "reset",
+            "cause": "launch",
+            "title": "Gemini 3.8 Flash 与 Argon 退出 AGY，重置全体 Gemini 额度",
+            "title_en": "Gemini quotas reset as 3.8 Flash and Argon left AGY to consolidate around Neon",
+            "url": "https://x.com/_mohansolo/status/2127648858826223888",
             "at": ""
           }
         ]
