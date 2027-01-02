@@ -1,5 +1,5 @@
 {
-  "checked_at": "2027-01-02T06:28:20.687342+00:00",
+  "checked_at": "2027-01-02T16:19:43.124364+00:00",
   "new_alerts": [],
   "new_watches": [],
   "new_info": [],
@@ -14,31 +14,31 @@
     },
     {
       "username": "GoogleDeepMind",
-      "error": "FxTwitter HTTP 404 for @GoogleDeepMind; HTML fallback failed: HTTP 403 for @GoogleDeepMind"
+      "error": "FxTwitter HTTP 500 for @GoogleDeepMind; HTML fallback failed: HTTP 403 for @GoogleDeepMind"
     },
     {
       "username": "ClaudeDevs",
-      "error": "FxTwitter HTTP 404 for @ClaudeDevs; HTML fallback failed: HTTP 403 for @ClaudeDevs"
+      "error": "FxTwitter HTTP 500 for @ClaudeDevs; HTML fallback failed: HTTP 403 for @ClaudeDevs"
     },
     {
       "username": "claudeai",
-      "error": "FxTwitter HTTP 404 for @claudeai; HTML fallback failed: HTTP 403 for @claudeai"
+      "error": "FxTwitter HTTP 500 for @claudeai; HTML fallback failed: HTTP 403 for @claudeai"
     },
     {
       "username": "AnthropicAI",
-      "error": "FxTwitter HTTP 404 for @AnthropicAI; HTML fallback failed: HTTP 403 for @AnthropicAI"
+      "error": "FxTwitter HTTP 500 for @AnthropicAI; HTML fallback failed: HTTP 403 for @AnthropicAI"
     },
     {
       "username": "lydiahallie",
-      "error": "FxTwitter HTTP 404 for @lydiahallie; HTML fallback failed: HTTP 403 for @lydiahallie"
+      "error": "FxTwitter HTTP 500 for @lydiahallie; HTML fallback failed: HTTP 403 for @lydiahallie"
     },
     {
       "username": "alexalbert__",
-      "error": "FxTwitter HTTP 404 for @alexalbert__; HTML fallback failed: HTTP 403 for @alexalbert__"
+      "error": "FxTwitter HTTP 500 for @alexalbert__; HTML fallback failed: HTTP 403 for @alexalbert__"
     },
     {
       "username": "bcherny",
-      "error": "FxTwitter HTTP 404 for @bcherny; HTML fallback failed: HTTP 403 for @bcherny"
+      "error": "FxTwitter HTTP 500 for @bcherny; HTML fallback failed: HTTP 403 for @bcherny"
     },
     {
       "username": "OpenAI",
@@ -46,33 +46,33 @@
     },
     {
       "username": "sama",
-      "error": "FxTwitter HTTP 404 for @sama; HTML fallback failed: HTTP 403 for @sama"
+      "error": "FxTwitter HTTP 500 for @sama; HTML fallback failed: HTTP 403 for @sama"
     },
     {
       "username": "gdb",
-      "error": "FxTwitter HTTP 404 for @gdb; HTML fallback failed: HTTP 403 for @gdb"
+      "error": "FxTwitter HTTP 500 for @gdb; HTML fallback failed: HTTP 403 for @gdb"
     },
     {
       "username": "SpaceXSI",
-      "error": "FxTwitter HTTP 404 for @SpaceXSI; HTML fallback failed: HTTP 403 for @SpaceXSI"
+      "error": "FxTwitter HTTP 500 for @SpaceXSI; HTML fallback failed: HTTP 403 for @SpaceXSI"
     },
     {
       "username": "grok",
-      "error": "FxTwitter HTTP 500 for @grok; HTML fallback failed: HTTP 403 for @grok"
+      "error": "FxTwitter HTTP 404 for @grok; HTML fallback failed: HTTP 403 for @grok"
     },
     {
       "username": "elonmusk",
-      "error": "FxTwitter HTTP 404 for @elonmusk; HTML fallback failed: HTTP 403 for @elonmusk"
+      "error": "FxTwitter HTTP 500 for @elonmusk; HTML fallback failed: HTTP 403 for @elonmusk"
     },
     {
       "username": "bot",
-      "error": "FxTwitter HTTP 404 for @bot; HTML fallback failed: HTTP 403 for @bot"
+      "error": "FxTwitter HTTP 500 for @bot; HTML fallback failed: HTTP 403 for @bot"
     }
   ],
   "counts": {
-    "thsottiaux": 2
+    "thsottiaux": 0
   },
-  "attempted_at": "2027-01-02T06:28:20.687342+00:00",
+  "attempted_at": "2027-01-02T16:19:43.124364+00:00",
   "all_failed": false,
-  "last_success_at": "2027-01-02T06:28:20.687342+00:00"
+  "last_success_at": "2027-01-02T16:19:43.124364+00:00"
 }
