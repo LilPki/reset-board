@@ -1,5 +1,5 @@
 {
-  "checked_at": "2027-01-01T23:43:59.797805+00:00",
+  "checked_at": "2027-01-02T06:28:20.687342+00:00",
   "new_alerts": [],
   "new_watches": [],
   "new_info": [],
@@ -22,11 +22,11 @@
     },
     {
       "username": "claudeai",
-      "error": "FxTwitter HTTP 500 for @claudeai; HTML fallback failed: HTTP 403 for @claudeai"
+      "error": "FxTwitter HTTP 404 for @claudeai; HTML fallback failed: HTTP 403 for @claudeai"
     },
     {
       "username": "AnthropicAI",
-      "error": "FxTwitter HTTP 500 for @AnthropicAI; HTML fallback failed: HTTP 403 for @AnthropicAI"
+      "error": "FxTwitter HTTP 404 for @AnthropicAI; HTML fallback failed: HTTP 403 for @AnthropicAI"
     },
     {
       "username": "lydiahallie",
@@ -34,7 +34,7 @@
     },
     {
       "username": "alexalbert__",
-      "error": "FxTwitter HTTP 500 for @alexalbert__; HTML fallback failed: HTTP 403 for @alexalbert__"
+      "error": "FxTwitter HTTP 404 for @alexalbert__; HTML fallback failed: HTTP 403 for @alexalbert__"
     },
     {
       "username": "bcherny",
@@ -46,7 +46,7 @@
     },
     {
       "username": "sama",
-      "error": "FxTwitter HTTP 500 for @sama; HTML fallback failed: HTTP 403 for @sama"
+      "error": "FxTwitter HTTP 404 for @sama; HTML fallback failed: HTTP 403 for @sama"
     },
     {
       "username": "gdb",
@@ -58,7 +58,7 @@
     },
     {
       "username": "grok",
-      "error": "FxTwitter HTTP 404 for @grok; HTML fallback failed: HTTP 403 for @grok"
+      "error": "FxTwitter HTTP 500 for @grok; HTML fallback failed: HTTP 403 for @grok"
     },
     {
       "username": "elonmusk",
@@ -66,13 +66,13 @@
     },
     {
       "username": "bot",
-      "error": "FxTwitter HTTP 500 for @bot; HTML fallback failed: HTTP 403 for @bot"
+      "error": "FxTwitter HTTP 404 for @bot; HTML fallback failed: HTTP 403 for @bot"
     }
   ],
   "counts": {
     "thsottiaux": 2
   },
-  "attempted_at": "2027-01-01T23:43:59.797805+00:00",
+  "attempted_at": "2027-01-02T06:28:20.687342+00:00",
   "all_failed": false,
-  "last_success_at": "2027-01-01T23:43:59.797805+00:00"
+  "last_success_at": "2027-01-02T06:28:20.687342+00:00"
 }
